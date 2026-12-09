@@ -1,0 +1,13 @@
+{
+  "wettestYear": 1973,
+  "wettestInches": 35,
+  "driestYear": 1910,
+  "driestInches": 25,
+  "longRunMeanInches": 30,
+  "first30MeanInches": 29.6,
+  "last30MeanInches": 31,
+  "lastMinusFirst30Inches": 1.3,
+  "lastMinusFirst30Percent": 5,
+  "wettestState": "Hawaii",
+  "driestState": "Nevada"
+}

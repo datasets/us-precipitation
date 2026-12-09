@@ -1,0 +1,309 @@
+{
+  "name": "us-precipitation",
+  "title": "US Precipitation by State and Month",
+  "description": "Monthly and annual precipitation for the contiguous US since 1895, plus annual totals for all 50 states. The last 30 years averaged about 1.3 inches (5%) more a year than the first 30; 1973 was the wettest year, 1910 the driest.",
+  "status": "monitored",
+  "version": "2026.12.0",
+  "keywords": [
+    "US precipitation by year",
+    "US rainfall by month",
+    "contiguous US precipitation since 1895",
+    "rainfall by state",
+    "average annual precipitation by state",
+    "wettest states in the US",
+    "driest states in the US",
+    "wettest year on record US",
+    "driest year on record US",
+    "NOAA Climate at a Glance precipitation",
+    "nClimDiv precipitation",
+    "US precipitation trend"
+  ],
+  "licenses": [
+    {
+      "name": "US-PD",
+      "title": "Public domain: work of the US federal government (17 U.S.C. 105). NOAA NCEI: no use restriction is stated for NClimDiv; \"In most cases, electronic downloads of the data are free\"; NOAA asks for the dataset to be cited, gives no warranty and leaves users responsible for judging usability.",
+      "path": "https://www.ncei.noaa.gov/access/metadata/landing-page/bin/iso?id=gov.noaa.ncdc:C00005"
+    }
+  ],
+  "sources": [
+    {
+      "title": "NOAA NCEI, Climate at a Glance: Contiguous U.S. and statewide precipitation time series (NOAA Monthly U.S. Climate Divisional Database, nClimDiv)",
+      "path": "https://www.ncei.noaa.gov/access/monitoring/climate-at-a-glance/national/time-series"
+    },
+    {
+      "title": "NOAA NCEI, NOAA Monthly U.S. Climate Divisional Database (NClimDiv), doi:10.7289/V5M32STR",
+      "path": "https://www.ncei.noaa.gov/access/metadata/landing-page/bin/iso?id=gov.noaa.ncdc:C00005"
+    }
+  ],
+  "upkeep": {
+    "mode": "living",
+    "refresh": "monthly",
+    "workflow": ".github/workflows/update.yml"
+  },
+  "resources": [
+    {
+      "path": "data/us-annual.csv",
+      "name": "us-annual",
+      "title": "Contiguous US annual precipitation, 1895 to the latest full year",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "year",
+            "type": "integer",
+            "description": "Calendar year (January to December). Only complete years."
+          },
+          {
+            "name": "precip_in",
+            "type": "number",
+            "description": "Precipitation in inches, averaged over the contiguous US (NOAA nClimDiv), 2 decimals.",
+            "constraints": {
+              "minimum": 0
+            }
+          },
+          {
+            "name": "average_in",
+            "type": "number",
+            "description": "Mean of precip_in over every year in the file, in inches: the long-run average the views draw. It moves a little each year as the file grows."
+          }
+        ]
+      }
+    },
+    {
+      "path": "data/us-monthly.csv",
+      "name": "us-monthly",
+      "title": "Contiguous US monthly precipitation, January 1895 to the latest month",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "date",
+            "type": "string",
+            "description": "Year and month, YYYY-MM."
+          },
+          {
+            "name": "year",
+            "type": "integer",
+            "description": "Calendar year."
+          },
+          {
+            "name": "month",
+            "type": "integer",
+            "description": "Month, 1 to 12.",
+            "constraints": {
+              "minimum": 1,
+              "maximum": 12
+            }
+          },
+          {
+            "name": "precip_in",
+            "type": "number",
+            "description": "Precipitation in inches for that month, averaged over the contiguous US (NOAA nClimDiv), 2 decimals.",
+            "constraints": {
+              "minimum": 0
+            }
+          }
+        ]
+      }
+    },
+    {
+      "path": "data/states-annual.csv",
+      "name": "states-annual",
+      "title": "Annual precipitation by US state, 1895 to the latest full year",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "state",
+            "type": "string",
+            "description": "State name (50 states; no District of Columbia)."
+          },
+          {
+            "name": "usps",
+            "type": "string",
+            "description": "USPS two-letter code."
+          },
+          {
+            "name": "year",
+            "type": "integer",
+            "description": "Calendar year (January to December). Alaska starts in 1925 and Hawaii in 1991; the other 48 states start in 1895."
+          },
+          {
+            "name": "precip_in",
+            "type": "number",
+            "description": "Statewide average precipitation for the year, in inches (NOAA nClimDiv), 2 decimals.",
+            "constraints": {
+              "minimum": 0
+            }
+          }
+        ]
+      }
+    },
+    {
+      "path": "data/states-average.csv",
+      "name": "states-average",
+      "title": "Average annual precipitation by state, 1991 to 2020",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "state",
+            "type": "string",
+            "description": "State name."
+          },
+          {
+            "name": "usps",
+            "type": "string",
+            "description": "USPS two-letter code."
+          },
+          {
+            "name": "average_1991_2020_in",
+            "type": "number",
+            "description": "Mean of the state's annual precipitation over 1991 to 2020 (the 30 years NOAA uses for its current climate normals), in inches, 2 decimals. Computed for this dataset from states-annual."
+          }
+        ]
+      }
+    }
+  ],
+  "views": [
+    {
+      "name": "us-annual",
+      "title": "US precipitation each year since 1895",
+      "description": "Average precipitation over the contiguous US, in inches. The long-run mean is about 30 inches. 1973 was the wettest year on record (35 inches) and 1910 the driest (25). The most recent 30 years average about 31 inches, against 29.6 in the first 30.",
+      "resourceName": "us-annual",
+      "specType": "plot",
+      "spec": {
+        "height": 380,
+        "marginLeft": 48,
+        "x": {
+          "tickFormat": "d",
+          "label": null
+        },
+        "y": {
+          "grid": true,
+          "domain": [
+            22,
+            38
+          ],
+          "label": "Inches"
+        },
+        "marks": [
+          {
+            "type": "areaY",
+            "x": "year",
+            "y": "precip_in",
+            "y1": 22,
+            "fill": "#111827",
+            "fillOpacity": 0.06,
+            "tip": false
+          },
+          {
+            "type": "line",
+            "x": "year",
+            "y": "average_in",
+            "stroke": "#8b929d",
+            "strokeDasharray": "4,4",
+            "tip": false
+          },
+          {
+            "type": "line",
+            "x": "year",
+            "y": "precip_in",
+            "stroke": "#111827",
+            "sort": "year"
+          },
+          {
+            "type": "text",
+            "staticData": [
+              {
+                "year": 1973,
+                "precip_in": 34.94,
+                "label": "1973: wettest, 35 in"
+              }
+            ],
+            "x": "year",
+            "y": "precip_in",
+            "text": "label",
+            "dy": -8
+          },
+          {
+            "type": "text",
+            "staticData": [
+              {
+                "year": 1910,
+                "precip_in": 24.9,
+                "label": "1910: driest, 25 in"
+              }
+            ],
+            "x": "year",
+            "y": "precip_in",
+            "text": "label",
+            "dy": 10
+          },
+          {
+            "type": "text",
+            "staticData": [
+              {
+                "year": 1895,
+                "precip_in": 30.08,
+                "label": "Average 30 in"
+              }
+            ],
+            "x": "year",
+            "y": "precip_in",
+            "text": "label",
+            "dy": -8,
+            "textAnchor": "start",
+            "fill": "#8b929d"
+          }
+        ]
+      }
+    },
+    {
+      "name": "states-average",
+      "title": "Average yearly precipitation by state, 1991 to 2020",
+      "description": "Hawaii, Louisiana and Mississippi get about 60 inches a year; Utah, Arizona and Nevada get 10 to 14. The wettest state gets about six times as much as the driest, Nevada, at 10 inches.",
+      "resourceName": "states-average",
+      "specType": "plot",
+      "spec": {
+        "height": 900,
+        "marginLeft": 110,
+        "x": {
+          "tickFormat": ",d",
+          "label": "Inches per year",
+          "domain": [
+            0,
+            70
+          ]
+        },
+        "y": {
+          "grid": false,
+          "label": null
+        },
+        "marks": [
+          {
+            "type": "barX",
+            "x": "average_1991_2020_in",
+            "y": "state",
+            "fill": "#111827",
+            "sort": {
+              "y": "-x"
+            }
+          },
+          {
+            "type": "text",
+            "x": "average_1991_2020_in",
+            "y": "state",
+            "text": "average_1991_2020_in",
+            "textAnchor": "start",
+            "dx": 4
+          }
+        ]
+      }
+    }
+  ]
+}

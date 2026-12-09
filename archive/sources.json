@@ -1,0 +1,514 @@
+[
+  {
+    "url": "https://www.ncei.noaa.gov/access/monitoring/climate-at-a-glance/national/time-series/110/pcp/ann/12/1895-2026/data.csv",
+    "file": "national-annual.csv",
+    "retrieved": "2026-12-09",
+    "bytes": 1779,
+    "sha256": "c90896368a4e72a3f41a88593d7dd58420a72aebd3349d9849eadf68eef98e76",
+    "note": "Contiguous U.S. January-December Precipitation"
+  },
+  {
+    "url": "https://www.ncei.noaa.gov/access/monitoring/climate-at-a-glance/national/time-series/110/pcp/1/1/1895-2026/data.csv",
+    "file": "national-month-01.csv",
+    "retrieved": "2026-12-09",
+    "bytes": 1651,
+    "sha256": "b1a96a81355b17fe76e3b6c614bbf8668235d4a26bfb8ad35f69a0311be29af3",
+    "note": "Contiguous U.S. January Precipitation"
+  },
+  {
+    "url": "https://www.ncei.noaa.gov/access/monitoring/climate-at-a-glance/national/time-series/110/pcp/1/2/1895-2026/data.csv",
+    "file": "national-month-02.csv",
+    "retrieved": "2026-12-09",
+    "bytes": 1651,
+    "sha256": "894b3be0ff40f5119dc9b0525544cf270865d81d2835f92a4beb7fb1a1b8cc24",
+    "note": "Contiguous U.S. February Precipitation"
+  },
+  {
+    "url": "https://www.ncei.noaa.gov/access/monitoring/climate-at-a-glance/national/time-series/110/pcp/1/3/1895-2026/data.csv",
+    "file": "national-month-03.csv",
+    "retrieved": "2026-12-09",
+    "bytes": 1642,
+    "sha256": "1c7d5995233d36e182ffd41c9652fbabf36a19c93204769dd931ea42b518caf7",
+    "note": "Contiguous U.S. March Precipitation"
+  },
+  {
+    "url": "https://www.ncei.noaa.gov/access/monitoring/climate-at-a-glance/national/time-series/110/pcp/1/4/1895-2026/data.csv",
+    "file": "national-month-04.csv",
+    "retrieved": "2026-12-09",
+    "bytes": 1637,
+    "sha256": "22b05bf8d6d40a3ad79ef7fe105faf55ce2d7aa8f4a3f00b5f5b48481b506952",
+    "note": "Contiguous U.S. April Precipitation"
+  },
+  {
+    "url": "https://www.ncei.noaa.gov/access/monitoring/climate-at-a-glance/national/time-series/110/pcp/1/5/1895-2026/data.csv",
+    "file": "national-month-05.csv",
+    "retrieved": "2026-12-09",
+    "bytes": 1640,
+    "sha256": "b8e79bdb176ea23e9440e2b9894ee65cdaaa85d1d5ac7200a2b01611aa0a3f4a",
+    "note": "Contiguous U.S. May Precipitation"
+  },
+  {
+    "url": "https://www.ncei.noaa.gov/access/monitoring/climate-at-a-glance/national/time-series/110/pcp/1/6/1895-2026/data.csv",
+    "file": "national-month-06.csv",
+    "retrieved": "2026-12-09",
+    "bytes": 1639,
+    "sha256": "5ffaf9c5b0adf5e01d6992f6c7d3fafc128ee4d859c4bf459029be08517c9462",
+    "note": "Contiguous U.S. June Precipitation"
+  },
+  {
+    "url": "https://www.ncei.noaa.gov/access/monitoring/climate-at-a-glance/national/time-series/110/pcp/1/7/1895-2026/data.csv",
+    "file": "national-month-07.csv",
+    "retrieved": "2026-12-09",
+    "bytes": 1635,
+    "sha256": "6fa35005f281ef22d1dd21d27e3689a03adb5b1c9921dff020f10f7f28a57e00",
+    "note": "Contiguous U.S. July Precipitation"
+  },
+  {
+    "url": "https://www.ncei.noaa.gov/access/monitoring/climate-at-a-glance/national/time-series/110/pcp/1/8/1895-2026/data.csv",
+    "file": "national-month-08.csv",
+    "retrieved": "2026-12-09",
+    "bytes": 1639,
+    "sha256": "afb1c5599ef39b88077550e99511a239d0f7f8c39562c1522be212103a0b074a",
+    "note": "Contiguous U.S. August Precipitation"
+  },
+  {
+    "url": "https://www.ncei.noaa.gov/access/monitoring/climate-at-a-glance/national/time-series/110/pcp/1/9/1895-2026/data.csv",
+    "file": "national-month-09.csv",
+    "retrieved": "2026-12-09",
+    "bytes": 1651,
+    "sha256": "c8e35c73e8b09ac9685d28e2390151b92ca04c4c12f6078565357e75916a1721",
+    "note": "Contiguous U.S. September Precipitation"
+  },
+  {
+    "url": "https://www.ncei.noaa.gov/access/monitoring/climate-at-a-glance/national/time-series/110/pcp/1/10/1895-2026/data.csv",
+    "file": "national-month-10.csv",
+    "retrieved": "2026-12-09",
+    "bytes": 1640,
+    "sha256": "470282e6f6fe87794f747d4a0f5239c8de989e74b3e2c1295704c982e91ce8d0",
+    "note": "Contiguous U.S. October Precipitation"
+  },
+  {
+    "url": "https://www.ncei.noaa.gov/access/monitoring/climate-at-a-glance/national/time-series/110/pcp/1/11/1895-2026/data.csv",
+    "file": "national-month-11.csv",
+    "retrieved": "2026-12-09",
+    "bytes": 1652,
+    "sha256": "119a27dbe582abbd52840b755e62b7360ba5cacf6de38d3cd9b18d56679d7120",
+    "note": "Contiguous U.S. November Precipitation"
+  },
+  {
+    "url": "https://www.ncei.noaa.gov/access/monitoring/climate-at-a-glance/national/time-series/110/pcp/1/12/1895-2026/data.csv",
+    "file": "national-month-12.csv",
+    "retrieved": "2026-12-09",
+    "bytes": 1624,
+    "sha256": "975326f90752dfff9db39bd3c84cfcf6b215b0891ed9c97c96c19c674fac6a94",
+    "note": "Contiguous U.S. December Precipitation"
+  },
+  {
+    "url": "https://www.ncei.noaa.gov/access/monitoring/climate-at-a-glance/statewide/time-series/1/pcp/ann/12/1895-2026/data.csv",
+    "file": "state-AL.csv",
+    "retrieved": "2026-12-09",
+    "bytes": 1763,
+    "sha256": "bbc4b6bf50f2cb9f8830886a9e029b20b9ba56410b26a4d564274dc58f1cc4f0",
+    "note": "Alabama January-December Precipitation"
+  },
+  {
+    "url": "https://www.ncei.noaa.gov/access/monitoring/climate-at-a-glance/statewide/time-series/2/pcp/ann/12/1895-2026/data.csv",
+    "file": "state-AZ.csv",
+    "retrieved": "2026-12-09",
+    "bytes": 1738,
+    "sha256": "5da9fd39a45b6de55793a9e909c9f21ff8a69a2ce8e47aea491937b2f22ba65c",
+    "note": "Arizona January-December Precipitation"
+  },
+  {
+    "url": "https://www.ncei.noaa.gov/access/monitoring/climate-at-a-glance/statewide/time-series/3/pcp/ann/12/1895-2026/data.csv",
+    "file": "state-AR.csv",
+    "retrieved": "2026-12-09",
+    "bytes": 1769,
+    "sha256": "1932a151f95090088cb5a2124676c872e808bdaf59bd66d5650b1c21e4e04a24",
+    "note": "Arkansas January-December Precipitation"
+  },
+  {
+    "url": "https://www.ncei.noaa.gov/access/monitoring/climate-at-a-glance/statewide/time-series/4/pcp/ann/12/1895-2026/data.csv",
+    "file": "state-CA.csv",
+    "retrieved": "2026-12-09",
+    "bytes": 1768,
+    "sha256": "ec315b7a05c9f3226ddaf79f281cca5ed9d78274d83d41f11248f025c85b2644",
+    "note": "California January-December Precipitation"
+  },
+  {
+    "url": "https://www.ncei.noaa.gov/access/monitoring/climate-at-a-glance/statewide/time-series/5/pcp/ann/12/1895-2026/data.csv",
+    "file": "state-CO.csv",
+    "retrieved": "2026-12-09",
+    "bytes": 1774,
+    "sha256": "fb0020221832879c87bde63e5db8cdce1e8043c553dffa2f79955f4bb21da23b",
+    "note": "Colorado January-December Precipitation"
+  },
+  {
+    "url": "https://www.ncei.noaa.gov/access/monitoring/climate-at-a-glance/statewide/time-series/6/pcp/ann/12/1895-2026/data.csv",
+    "file": "state-CT.csv",
+    "retrieved": "2026-12-09",
+    "bytes": 1768,
+    "sha256": "8508eb2645b80e1c8dd9786bebd4d346149d4623cc8195fde348a6a3c381a563",
+    "note": "Connecticut January-December Precipitation"
+  },
+  {
+    "url": "https://www.ncei.noaa.gov/access/monitoring/climate-at-a-glance/statewide/time-series/7/pcp/ann/12/1895-2026/data.csv",
+    "file": "state-DE.csv",
+    "retrieved": "2026-12-09",
+    "bytes": 1769,
+    "sha256": "28e60889a9096328a7f38629f87597d3e576c9e047153a1e2b947818e908fe0d",
+    "note": "Delaware January-December Precipitation"
+  },
+  {
+    "url": "https://www.ncei.noaa.gov/access/monitoring/climate-at-a-glance/statewide/time-series/8/pcp/ann/12/1895-2026/data.csv",
+    "file": "state-FL.csv",
+    "retrieved": "2026-12-09",
+    "bytes": 1761,
+    "sha256": "3a9dc01e62314085ac16144438df974e83b15206ebdd26237e137055653e52c7",
+    "note": "Florida January-December Precipitation"
+  },
+  {
+    "url": "https://www.ncei.noaa.gov/access/monitoring/climate-at-a-glance/statewide/time-series/9/pcp/ann/12/1895-2026/data.csv",
+    "file": "state-GA.csv",
+    "retrieved": "2026-12-09",
+    "bytes": 1757,
+    "sha256": "82317e198ad85fda40e539777ce3ed1f7525abbb64afb4148cb52e680c4fd4aa",
+    "note": "Georgia January-December Precipitation"
+  },
+  {
+    "url": "https://www.ncei.noaa.gov/access/monitoring/climate-at-a-glance/statewide/time-series/10/pcp/ann/12/1895-2026/data.csv",
+    "file": "state-ID.csv",
+    "retrieved": "2026-12-09",
+    "bytes": 1775,
+    "sha256": "b156ce8184ab8dc50038f848e368f272a7337df09e78785dca55eda7afca7a3b",
+    "note": "Idaho January-December Precipitation"
+  },
+  {
+    "url": "https://www.ncei.noaa.gov/access/monitoring/climate-at-a-glance/statewide/time-series/11/pcp/ann/12/1895-2026/data.csv",
+    "file": "state-IL.csv",
+    "retrieved": "2026-12-09",
+    "bytes": 1765,
+    "sha256": "5a263b3355a278b3eeb3e583832ad91f669af9491d64a08cddd59933a95fca28",
+    "note": "Illinois January-December Precipitation"
+  },
+  {
+    "url": "https://www.ncei.noaa.gov/access/monitoring/climate-at-a-glance/statewide/time-series/12/pcp/ann/12/1895-2026/data.csv",
+    "file": "state-IN.csv",
+    "retrieved": "2026-12-09",
+    "bytes": 1761,
+    "sha256": "a503e966bfe62bf319952606d05de6518b9b9c4f8aab4ba5bf150b68eb6e805d",
+    "note": "Indiana January-December Precipitation"
+  },
+  {
+    "url": "https://www.ncei.noaa.gov/access/monitoring/climate-at-a-glance/statewide/time-series/13/pcp/ann/12/1895-2026/data.csv",
+    "file": "state-IA.csv",
+    "retrieved": "2026-12-09",
+    "bytes": 1757,
+    "sha256": "fcf78c58e7ed33e0c260712d4af3a5b48dc4117dad60272b4be93894b373740b",
+    "note": "Iowa January-December Precipitation"
+  },
+  {
+    "url": "https://www.ncei.noaa.gov/access/monitoring/climate-at-a-glance/statewide/time-series/14/pcp/ann/12/1895-2026/data.csv",
+    "file": "state-KS.csv",
+    "retrieved": "2026-12-09",
+    "bytes": 1758,
+    "sha256": "2a4384914f159f82cd8110b1c7f01e2fb6b662900d01c272a6890e9ce3ccc3d9",
+    "note": "Kansas January-December Precipitation"
+  },
+  {
+    "url": "https://www.ncei.noaa.gov/access/monitoring/climate-at-a-glance/statewide/time-series/15/pcp/ann/12/1895-2026/data.csv",
+    "file": "state-KY.csv",
+    "retrieved": "2026-12-09",
+    "bytes": 1770,
+    "sha256": "e651b315bf126aedf82f0bb17f8b1ea006e012818e06a90b5fe46f5a34979252",
+    "note": "Kentucky January-December Precipitation"
+  },
+  {
+    "url": "https://www.ncei.noaa.gov/access/monitoring/climate-at-a-glance/statewide/time-series/16/pcp/ann/12/1895-2026/data.csv",
+    "file": "state-LA.csv",
+    "retrieved": "2026-12-09",
+    "bytes": 1760,
+    "sha256": "059c57f20cc86bce868d2e738fabe234cfd163315f01e400012e56f5f64e627b",
+    "note": "Louisiana January-December Precipitation"
+  },
+  {
+    "url": "https://www.ncei.noaa.gov/access/monitoring/climate-at-a-glance/statewide/time-series/17/pcp/ann/12/1895-2026/data.csv",
+    "file": "state-ME.csv",
+    "retrieved": "2026-12-09",
+    "bytes": 1763,
+    "sha256": "de4eedf9276fe8844f7de57c72515f90e904e83bd1daaa0c3672e7f52694b54e",
+    "note": "Maine January-December Precipitation"
+  },
+  {
+    "url": "https://www.ncei.noaa.gov/access/monitoring/climate-at-a-glance/statewide/time-series/18/pcp/ann/12/1895-2026/data.csv",
+    "file": "state-MD.csv",
+    "retrieved": "2026-12-09",
+    "bytes": 1763,
+    "sha256": "591609a48a7d7e60e26fbc3afc54a5cd47802ab4fefb4b4b16d5a36b778d68a7",
+    "note": "Maryland January-December Precipitation"
+  },
+  {
+    "url": "https://www.ncei.noaa.gov/access/monitoring/climate-at-a-glance/statewide/time-series/19/pcp/ann/12/1895-2026/data.csv",
+    "file": "state-MA.csv",
+    "retrieved": "2026-12-09",
+    "bytes": 1771,
+    "sha256": "95e2e937a53ab0327710124ab0f5856e533c67a8eef1c88058a28bf9bec34b23",
+    "note": "Massachusetts January-December Precipitation"
+  },
+  {
+    "url": "https://www.ncei.noaa.gov/access/monitoring/climate-at-a-glance/statewide/time-series/20/pcp/ann/12/1895-2026/data.csv",
+    "file": "state-MI.csv",
+    "retrieved": "2026-12-09",
+    "bytes": 1766,
+    "sha256": "35d3c23188bdb48184ac70ac2f0d67869f6d025dfcf79d0aaf98976e2953af48",
+    "note": "Michigan January-December Precipitation"
+  },
+  {
+    "url": "https://www.ncei.noaa.gov/access/monitoring/climate-at-a-glance/statewide/time-series/21/pcp/ann/12/1895-2026/data.csv",
+    "file": "state-MN.csv",
+    "retrieved": "2026-12-09",
+    "bytes": 1774,
+    "sha256": "5ae83dd67240a3bb087f03c707e65b759ecbc89a7eeadcb8d7effc88a272bc4f",
+    "note": "Minnesota January-December Precipitation"
+  },
+  {
+    "url": "https://www.ncei.noaa.gov/access/monitoring/climate-at-a-glance/statewide/time-series/22/pcp/ann/12/1895-2026/data.csv",
+    "file": "state-MS.csv",
+    "retrieved": "2026-12-09",
+    "bytes": 1774,
+    "sha256": "b49ff432aec6f787c7a91f7559ee59b42a66a6e689c42bdd618fb33ffab0d016",
+    "note": "Mississippi January-December Precipitation"
+  },
+  {
+    "url": "https://www.ncei.noaa.gov/access/monitoring/climate-at-a-glance/statewide/time-series/23/pcp/ann/12/1895-2026/data.csv",
+    "file": "state-MO.csv",
+    "retrieved": "2026-12-09",
+    "bytes": 1762,
+    "sha256": "e6f975cceab0b99ba6a163370430c049c016ce74e482440217e2caed34d9d3fa",
+    "note": "Missouri January-December Precipitation"
+  },
+  {
+    "url": "https://www.ncei.noaa.gov/access/monitoring/climate-at-a-glance/statewide/time-series/24/pcp/ann/12/1895-2026/data.csv",
+    "file": "state-MT.csv",
+    "retrieved": "2026-12-09",
+    "bytes": 1766,
+    "sha256": "bc6d0264d7d7c32ebb94f3db95e5c692eee6aa5cc423e544796df61cb054bf58",
+    "note": "Montana January-December Precipitation"
+  },
+  {
+    "url": "https://www.ncei.noaa.gov/access/monitoring/climate-at-a-glance/statewide/time-series/25/pcp/ann/12/1895-2026/data.csv",
+    "file": "state-NE.csv",
+    "retrieved": "2026-12-09",
+    "bytes": 1760,
+    "sha256": "8f569dd0ffb3ad5d5c01e7abd4b796c7ade2143f1bd20caed25f505697823391",
+    "note": "Nebraska January-December Precipitation"
+  },
+  {
+    "url": "https://www.ncei.noaa.gov/access/monitoring/climate-at-a-glance/statewide/time-series/26/pcp/ann/12/1895-2026/data.csv",
+    "file": "state-NV.csv",
+    "retrieved": "2026-12-09",
+    "bytes": 1700,
+    "sha256": "345fe82ae5f9f3b6faabfa14f49028a2deff6156d0c1d9bdeb921aad3517650e",
+    "note": "Nevada January-December Precipitation"
+  },
+  {
+    "url": "https://www.ncei.noaa.gov/access/monitoring/climate-at-a-glance/statewide/time-series/27/pcp/ann/12/1895-2026/data.csv",
+    "file": "state-NH.csv",
+    "retrieved": "2026-12-09",
+    "bytes": 1775,
+    "sha256": "e70d59b3d90258a8148990ec518d1a4a9c5abfa320a1a4fbdcbfc7edf546a3c9",
+    "note": "New Hampshire January-December Precipitation"
+  },
+  {
+    "url": "https://www.ncei.noaa.gov/access/monitoring/climate-at-a-glance/statewide/time-series/28/pcp/ann/12/1895-2026/data.csv",
+    "file": "state-NJ.csv",
+    "retrieved": "2026-12-09",
+    "bytes": 1771,
+    "sha256": "6ec6358fc8fe8c4b1c825d3916192968ef4d25f3d1b58bd8a6efa01534478b1e",
+    "note": "New Jersey January-December Precipitation"
+  },
+  {
+    "url": "https://www.ncei.noaa.gov/access/monitoring/climate-at-a-glance/statewide/time-series/29/pcp/ann/12/1895-2026/data.csv",
+    "file": "state-NM.csv",
+    "retrieved": "2026-12-09",
+    "bytes": 1752,
+    "sha256": "85ae883b7fed570801367d2d1050513e0f2bb0b89acb15a8879ab2934938e0a4",
+    "note": "New Mexico January-December Precipitation"
+  },
+  {
+    "url": "https://www.ncei.noaa.gov/access/monitoring/climate-at-a-glance/statewide/time-series/30/pcp/ann/12/1895-2026/data.csv",
+    "file": "state-NY.csv",
+    "retrieved": "2026-12-09",
+    "bytes": 1775,
+    "sha256": "28fb617dac62a3995ca1ea335683999d853a274930b69f16ff524ea251c44ec1",
+    "note": "New York January-December Precipitation"
+  },
+  {
+    "url": "https://www.ncei.noaa.gov/access/monitoring/climate-at-a-glance/statewide/time-series/31/pcp/ann/12/1895-2026/data.csv",
+    "file": "state-NC.csv",
+    "retrieved": "2026-12-09",
+    "bytes": 1780,
+    "sha256": "66b99c31e8d882f03b7dc6e1396a7bce31cdd25e84c8aae78a6397e6d84614dd",
+    "note": "North Carolina January-December Precipitation"
+  },
+  {
+    "url": "https://www.ncei.noaa.gov/access/monitoring/climate-at-a-glance/statewide/time-series/32/pcp/ann/12/1895-2026/data.csv",
+    "file": "state-ND.csv",
+    "retrieved": "2026-12-09",
+    "bytes": 1776,
+    "sha256": "c9cc0869b7d7bc441870f77229a65dc158a6b6d0118939b6f8a7539b59e92001",
+    "note": "North Dakota January-December Precipitation"
+  },
+  {
+    "url": "https://www.ncei.noaa.gov/access/monitoring/climate-at-a-glance/statewide/time-series/33/pcp/ann/12/1895-2026/data.csv",
+    "file": "state-OH.csv",
+    "retrieved": "2026-12-09",
+    "bytes": 1769,
+    "sha256": "e7823031be31161b52c524b5c0a256eaf561829a879b09f76340dc5b22d48630",
+    "note": "Ohio January-December Precipitation"
+  },
+  {
+    "url": "https://www.ncei.noaa.gov/access/monitoring/climate-at-a-glance/statewide/time-series/34/pcp/ann/12/1895-2026/data.csv",
+    "file": "state-OK.csv",
+    "retrieved": "2026-12-09",
+    "bytes": 1772,
+    "sha256": "2816f9a83554ac74e86e3217d5f6f0246ee404fb9bc50ac7ec72922da0c5ee97",
+    "note": "Oklahoma January-December Precipitation"
+  },
+  {
+    "url": "https://www.ncei.noaa.gov/access/monitoring/climate-at-a-glance/statewide/time-series/35/pcp/ann/12/1895-2026/data.csv",
+    "file": "state-OR.csv",
+    "retrieved": "2026-12-09",
+    "bytes": 1772,
+    "sha256": "853a943dbef7b4842d60c6af027b59dcf0a806098e65eb47d9bb6a6ebbd0471d",
+    "note": "Oregon January-December Precipitation"
+  },
+  {
+    "url": "https://www.ncei.noaa.gov/access/monitoring/climate-at-a-glance/statewide/time-series/36/pcp/ann/12/1895-2026/data.csv",
+    "file": "state-PA.csv",
+    "retrieved": "2026-12-09",
+    "bytes": 1772,
+    "sha256": "f4dedab76926a50148b162c2fa103ab826bdce6c52616d69a3a0159dc7f81281",
+    "note": "Pennsylvania January-December Precipitation"
+  },
+  {
+    "url": "https://www.ncei.noaa.gov/access/monitoring/climate-at-a-glance/statewide/time-series/37/pcp/ann/12/1895-2026/data.csv",
+    "file": "state-RI.csv",
+    "retrieved": "2026-12-09",
+    "bytes": 1767,
+    "sha256": "b55799bf341ab0045d5888b1f41b3d6cd29fe1f6d486cc90dad318dd6fb2f918",
+    "note": "Rhode Island January-December Precipitation"
+  },
+  {
+    "url": "https://www.ncei.noaa.gov/access/monitoring/climate-at-a-glance/statewide/time-series/38/pcp/ann/12/1895-2026/data.csv",
+    "file": "state-SC.csv",
+    "retrieved": "2026-12-09",
+    "bytes": 1777,
+    "sha256": "01f2f83a94b870953b1a6bfd422b97c06ea1d89b8cec6fe38b813a717731b834",
+    "note": "South Carolina January-December Precipitation"
+  },
+  {
+    "url": "https://www.ncei.noaa.gov/access/monitoring/climate-at-a-glance/statewide/time-series/39/pcp/ann/12/1895-2026/data.csv",
+    "file": "state-SD.csv",
+    "retrieved": "2026-12-09",
+    "bytes": 1770,
+    "sha256": "a65056cb4285e1dcbb0cd08885d5a00346e4e535e4d912679c649a739bf41586",
+    "note": "South Dakota January-December Precipitation"
+  },
+  {
+    "url": "https://www.ncei.noaa.gov/access/monitoring/climate-at-a-glance/statewide/time-series/40/pcp/ann/12/1895-2026/data.csv",
+    "file": "state-TN.csv",
+    "retrieved": "2026-12-09",
+    "bytes": 1765,
+    "sha256": "1d73b4fb37c88f96d0b79c14a01134c0ca6869d824716d41585a3cd5ffce32a3",
+    "note": "Tennessee January-December Precipitation"
+  },
+  {
+    "url": "https://www.ncei.noaa.gov/access/monitoring/climate-at-a-glance/statewide/time-series/41/pcp/ann/12/1895-2026/data.csv",
+    "file": "state-TX.csv",
+    "retrieved": "2026-12-09",
+    "bytes": 1760,
+    "sha256": "76778764a62e50a665ec98e76d2c9ca3ed327cd52acfa1588018a1f6b6561a65",
+    "note": "Texas January-December Precipitation"
+  },
+  {
+    "url": "https://www.ncei.noaa.gov/access/monitoring/climate-at-a-glance/statewide/time-series/42/pcp/ann/12/1895-2026/data.csv",
+    "file": "state-UT.csv",
+    "retrieved": "2026-12-09",
+    "bytes": 1748,
+    "sha256": "1f864e0c12ad0a0b0d85ec45c6af8411327b3a00eb32c5d444e8cfe29e35f028",
+    "note": "Utah January-December Precipitation"
+  },
+  {
+    "url": "https://www.ncei.noaa.gov/access/monitoring/climate-at-a-glance/statewide/time-series/43/pcp/ann/12/1895-2026/data.csv",
+    "file": "state-VT.csv",
+    "retrieved": "2026-12-09",
+    "bytes": 1769,
+    "sha256": "6b78ce38937d83640c3ef6b2f02cb57eff97df1a0a897230afea1f40bcc9d6aa",
+    "note": "Vermont January-December Precipitation"
+  },
+  {
+    "url": "https://www.ncei.noaa.gov/access/monitoring/climate-at-a-glance/statewide/time-series/44/pcp/ann/12/1895-2026/data.csv",
+    "file": "state-VA.csv",
+    "retrieved": "2026-12-09",
+    "bytes": 1772,
+    "sha256": "d459f575343df49d1291ac7594ac1c2806e15aee8aea2bea9c8d396ebec3f5f9",
+    "note": "Virginia January-December Precipitation"
+  },
+  {
+    "url": "https://www.ncei.noaa.gov/access/monitoring/climate-at-a-glance/statewide/time-series/45/pcp/ann/12/1895-2026/data.csv",
+    "file": "state-WA.csv",
+    "retrieved": "2026-12-09",
+    "bytes": 1774,
+    "sha256": "5e811b77e6e8be5f99f63f9123a2ad7bc254d65d83bbf6d2da82de7f6c2e35b0",
+    "note": "Washington January-December Precipitation"
+  },
+  {
+    "url": "https://www.ncei.noaa.gov/access/monitoring/climate-at-a-glance/statewide/time-series/46/pcp/ann/12/1895-2026/data.csv",
+    "file": "state-WV.csv",
+    "retrieved": "2026-12-09",
+    "bytes": 1773,
+    "sha256": "0489798e9a55d9ed261c24f29c60fc24fb1e4252a676ea4bcaa4d400d7a90369",
+    "note": "West Virginia January-December Precipitation"
+  },
+  {
+    "url": "https://www.ncei.noaa.gov/access/monitoring/climate-at-a-glance/statewide/time-series/47/pcp/ann/12/1895-2026/data.csv",
+    "file": "state-WI.csv",
+    "retrieved": "2026-12-09",
+    "bytes": 1770,
+    "sha256": "3dcf02a4b41f77dce59310823eacb69e61f9ea48e68e47659999c820aa1e06e9",
+    "note": "Wisconsin January-December Precipitation"
+  },
+  {
+    "url": "https://www.ncei.noaa.gov/access/monitoring/climate-at-a-glance/statewide/time-series/48/pcp/ann/12/1895-2026/data.csv",
+    "file": "state-WY.csv",
+    "retrieved": "2026-12-09",
+    "bytes": 1764,
+    "sha256": "621c2d844489d1febb7c1449c9df09be5394c69fc2012d4eb0e07a17d3efb602",
+    "note": "Wyoming January-December Precipitation"
+  },
+  {
+    "url": "https://www.ncei.noaa.gov/access/monitoring/climate-at-a-glance/statewide/time-series/50/pcp/ann/12/1895-2026/data.csv",
+    "file": "state-AK.csv",
+    "retrieved": "2026-12-09",
+    "bytes": 1375,
+    "sha256": "d9fdf33c3ae42c1d030a2e2c1b254ce911167e29e805622c8688c7fdc1fdc651",
+    "note": "Alaska January-December Precipitation"
+  },
+  {
+    "url": "https://www.ncei.noaa.gov/access/monitoring/climate-at-a-glance/statewide/time-series/51/pcp/ann/12/1895-2026/data.csv",
+    "file": "state-HI.csv",
+    "retrieved": "2026-12-09",
+    "bytes": 531,
+    "sha256": "573bc3ce7ba7c90b80e4bb72ad939ef94a3d4597e06eb301f305dd853b353780",
+    "note": "Hawaii January-December Precipitation"
+  },
+  {
+    "url": "https://www.ncei.noaa.gov/access/metadata/landing-page/bin/iso?id=gov.noaa.ncdc:C00005",
+    "file": "ncei-nclimdiv-metadata.html",
+    "retrieved": "2026-12-09",
+    "bytes": 38550,
+    "sha256": "15b4d59f2a41419fcad368f1ea1f78eaf5588f026652bb2406dbaafd46856d08",
+    "note": "script blocks emptied"
+  }
+]

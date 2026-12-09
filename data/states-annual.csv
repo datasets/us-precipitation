@@ -1,0 +1,6425 @@
+state,usps,year,precip_in
+Alabama,AL,1895,50.4
+Alabama,AL,1896,46.16
+Alabama,AL,1897,48.36
+Alabama,AL,1898,48.84
+Alabama,AL,1899,48.39
+Alabama,AL,1900,65.85
+Alabama,AL,1901,57.09
+Alabama,AL,1902,50.34
+Alabama,AL,1903,51.42
+Alabama,AL,1904,40.6
+Alabama,AL,1905,55.61
+Alabama,AL,1906,56.17
+Alabama,AL,1907,57.23
+Alabama,AL,1908,49.81
+Alabama,AL,1909,58.62
+Alabama,AL,1910,46.19
+Alabama,AL,1911,54.18
+Alabama,AL,1912,66.56
+Alabama,AL,1913,52.15
+Alabama,AL,1914,45.33
+Alabama,AL,1915,53.17
+Alabama,AL,1916,54.53
+Alabama,AL,1917,53.4
+Alabama,AL,1918,55.77
+Alabama,AL,1919,65.98
+Alabama,AL,1920,64.24
+Alabama,AL,1921,45.44
+Alabama,AL,1922,58.55
+Alabama,AL,1923,61.3
+Alabama,AL,1924,47.7
+Alabama,AL,1925,46.55
+Alabama,AL,1926,59.48
+Alabama,AL,1927,46.92
+Alabama,AL,1928,56.53
+Alabama,AL,1929,75.07
+Alabama,AL,1930,45.8
+Alabama,AL,1931,43.84
+Alabama,AL,1932,65.53
+Alabama,AL,1933,47.18
+Alabama,AL,1934,55.95
+Alabama,AL,1935,49.04
+Alabama,AL,1936,59.05
+Alabama,AL,1937,59.2
+Alabama,AL,1938,48.46
+Alabama,AL,1939,59.57
+Alabama,AL,1940,54.86
+Alabama,AL,1941,46.18
+Alabama,AL,1942,53.7
+Alabama,AL,1943,48.41
+Alabama,AL,1944,60.46
+Alabama,AL,1945,56.43
+Alabama,AL,1946,65.71
+Alabama,AL,1947,61.61
+Alabama,AL,1948,67.64
+Alabama,AL,1949,57.36
+Alabama,AL,1950,53.04
+Alabama,AL,1951,52.92
+Alabama,AL,1952,46.7
+Alabama,AL,1953,59.45
+Alabama,AL,1954,35.4
+Alabama,AL,1955,48.16
+Alabama,AL,1956,53.72
+Alabama,AL,1957,58.86
+Alabama,AL,1958,49.22
+Alabama,AL,1959,56.11
+Alabama,AL,1960,51.02
+Alabama,AL,1961,69.83
+Alabama,AL,1962,50.1
+Alabama,AL,1963,48.82
+Alabama,AL,1964,66.5
+Alabama,AL,1965,48.78
+Alabama,AL,1966,55.82
+Alabama,AL,1967,55.81
+Alabama,AL,1968,45.21
+Alabama,AL,1969,52.57
+Alabama,AL,1970,53.89
+Alabama,AL,1971,60.07
+Alabama,AL,1972,55.96
+Alabama,AL,1973,67.17
+Alabama,AL,1974,60.4
+Alabama,AL,1975,74.76
+Alabama,AL,1976,55.98
+Alabama,AL,1977,57.87
+Alabama,AL,1978,49.5
+Alabama,AL,1979,67.92
+Alabama,AL,1980,58.48
+Alabama,AL,1981,45.8
+Alabama,AL,1982,61.13
+Alabama,AL,1983,70.37
+Alabama,AL,1984,50.53
+Alabama,AL,1985,51.31
+Alabama,AL,1986,47.77
+Alabama,AL,1987,48.13
+Alabama,AL,1988,51.1
+Alabama,AL,1989,65.2
+Alabama,AL,1990,56.87
+Alabama,AL,1991,63.25
+Alabama,AL,1992,59.79
+Alabama,AL,1993,50.28
+Alabama,AL,1994,60.33
+Alabama,AL,1995,59.57
+Alabama,AL,1996,58.33
+Alabama,AL,1997,62.96
+Alabama,AL,1998,59.26
+Alabama,AL,1999,49.01
+Alabama,AL,2000,42.49
+Alabama,AL,2001,59.04
+Alabama,AL,2002,57.13
+Alabama,AL,2003,63.72
+Alabama,AL,2004,59.88
+Alabama,AL,2005,57.08
+Alabama,AL,2006,47.54
+Alabama,AL,2007,37.86
+Alabama,AL,2008,53.07
+Alabama,AL,2009,73.77
+Alabama,AL,2010,47.19
+Alabama,AL,2011,50.71
+Alabama,AL,2012,53.38
+Alabama,AL,2013,64.7
+Alabama,AL,2014,56.03
+Alabama,AL,2015,61.36
+Alabama,AL,2016,45.01
+Alabama,AL,2017,64.19
+Alabama,AL,2018,64.4
+Alabama,AL,2019,56.3
+Alabama,AL,2020,68.67
+Alabama,AL,2021,65.16
+Alabama,AL,2022,57.85
+Alabama,AL,2023,51.12
+Alabama,AL,2024,56.51
+Alabama,AL,2025,51.74
+Arizona,AZ,1895,11.41
+Arizona,AZ,1896,12.19
+Arizona,AZ,1897,11.7
+Arizona,AZ,1898,10.6
+Arizona,AZ,1899,7.56
+Arizona,AZ,1900,8.1
+Arizona,AZ,1901,9.22
+Arizona,AZ,1902,8.65
+Arizona,AZ,1903,8.17
+Arizona,AZ,1904,8.97
+Arizona,AZ,1905,22.77
+Arizona,AZ,1906,15.95
+Arizona,AZ,1907,13.75
+Arizona,AZ,1908,15.9
+Arizona,AZ,1909,14.02
+Arizona,AZ,1910,9.8
+Arizona,AZ,1911,15.24
+Arizona,AZ,1912,12.72
+Arizona,AZ,1913,11.46
+Arizona,AZ,1914,15.72
+Arizona,AZ,1915,15.33
+Arizona,AZ,1916,15.34
+Arizona,AZ,1917,11.1
+Arizona,AZ,1918,13.59
+Arizona,AZ,1919,16.47
+Arizona,AZ,1920,12.83
+Arizona,AZ,1921,13.64
+Arizona,AZ,1922,12.13
+Arizona,AZ,1923,15.2
+Arizona,AZ,1924,8.19
+Arizona,AZ,1925,11.95
+Arizona,AZ,1926,14.35
+Arizona,AZ,1927,14.44
+Arizona,AZ,1928,9.1
+Arizona,AZ,1929,10.37
+Arizona,AZ,1930,13.43
+Arizona,AZ,1931,17.52
+Arizona,AZ,1932,12.42
+Arizona,AZ,1933,11.1
+Arizona,AZ,1934,9.85
+Arizona,AZ,1935,14.39
+Arizona,AZ,1936,12.88
+Arizona,AZ,1937,11.63
+Arizona,AZ,1938,11.61
+Arizona,AZ,1939,11.43
+Arizona,AZ,1940,15.97
+Arizona,AZ,1941,19.79
+Arizona,AZ,1942,8.84
+Arizona,AZ,1943,11.42
+Arizona,AZ,1944,12.05
+Arizona,AZ,1945,10.5
+Arizona,AZ,1946,12.57
+Arizona,AZ,1947,8.84
+Arizona,AZ,1948,9.7
+Arizona,AZ,1949,12.48
+Arizona,AZ,1950,7
+Arizona,AZ,1951,14.5
+Arizona,AZ,1952,14.27
+Arizona,AZ,1953,8.16
+Arizona,AZ,1954,11.72
+Arizona,AZ,1955,11.28
+Arizona,AZ,1956,6.04
+Arizona,AZ,1957,14.75
+Arizona,AZ,1958,13.66
+Arizona,AZ,1959,13.03
+Arizona,AZ,1960,9.86
+Arizona,AZ,1961,11.36
+Arizona,AZ,1962,10.07
+Arizona,AZ,1963,11.56
+Arizona,AZ,1964,11.13
+Arizona,AZ,1965,17.79
+Arizona,AZ,1966,11.21
+Arizona,AZ,1967,13.95
+Arizona,AZ,1968,10.29
+Arizona,AZ,1969,12.5
+Arizona,AZ,1970,11.06
+Arizona,AZ,1971,11.61
+Arizona,AZ,1972,11.97
+Arizona,AZ,1973,10.89
+Arizona,AZ,1974,10.99
+Arizona,AZ,1975,10.16
+Arizona,AZ,1976,11.62
+Arizona,AZ,1977,10.61
+Arizona,AZ,1978,20.13
+Arizona,AZ,1979,12.21
+Arizona,AZ,1980,13.58
+Arizona,AZ,1981,12.47
+Arizona,AZ,1982,16.52
+Arizona,AZ,1983,18.97
+Arizona,AZ,1984,15.88
+Arizona,AZ,1985,13.9
+Arizona,AZ,1986,13.87
+Arizona,AZ,1987,13.28
+Arizona,AZ,1988,12.64
+Arizona,AZ,1989,7.67
+Arizona,AZ,1990,14.08
+Arizona,AZ,1991,12.91
+Arizona,AZ,1992,18.15
+Arizona,AZ,1993,16.77
+Arizona,AZ,1994,12.45
+Arizona,AZ,1995,11.44
+Arizona,AZ,1996,8.74
+Arizona,AZ,1997,12.71
+Arizona,AZ,1998,14.44
+Arizona,AZ,1999,10.37
+Arizona,AZ,2000,11.13
+Arizona,AZ,2001,10.79
+Arizona,AZ,2002,6.97
+Arizona,AZ,2003,10.51
+Arizona,AZ,2004,13.52
+Arizona,AZ,2005,13.09
+Arizona,AZ,2006,9.76
+Arizona,AZ,2007,10.99
+Arizona,AZ,2008,12.31
+Arizona,AZ,2009,7.03
+Arizona,AZ,2010,13.91
+Arizona,AZ,2011,9.63
+Arizona,AZ,2012,9.56
+Arizona,AZ,2013,12.13
+Arizona,AZ,2014,11.07
+Arizona,AZ,2015,14.39
+Arizona,AZ,2016,12.28
+Arizona,AZ,2017,9.47
+Arizona,AZ,2018,11.67
+Arizona,AZ,2019,14.69
+Arizona,AZ,2020,6.56
+Arizona,AZ,2021,12.57
+Arizona,AZ,2022,12.07
+Arizona,AZ,2023,11.03
+Arizona,AZ,2024,9.84
+Arizona,AZ,2025,9.77
+Arkansas,AR,1895,45.38
+Arkansas,AR,1896,38.52
+Arkansas,AR,1897,44.92
+Arkansas,AR,1898,56.01
+Arkansas,AR,1899,41.46
+Arkansas,AR,1900,47.5
+Arkansas,AR,1901,35.61
+Arkansas,AR,1902,52.91
+Arkansas,AR,1903,44.97
+Arkansas,AR,1904,43.19
+Arkansas,AR,1905,64.14
+Arkansas,AR,1906,57.67
+Arkansas,AR,1907,50.66
+Arkansas,AR,1908,50.89
+Arkansas,AR,1909,45.26
+Arkansas,AR,1910,45.59
+Arkansas,AR,1911,49.8
+Arkansas,AR,1912,47.73
+Arkansas,AR,1913,54.18
+Arkansas,AR,1914,43.21
+Arkansas,AR,1915,53.95
+Arkansas,AR,1916,43.93
+Arkansas,AR,1917,40.68
+Arkansas,AR,1918,44.64
+Arkansas,AR,1919,55.27
+Arkansas,AR,1920,54.45
+Arkansas,AR,1921,48.94
+Arkansas,AR,1922,45.67
+Arkansas,AR,1923,59.87
+Arkansas,AR,1924,37.36
+Arkansas,AR,1925,41.67
+Arkansas,AR,1926,48.73
+Arkansas,AR,1927,64.55
+Arkansas,AR,1928,50.31
+Arkansas,AR,1929,46.21
+Arkansas,AR,1930,46.56
+Arkansas,AR,1931,48.53
+Arkansas,AR,1932,51.44
+Arkansas,AR,1933,49.2
+Arkansas,AR,1934,43.07
+Arkansas,AR,1935,55.75
+Arkansas,AR,1936,34.75
+Arkansas,AR,1937,55.24
+Arkansas,AR,1938,48.98
+Arkansas,AR,1939,50.31
+Arkansas,AR,1940,45.67
+Arkansas,AR,1941,45.97
+Arkansas,AR,1942,48.61
+Arkansas,AR,1943,34.76
+Arkansas,AR,1944,55.21
+Arkansas,AR,1945,67.86
+Arkansas,AR,1946,58.39
+Arkansas,AR,1947,41.25
+Arkansas,AR,1948,50.39
+Arkansas,AR,1949,57.51
+Arkansas,AR,1950,60.04
+Arkansas,AR,1951,52.66
+Arkansas,AR,1952,42.99
+Arkansas,AR,1953,44.57
+Arkansas,AR,1954,37.79
+Arkansas,AR,1955,42.47
+Arkansas,AR,1956,42.04
+Arkansas,AR,1957,71.78
+Arkansas,AR,1958,55.25
+Arkansas,AR,1959,48.11
+Arkansas,AR,1960,45.49
+Arkansas,AR,1961,55.72
+Arkansas,AR,1962,45.8
+Arkansas,AR,1963,32.8
+Arkansas,AR,1964,45.91
+Arkansas,AR,1965,43.95
+Arkansas,AR,1966,46
+Arkansas,AR,1967,47.67
+Arkansas,AR,1968,58.33
+Arkansas,AR,1969,46.36
+Arkansas,AR,1970,49.57
+Arkansas,AR,1971,42.71
+Arkansas,AR,1972,49.03
+Arkansas,AR,1973,70.01
+Arkansas,AR,1974,58.81
+Arkansas,AR,1975,53.46
+Arkansas,AR,1976,41.03
+Arkansas,AR,1977,46.41
+Arkansas,AR,1978,49.27
+Arkansas,AR,1979,60.26
+Arkansas,AR,1980,40.1
+Arkansas,AR,1981,43.09
+Arkansas,AR,1982,57.8
+Arkansas,AR,1983,46.51
+Arkansas,AR,1984,61.18
+Arkansas,AR,1985,48.93
+Arkansas,AR,1986,46.39
+Arkansas,AR,1987,53.1
+Arkansas,AR,1988,46.03
+Arkansas,AR,1989,51.35
+Arkansas,AR,1990,66.91
+Arkansas,AR,1991,61.52
+Arkansas,AR,1992,48.26
+Arkansas,AR,1993,52.04
+Arkansas,AR,1994,54.39
+Arkansas,AR,1995,42.85
+Arkansas,AR,1996,51.76
+Arkansas,AR,1997,51.93
+Arkansas,AR,1998,49.17
+Arkansas,AR,1999,43.8
+Arkansas,AR,2000,45.7
+Arkansas,AR,2001,55.41
+Arkansas,AR,2002,52.83
+Arkansas,AR,2003,44.84
+Arkansas,AR,2004,57.02
+Arkansas,AR,2005,35.75
+Arkansas,AR,2006,49.33
+Arkansas,AR,2007,46.7
+Arkansas,AR,2008,60.48
+Arkansas,AR,2009,72.2
+Arkansas,AR,2010,38.79
+Arkansas,AR,2011,55.84
+Arkansas,AR,2012,39.81
+Arkansas,AR,2013,54.24
+Arkansas,AR,2014,47.91
+Arkansas,AR,2015,67.31
+Arkansas,AR,2016,50.44
+Arkansas,AR,2017,50.26
+Arkansas,AR,2018,64.32
+Arkansas,AR,2019,65.65
+Arkansas,AR,2020,63.82
+Arkansas,AR,2021,50.23
+Arkansas,AR,2022,51.69
+Arkansas,AR,2023,52.33
+Arkansas,AR,2024,54.69
+Arkansas,AR,2025,51.56
+California,CA,1895,22.88
+California,CA,1896,29.51
+California,CA,1897,21.95
+California,CA,1898,12.47
+California,CA,1899,24.81
+California,CA,1900,20.05
+California,CA,1901,22.44
+California,CA,1902,24.82
+California,CA,1903,20.73
+California,CA,1904,28.23
+California,CA,1905,20.36
+California,CA,1906,33.49
+California,CA,1907,28.82
+California,CA,1908,16.98
+California,CA,1909,34.46
+California,CA,1910,14.79
+California,CA,1911,24.42
+California,CA,1912,18.95
+California,CA,1913,21.61
+California,CA,1914,25.56
+California,CA,1915,26.96
+California,CA,1916,26.12
+California,CA,1917,14.22
+California,CA,1918,20.33
+California,CA,1919,18.64
+California,CA,1920,22.94
+California,CA,1921,21.88
+California,CA,1922,24.29
+California,CA,1923,13.61
+California,CA,1924,15.26
+California,CA,1925,19.78
+California,CA,1926,24.16
+California,CA,1927,24.96
+California,CA,1928,17.23
+California,CA,1929,13.34
+California,CA,1930,16.69
+California,CA,1931,22.97
+California,CA,1932,14.79
+California,CA,1933,18.7
+California,CA,1934,17.43
+California,CA,1935,21.16
+California,CA,1936,23.95
+California,CA,1937,27.8
+California,CA,1938,28.67
+California,CA,1939,15.33
+California,CA,1940,32.67
+California,CA,1941,34.86
+California,CA,1942,22.47
+California,CA,1943,22.78
+California,CA,1944,22.3
+California,CA,1945,26.38
+California,CA,1946,16.52
+California,CA,1947,13.17
+California,CA,1948,20.22
+California,CA,1949,15.22
+California,CA,1950,25.94
+California,CA,1951,23.59
+California,CA,1952,27.97
+California,CA,1953,17.19
+California,CA,1954,23
+California,CA,1955,23.71
+California,CA,1956,17.85
+California,CA,1957,24.55
+California,CA,1958,27.76
+California,CA,1959,15.21
+California,CA,1960,21.77
+California,CA,1961,16.53
+California,CA,1962,22.1
+California,CA,1963,24.74
+California,CA,1964,22.27
+California,CA,1965,21.98
+California,CA,1966,18.72
+California,CA,1967,23.75
+California,CA,1968,20.37
+California,CA,1969,30.6
+California,CA,1970,27.81
+California,CA,1971,18.24
+California,CA,1972,17.21
+California,CA,1973,28.93
+California,CA,1974,21.35
+California,CA,1975,20.94
+California,CA,1976,11.75
+California,CA,1977,17.53
+California,CA,1978,28.86
+California,CA,1979,24.63
+California,CA,1980,24.12
+California,CA,1981,26.24
+California,CA,1982,31.99
+California,CA,1983,42.46
+California,CA,1984,18.32
+California,CA,1985,14.7
+California,CA,1986,24.25
+California,CA,1987,19.7
+California,CA,1988,17.1
+California,CA,1989,14.95
+California,CA,1990,13.99
+California,CA,1991,19.79
+California,CA,1992,23.23
+California,CA,1993,26.7
+California,CA,1994,17.54
+California,CA,1995,35.2
+California,CA,1996,32.51
+California,CA,1997,20.6
+California,CA,1998,36.41
+California,CA,1999,17.63
+California,CA,2000,21.43
+California,CA,2001,23.02
+California,CA,2002,18.68
+California,CA,2003,21.63
+California,CA,2004,21.76
+California,CA,2005,30.1
+California,CA,2006,23.61
+California,CA,2007,13.83
+California,CA,2008,17.85
+California,CA,2009,17.05
+California,CA,2010,31.18
+California,CA,2011,18.79
+California,CA,2012,23.45
+California,CA,2013,7.93
+California,CA,2014,19.9
+California,CA,2015,15.04
+California,CA,2016,25.73
+California,CA,2017,28.17
+California,CA,2018,18.09
+California,CA,2019,29.12
+California,CA,2020,12.07
+California,CA,2021,18.93
+California,CA,2022,14.1
+California,CA,2023,27.38
+California,CA,2024,26.09
+California,CA,2025,23.49
+Colorado,CO,1895,19.62
+Colorado,CO,1896,16.02
+Colorado,CO,1897,21.66
+Colorado,CO,1898,16.91
+Colorado,CO,1899,16.55
+Colorado,CO,1900,14.72
+Colorado,CO,1901,15.81
+Colorado,CO,1902,15.94
+Colorado,CO,1903,16.19
+Colorado,CO,1904,17.01
+Colorado,CO,1905,21.05
+Colorado,CO,1906,22.55
+Colorado,CO,1907,17.49
+Colorado,CO,1908,18.44
+Colorado,CO,1909,20.74
+Colorado,CO,1910,14.43
+Colorado,CO,1911,18.66
+Colorado,CO,1912,19
+Colorado,CO,1913,17.39
+Colorado,CO,1914,20.52
+Colorado,CO,1915,21.06
+Colorado,CO,1916,19.47
+Colorado,CO,1917,15.64
+Colorado,CO,1918,20.37
+Colorado,CO,1919,18.97
+Colorado,CO,1920,19.02
+Colorado,CO,1921,20.58
+Colorado,CO,1922,16.35
+Colorado,CO,1923,22.28
+Colorado,CO,1924,15.23
+Colorado,CO,1925,17.29
+Colorado,CO,1926,17.62
+Colorado,CO,1927,21.28
+Colorado,CO,1928,18.23
+Colorado,CO,1929,18.62
+Colorado,CO,1930,18.24
+Colorado,CO,1931,15.35
+Colorado,CO,1932,15.97
+Colorado,CO,1933,16.97
+Colorado,CO,1934,12.58
+Colorado,CO,1935,17.52
+Colorado,CO,1936,17.18
+Colorado,CO,1937,16.23
+Colorado,CO,1938,21.17
+Colorado,CO,1939,12.39
+Colorado,CO,1940,18.63
+Colorado,CO,1941,25.53
+Colorado,CO,1942,20.44
+Colorado,CO,1943,16.23
+Colorado,CO,1944,18.69
+Colorado,CO,1945,18.8
+Colorado,CO,1946,18.53
+Colorado,CO,1947,20.41
+Colorado,CO,1948,18.36
+Colorado,CO,1949,19.33
+Colorado,CO,1950,14.4
+Colorado,CO,1951,19.07
+Colorado,CO,1952,15.77
+Colorado,CO,1953,16.48
+Colorado,CO,1954,13.97
+Colorado,CO,1955,15.33
+Colorado,CO,1956,13.65
+Colorado,CO,1957,25.41
+Colorado,CO,1958,16.67
+Colorado,CO,1959,17.98
+Colorado,CO,1960,15.99
+Colorado,CO,1961,19.61
+Colorado,CO,1962,15.18
+Colorado,CO,1963,15.31
+Colorado,CO,1964,15.48
+Colorado,CO,1965,23.03
+Colorado,CO,1966,14.44
+Colorado,CO,1967,18.76
+Colorado,CO,1968,15.4
+Colorado,CO,1969,21.93
+Colorado,CO,1970,17.22
+Colorado,CO,1971,16.93
+Colorado,CO,1972,17.38
+Colorado,CO,1973,18.55
+Colorado,CO,1974,14.61
+Colorado,CO,1975,16.54
+Colorado,CO,1976,14.56
+Colorado,CO,1977,15.83
+Colorado,CO,1978,17.86
+Colorado,CO,1979,19.3
+Colorado,CO,1980,17.81
+Colorado,CO,1981,18.79
+Colorado,CO,1982,19.84
+Colorado,CO,1983,21.92
+Colorado,CO,1984,20.55
+Colorado,CO,1985,20.51
+Colorado,CO,1986,19.83
+Colorado,CO,1987,18.82
+Colorado,CO,1988,16.74
+Colorado,CO,1989,14.74
+Colorado,CO,1990,19.9
+Colorado,CO,1991,18.65
+Colorado,CO,1992,18.53
+Colorado,CO,1993,19.9
+Colorado,CO,1994,17.13
+Colorado,CO,1995,21.79
+Colorado,CO,1996,19.85
+Colorado,CO,1997,22.24
+Colorado,CO,1998,18.77
+Colorado,CO,1999,20.03
+Colorado,CO,2000,16.91
+Colorado,CO,2001,16.81
+Colorado,CO,2002,11.85
+Colorado,CO,2003,16.44
+Colorado,CO,2004,18.93
+Colorado,CO,2005,18.95
+Colorado,CO,2006,18.67
+Colorado,CO,2007,18.71
+Colorado,CO,2008,17.46
+Colorado,CO,2009,18.79
+Colorado,CO,2010,18.19
+Colorado,CO,2011,17.62
+Colorado,CO,2012,12.31
+Colorado,CO,2013,18.79
+Colorado,CO,2014,19.14
+Colorado,CO,2015,21.73
+Colorado,CO,2016,17.08
+Colorado,CO,2017,18.91
+Colorado,CO,2018,14.96
+Colorado,CO,2019,18.91
+Colorado,CO,2020,12.23
+Colorado,CO,2021,17.1
+Colorado,CO,2022,16.48
+Colorado,CO,2023,19.05
+Colorado,CO,2024,19.22
+Colorado,CO,2025,15.84
+Connecticut,CT,1895,43.39
+Connecticut,CT,1896,43.62
+Connecticut,CT,1897,54.98
+Connecticut,CT,1898,57.26
+Connecticut,CT,1899,43.39
+Connecticut,CT,1900,48.03
+Connecticut,CT,1901,62.17
+Connecticut,CT,1902,53.41
+Connecticut,CT,1903,52
+Connecticut,CT,1904,44.29
+Connecticut,CT,1905,40.61
+Connecticut,CT,1906,47.37
+Connecticut,CT,1907,47.97
+Connecticut,CT,1908,42.34
+Connecticut,CT,1909,45.39
+Connecticut,CT,1910,40.92
+Connecticut,CT,1911,45.32
+Connecticut,CT,1912,46.56
+Connecticut,CT,1913,47.15
+Connecticut,CT,1914,37.57
+Connecticut,CT,1915,47
+Connecticut,CT,1916,43.26
+Connecticut,CT,1917,40.65
+Connecticut,CT,1918,42.76
+Connecticut,CT,1919,51.59
+Connecticut,CT,1920,57.43
+Connecticut,CT,1921,43.06
+Connecticut,CT,1922,45.53
+Connecticut,CT,1923,47.9
+Connecticut,CT,1924,39.82
+Connecticut,CT,1925,43.56
+Connecticut,CT,1926,44.3
+Connecticut,CT,1927,53.67
+Connecticut,CT,1928,45.04
+Connecticut,CT,1929,43.92
+Connecticut,CT,1930,35.58
+Connecticut,CT,1931,41.42
+Connecticut,CT,1932,48.61
+Connecticut,CT,1933,45.96
+Connecticut,CT,1934,53.11
+Connecticut,CT,1935,36.45
+Connecticut,CT,1936,53.81
+Connecticut,CT,1937,54.84
+Connecticut,CT,1938,60.18
+Connecticut,CT,1939,43.46
+Connecticut,CT,1940,47.76
+Connecticut,CT,1941,36.45
+Connecticut,CT,1942,52.01
+Connecticut,CT,1943,38.99
+Connecticut,CT,1944,44.04
+Connecticut,CT,1945,50.94
+Connecticut,CT,1946,39.16
+Connecticut,CT,1947,44.03
+Connecticut,CT,1948,46.84
+Connecticut,CT,1949,38.93
+Connecticut,CT,1950,44.25
+Connecticut,CT,1951,51.63
+Connecticut,CT,1952,50
+Connecticut,CT,1953,55.39
+Connecticut,CT,1954,50.11
+Connecticut,CT,1955,58.09
+Connecticut,CT,1956,44.6
+Connecticut,CT,1957,37
+Connecticut,CT,1958,50.96
+Connecticut,CT,1959,48.74
+Connecticut,CT,1960,47.85
+Connecticut,CT,1961,43.78
+Connecticut,CT,1962,40.27
+Connecticut,CT,1963,38.01
+Connecticut,CT,1964,35.07
+Connecticut,CT,1965,30.73
+Connecticut,CT,1966,37.59
+Connecticut,CT,1967,45.36
+Connecticut,CT,1968,44.03
+Connecticut,CT,1969,49.14
+Connecticut,CT,1970,39.03
+Connecticut,CT,1971,45.05
+Connecticut,CT,1972,62.58
+Connecticut,CT,1973,53.92
+Connecticut,CT,1974,47.34
+Connecticut,CT,1975,56.35
+Connecticut,CT,1976,46.86
+Connecticut,CT,1977,54.44
+Connecticut,CT,1978,46.77
+Connecticut,CT,1979,56.93
+Connecticut,CT,1980,40.33
+Connecticut,CT,1981,41.93
+Connecticut,CT,1982,47.69
+Connecticut,CT,1983,63.01
+Connecticut,CT,1984,51.45
+Connecticut,CT,1985,42.42
+Connecticut,CT,1986,46.7
+Connecticut,CT,1987,44.43
+Connecticut,CT,1988,42.94
+Connecticut,CT,1989,57.55
+Connecticut,CT,1990,55.68
+Connecticut,CT,1991,47.77
+Connecticut,CT,1992,48.79
+Connecticut,CT,1993,45.75
+Connecticut,CT,1994,50.41
+Connecticut,CT,1995,42.29
+Connecticut,CT,1996,60.3
+Connecticut,CT,1997,42.68
+Connecticut,CT,1998,50.08
+Connecticut,CT,1999,49.15
+Connecticut,CT,2000,48.74
+Connecticut,CT,2001,39.54
+Connecticut,CT,2002,47.42
+Connecticut,CT,2003,56.12
+Connecticut,CT,2004,48.61
+Connecticut,CT,2005,54.68
+Connecticut,CT,2006,57.01
+Connecticut,CT,2007,45.54
+Connecticut,CT,2008,59.53
+Connecticut,CT,2009,50.5
+Connecticut,CT,2010,48.54
+Connecticut,CT,2011,63.69
+Connecticut,CT,2012,39.39
+Connecticut,CT,2013,43.39
+Connecticut,CT,2014,45.01
+Connecticut,CT,2015,37.08
+Connecticut,CT,2016,36.73
+Connecticut,CT,2017,44.1
+Connecticut,CT,2018,62.16
+Connecticut,CT,2019,53.91
+Connecticut,CT,2020,43.37
+Connecticut,CT,2021,51.07
+Connecticut,CT,2022,43.84
+Connecticut,CT,2023,61.52
+Connecticut,CT,2024,52.03
+Connecticut,CT,2025,42.01
+Delaware,DE,1895,36.56
+Delaware,DE,1896,39.5
+Delaware,DE,1897,45.03
+Delaware,DE,1898,41.82
+Delaware,DE,1899,39.67
+Delaware,DE,1900,39.83
+Delaware,DE,1901,42.88
+Delaware,DE,1902,50.72
+Delaware,DE,1903,48.85
+Delaware,DE,1904,37.48
+Delaware,DE,1905,43.32
+Delaware,DE,1906,49.11
+Delaware,DE,1907,49.92
+Delaware,DE,1908,40.32
+Delaware,DE,1909,39.7
+Delaware,DE,1910,41.23
+Delaware,DE,1911,45.35
+Delaware,DE,1912,42.76
+Delaware,DE,1913,39.85
+Delaware,DE,1914,35.3
+Delaware,DE,1915,43.59
+Delaware,DE,1916,39.62
+Delaware,DE,1917,45.97
+Delaware,DE,1918,37.03
+Delaware,DE,1919,53.09
+Delaware,DE,1920,48.62
+Delaware,DE,1921,33.19
+Delaware,DE,1922,42.52
+Delaware,DE,1923,42.7
+Delaware,DE,1924,47.03
+Delaware,DE,1925,35.37
+Delaware,DE,1926,44.61
+Delaware,DE,1927,39.71
+Delaware,DE,1928,45.86
+Delaware,DE,1929,39.85
+Delaware,DE,1930,27.37
+Delaware,DE,1931,38.76
+Delaware,DE,1932,46.36
+Delaware,DE,1933,48.63
+Delaware,DE,1934,48.7
+Delaware,DE,1935,53.62
+Delaware,DE,1936,47.9
+Delaware,DE,1937,52.41
+Delaware,DE,1938,49.64
+Delaware,DE,1939,45.46
+Delaware,DE,1940,41.44
+Delaware,DE,1941,35.02
+Delaware,DE,1942,43.81
+Delaware,DE,1943,36.05
+Delaware,DE,1944,44.57
+Delaware,DE,1945,52.82
+Delaware,DE,1946,36.79
+Delaware,DE,1947,39.06
+Delaware,DE,1948,60.05
+Delaware,DE,1949,39.69
+Delaware,DE,1950,38.48
+Delaware,DE,1951,43.38
+Delaware,DE,1952,50.48
+Delaware,DE,1953,45.87
+Delaware,DE,1954,37.15
+Delaware,DE,1955,39.85
+Delaware,DE,1956,46.52
+Delaware,DE,1957,37.89
+Delaware,DE,1958,54.31
+Delaware,DE,1959,43.05
+Delaware,DE,1960,44.12
+Delaware,DE,1961,45.24
+Delaware,DE,1962,38.61
+Delaware,DE,1963,35.93
+Delaware,DE,1964,35.72
+Delaware,DE,1965,29.86
+Delaware,DE,1966,39.04
+Delaware,DE,1967,47.53
+Delaware,DE,1968,32.24
+Delaware,DE,1969,45.15
+Delaware,DE,1970,39.55
+Delaware,DE,1971,49.79
+Delaware,DE,1972,53.9
+Delaware,DE,1973,44.48
+Delaware,DE,1974,38.73
+Delaware,DE,1975,53.85
+Delaware,DE,1976,38.43
+Delaware,DE,1977,40.5
+Delaware,DE,1978,46.39
+Delaware,DE,1979,55.64
+Delaware,DE,1980,38.92
+Delaware,DE,1981,36.68
+Delaware,DE,1982,40.01
+Delaware,DE,1983,53.82
+Delaware,DE,1984,44.02
+Delaware,DE,1985,39.35
+Delaware,DE,1986,36.99
+Delaware,DE,1987,36.36
+Delaware,DE,1988,38.8
+Delaware,DE,1989,56.76
+Delaware,DE,1990,43.03
+Delaware,DE,1991,41.84
+Delaware,DE,1992,40.54
+Delaware,DE,1993,44.44
+Delaware,DE,1994,47.31
+Delaware,DE,1995,38.39
+Delaware,DE,1996,57.9
+Delaware,DE,1997,41.11
+Delaware,DE,1998,41.55
+Delaware,DE,1999,45.64
+Delaware,DE,2000,46.19
+Delaware,DE,2001,39.22
+Delaware,DE,2002,46.47
+Delaware,DE,2003,57.82
+Delaware,DE,2004,44.71
+Delaware,DE,2005,46.87
+Delaware,DE,2006,46.76
+Delaware,DE,2007,38.4
+Delaware,DE,2008,42.61
+Delaware,DE,2009,55.94
+Delaware,DE,2010,40.56
+Delaware,DE,2011,44.56
+Delaware,DE,2012,39.32
+Delaware,DE,2013,50.75
+Delaware,DE,2014,45
+Delaware,DE,2015,46.27
+Delaware,DE,2016,45.67
+Delaware,DE,2017,44.53
+Delaware,DE,2018,60.02
+Delaware,DE,2019,41.02
+Delaware,DE,2020,55.92
+Delaware,DE,2021,40.9
+Delaware,DE,2022,41.27
+Delaware,DE,2023,44.19
+Delaware,DE,2024,37.63
+Delaware,DE,2025,40.19
+Florida,FL,1895,51.99
+Florida,FL,1896,50.34
+Florida,FL,1897,57
+Florida,FL,1898,53.69
+Florida,FL,1899,51.51
+Florida,FL,1900,61.66
+Florida,FL,1901,58.46
+Florida,FL,1902,52.49
+Florida,FL,1903,56.64
+Florida,FL,1904,47.98
+Florida,FL,1905,57.83
+Florida,FL,1906,54.88
+Florida,FL,1907,49.29
+Florida,FL,1908,47.16
+Florida,FL,1909,49.17
+Florida,FL,1910,51.1
+Florida,FL,1911,48.67
+Florida,FL,1912,63.47
+Florida,FL,1913,48.2
+Florida,FL,1914,50.5
+Florida,FL,1915,56.94
+Florida,FL,1916,47.34
+Florida,FL,1917,43.13
+Florida,FL,1918,49.54
+Florida,FL,1919,56.65
+Florida,FL,1920,57.85
+Florida,FL,1921,44.95
+Florida,FL,1922,58.89
+Florida,FL,1923,51.03
+Florida,FL,1924,61.34
+Florida,FL,1925,51.77
+Florida,FL,1926,61.84
+Florida,FL,1927,41.04
+Florida,FL,1928,62.16
+Florida,FL,1929,58.86
+Florida,FL,1930,60.41
+Florida,FL,1931,42.49
+Florida,FL,1932,53.7
+Florida,FL,1933,54.81
+Florida,FL,1934,53.03
+Florida,FL,1935,52.7
+Florida,FL,1936,57.77
+Florida,FL,1937,57.7
+Florida,FL,1938,42.89
+Florida,FL,1939,53.56
+Florida,FL,1940,51.67
+Florida,FL,1941,59.09
+Florida,FL,1942,53.44
+Florida,FL,1943,48.93
+Florida,FL,1944,53.19
+Florida,FL,1945,55.51
+Florida,FL,1946,54.29
+Florida,FL,1947,72.94
+Florida,FL,1948,63.27
+Florida,FL,1949,55.16
+Florida,FL,1950,47.83
+Florida,FL,1951,50.33
+Florida,FL,1952,49.53
+Florida,FL,1953,67.33
+Florida,FL,1954,45.01
+Florida,FL,1955,42.4
+Florida,FL,1956,43.94
+Florida,FL,1957,61.44
+Florida,FL,1958,57.23
+Florida,FL,1959,70.8
+Florida,FL,1960,63.16
+Florida,FL,1961,44.39
+Florida,FL,1962,48.64
+Florida,FL,1963,51.03
+Florida,FL,1964,63.45
+Florida,FL,1965,54.69
+Florida,FL,1966,57.6
+Florida,FL,1967,47.69
+Florida,FL,1968,52.26
+Florida,FL,1969,60.41
+Florida,FL,1970,53.11
+Florida,FL,1971,48.63
+Florida,FL,1972,52.08
+Florida,FL,1973,56.42
+Florida,FL,1974,48.5
+Florida,FL,1975,55.15
+Florida,FL,1976,51.63
+Florida,FL,1977,48
+Florida,FL,1978,53.33
+Florida,FL,1979,59.86
+Florida,FL,1980,49.29
+Florida,FL,1981,44.47
+Florida,FL,1982,61.32
+Florida,FL,1983,64.89
+Florida,FL,1984,49.34
+Florida,FL,1985,52.34
+Florida,FL,1986,52.36
+Florida,FL,1987,52.81
+Florida,FL,1988,52.54
+Florida,FL,1989,48.7
+Florida,FL,1990,42.61
+Florida,FL,1991,62.61
+Florida,FL,1992,56.18
+Florida,FL,1993,49.91
+Florida,FL,1994,64.78
+Florida,FL,1995,59.1
+Florida,FL,1996,53.96
+Florida,FL,1997,59.65
+Florida,FL,1998,57.05
+Florida,FL,1999,49.69
+Florida,FL,2000,40.29
+Florida,FL,2001,52.21
+Florida,FL,2002,58.49
+Florida,FL,2003,58.77
+Florida,FL,2004,57.22
+Florida,FL,2005,59.48
+Florida,FL,2006,41
+Florida,FL,2007,43.72
+Florida,FL,2008,53.13
+Florida,FL,2009,53.77
+Florida,FL,2010,48.12
+Florida,FL,2011,46.77
+Florida,FL,2012,55.09
+Florida,FL,2013,56.87
+Florida,FL,2014,59.13
+Florida,FL,2015,52.86
+Florida,FL,2016,53.41
+Florida,FL,2017,58.63
+Florida,FL,2018,60.52
+Florida,FL,2019,52.1
+Florida,FL,2020,57.98
+Florida,FL,2021,55.38
+Florida,FL,2022,54.77
+Florida,FL,2023,54.45
+Florida,FL,2024,56.82
+Florida,FL,2025,44.65
+Georgia,GA,1895,50.12
+Georgia,GA,1896,44.69
+Georgia,GA,1897,48.34
+Georgia,GA,1898,55.16
+Georgia,GA,1899,44.22
+Georgia,GA,1900,56.04
+Georgia,GA,1901,56.6
+Georgia,GA,1902,51.31
+Georgia,GA,1903,54
+Georgia,GA,1904,38.2
+Georgia,GA,1905,49.98
+Georgia,GA,1906,53.01
+Georgia,GA,1907,49.19
+Georgia,GA,1908,48.57
+Georgia,GA,1909,46.94
+Georgia,GA,1910,44.6
+Georgia,GA,1911,47.58
+Georgia,GA,1912,63.79
+Georgia,GA,1913,46.07
+Georgia,GA,1914,46.98
+Georgia,GA,1915,49.53
+Georgia,GA,1916,43.12
+Georgia,GA,1917,46.64
+Georgia,GA,1918,47.91
+Georgia,GA,1919,53.56
+Georgia,GA,1920,58.89
+Georgia,GA,1921,40.84
+Georgia,GA,1922,54.55
+Georgia,GA,1923,51.57
+Georgia,GA,1924,54.03
+Georgia,GA,1925,41.47
+Georgia,GA,1926,51.08
+Georgia,GA,1927,41.15
+Georgia,GA,1928,59.93
+Georgia,GA,1929,67.72
+Georgia,GA,1930,47.19
+Georgia,GA,1931,36.55
+Georgia,GA,1932,56.96
+Georgia,GA,1933,42.52
+Georgia,GA,1934,47.01
+Georgia,GA,1935,44.21
+Georgia,GA,1936,57.36
+Georgia,GA,1937,52.38
+Georgia,GA,1938,41.87
+Georgia,GA,1939,48.45
+Georgia,GA,1940,46.22
+Georgia,GA,1941,43.13
+Georgia,GA,1942,52.18
+Georgia,GA,1943,45.94
+Georgia,GA,1944,55
+Georgia,GA,1945,53.62
+Georgia,GA,1946,49.55
+Georgia,GA,1947,61.82
+Georgia,GA,1948,63.49
+Georgia,GA,1949,48.34
+Georgia,GA,1950,44.81
+Georgia,GA,1951,45.38
+Georgia,GA,1952,45.05
+Georgia,GA,1953,58.11
+Georgia,GA,1954,31.06
+Georgia,GA,1955,41.63
+Georgia,GA,1956,46.33
+Georgia,GA,1957,54.55
+Georgia,GA,1958,45.24
+Georgia,GA,1959,56.41
+Georgia,GA,1960,46.92
+Georgia,GA,1961,54.12
+Georgia,GA,1962,49.27
+Georgia,GA,1963,50.39
+Georgia,GA,1964,70.46
+Georgia,GA,1965,48.39
+Georgia,GA,1966,55.87
+Georgia,GA,1967,49.32
+Georgia,GA,1968,42.04
+Georgia,GA,1969,49.54
+Georgia,GA,1970,49.33
+Georgia,GA,1971,57
+Georgia,GA,1972,50.88
+Georgia,GA,1973,58.18
+Georgia,GA,1974,50.51
+Georgia,GA,1975,61.35
+Georgia,GA,1976,55.61
+Georgia,GA,1977,48.18
+Georgia,GA,1978,42.88
+Georgia,GA,1979,55.68
+Georgia,GA,1980,47.07
+Georgia,GA,1981,42.09
+Georgia,GA,1982,53.28
+Georgia,GA,1983,56.54
+Georgia,GA,1984,48
+Georgia,GA,1985,47.08
+Georgia,GA,1986,42.5
+Georgia,GA,1987,44.99
+Georgia,GA,1988,43.65
+Georgia,GA,1989,55.32
+Georgia,GA,1990,44.85
+Georgia,GA,1991,57.84
+Georgia,GA,1992,58.74
+Georgia,GA,1993,45.86
+Georgia,GA,1994,61.23
+Georgia,GA,1995,49.67
+Georgia,GA,1996,48.7
+Georgia,GA,1997,57.29
+Georgia,GA,1998,52.9
+Georgia,GA,1999,40.86
+Georgia,GA,2000,41.38
+Georgia,GA,2001,41.8
+Georgia,GA,2002,49.72
+Georgia,GA,2003,57.23
+Georgia,GA,2004,52.16
+Georgia,GA,2005,54.74
+Georgia,GA,2006,39
+Georgia,GA,2007,38.07
+Georgia,GA,2008,46.99
+Georgia,GA,2009,61.48
+Georgia,GA,2010,43.04
+Georgia,GA,2011,40.11
+Georgia,GA,2012,42.02
+Georgia,GA,2013,63.49
+Georgia,GA,2014,51.41
+Georgia,GA,2015,55.74
+Georgia,GA,2016,40.9
+Georgia,GA,2017,49.8
+Georgia,GA,2018,60.8
+Georgia,GA,2019,47.89
+Georgia,GA,2020,60.46
+Georgia,GA,2021,57.14
+Georgia,GA,2022,45.83
+Georgia,GA,2023,51.95
+Georgia,GA,2024,56.47
+Georgia,GA,2025,44.1
+Idaho,ID,1895,19.79
+Idaho,ID,1896,29.69
+Idaho,ID,1897,26.01
+Idaho,ID,1898,18.25
+Idaho,ID,1899,23.92
+Idaho,ID,1900,21.42
+Idaho,ID,1901,22.05
+Idaho,ID,1902,22.94
+Idaho,ID,1903,24.16
+Idaho,ID,1904,25.18
+Idaho,ID,1905,18.95
+Idaho,ID,1906,28.52
+Idaho,ID,1907,27.83
+Idaho,ID,1908,21.68
+Idaho,ID,1909,29.63
+Idaho,ID,1910,22.88
+Idaho,ID,1911,22.9
+Idaho,ID,1912,26.59
+Idaho,ID,1913,25.54
+Idaho,ID,1914,21.17
+Idaho,ID,1915,23.72
+Idaho,ID,1916,26.33
+Idaho,ID,1917,23.64
+Idaho,ID,1918,21.3
+Idaho,ID,1919,20.07
+Idaho,ID,1920,23.87
+Idaho,ID,1921,25.69
+Idaho,ID,1922,22.27
+Idaho,ID,1923,25.58
+Idaho,ID,1924,17.7
+Idaho,ID,1925,26.07
+Idaho,ID,1926,22.79
+Idaho,ID,1927,30.15
+Idaho,ID,1928,17.92
+Idaho,ID,1929,18.56
+Idaho,ID,1930,21.4
+Idaho,ID,1931,18.61
+Idaho,ID,1932,24.21
+Idaho,ID,1933,22.42
+Idaho,ID,1934,19.36
+Idaho,ID,1935,16.17
+Idaho,ID,1936,21.71
+Idaho,ID,1937,24.18
+Idaho,ID,1938,25.93
+Idaho,ID,1939,16.76
+Idaho,ID,1940,27.91
+Idaho,ID,1941,26.5
+Idaho,ID,1942,25.47
+Idaho,ID,1943,21.09
+Idaho,ID,1944,20.78
+Idaho,ID,1945,26.63
+Idaho,ID,1946,26.51
+Idaho,ID,1947,22.11
+Idaho,ID,1948,27.17
+Idaho,ID,1949,20.02
+Idaho,ID,1950,27.44
+Idaho,ID,1951,26.14
+Idaho,ID,1952,18.39
+Idaho,ID,1953,23.68
+Idaho,ID,1954,21.48
+Idaho,ID,1955,27.31
+Idaho,ID,1956,22.11
+Idaho,ID,1957,25.06
+Idaho,ID,1958,25.22
+Idaho,ID,1959,22.94
+Idaho,ID,1960,21.58
+Idaho,ID,1961,23.27
+Idaho,ID,1962,23.04
+Idaho,ID,1963,26.24
+Idaho,ID,1964,30.69
+Idaho,ID,1965,23.26
+Idaho,ID,1966,18.82
+Idaho,ID,1967,25.49
+Idaho,ID,1968,26.49
+Idaho,ID,1969,21.58
+Idaho,ID,1970,30.15
+Idaho,ID,1971,28.13
+Idaho,ID,1972,25.53
+Idaho,ID,1973,24.09
+Idaho,ID,1974,22.67
+Idaho,ID,1975,29.12
+Idaho,ID,1976,20.29
+Idaho,ID,1977,24.01
+Idaho,ID,1978,23.24
+Idaho,ID,1979,19.85
+Idaho,ID,1980,28.67
+Idaho,ID,1981,26.14
+Idaho,ID,1982,30.55
+Idaho,ID,1983,31.41
+Idaho,ID,1984,27.35
+Idaho,ID,1985,20.14
+Idaho,ID,1986,25.08
+Idaho,ID,1987,18.42
+Idaho,ID,1988,20.49
+Idaho,ID,1989,20.96
+Idaho,ID,1990,23.41
+Idaho,ID,1991,22.42
+Idaho,ID,1992,18.96
+Idaho,ID,1993,24.08
+Idaho,ID,1994,20.39
+Idaho,ID,1995,31.11
+Idaho,ID,1996,32.1
+Idaho,ID,1997,25.28
+Idaho,ID,1998,28.95
+Idaho,ID,1999,22.64
+Idaho,ID,2000,20.89
+Idaho,ID,2001,19.13
+Idaho,ID,2002,18.98
+Idaho,ID,2003,22.56
+Idaho,ID,2004,23.18
+Idaho,ID,2005,24.58
+Idaho,ID,2006,26.38
+Idaho,ID,2007,19.56
+Idaho,ID,2008,21.97
+Idaho,ID,2009,22.88
+Idaho,ID,2010,26.14
+Idaho,ID,2011,24.69
+Idaho,ID,2012,25.71
+Idaho,ID,2013,17.64
+Idaho,ID,2014,26.47
+Idaho,ID,2015,22.52
+Idaho,ID,2016,24.88
+Idaho,ID,2017,28.83
+Idaho,ID,2018,21.88
+Idaho,ID,2019,23.41
+Idaho,ID,2020,22.19
+Idaho,ID,2021,21.01
+Idaho,ID,2022,22.04
+Idaho,ID,2023,22.13
+Idaho,ID,2024,22.34
+Idaho,ID,2025,24.92
+Illinois,IL,1895,31.15
+Illinois,IL,1896,35.95
+Illinois,IL,1897,35.71
+Illinois,IL,1898,46.79
+Illinois,IL,1899,32.56
+Illinois,IL,1900,35.29
+Illinois,IL,1901,25.52
+Illinois,IL,1902,42.79
+Illinois,IL,1903,34.64
+Illinois,IL,1904,37.18
+Illinois,IL,1905,37.04
+Illinois,IL,1906,36.83
+Illinois,IL,1907,40.76
+Illinois,IL,1908,35.44
+Illinois,IL,1909,43.17
+Illinois,IL,1910,31.86
+Illinois,IL,1911,38.64
+Illinois,IL,1912,34.96
+Illinois,IL,1913,35.22
+Illinois,IL,1914,28.23
+Illinois,IL,1915,41.8
+Illinois,IL,1916,36.97
+Illinois,IL,1917,31.95
+Illinois,IL,1918,38.04
+Illinois,IL,1919,37.23
+Illinois,IL,1920,32.58
+Illinois,IL,1921,40.74
+Illinois,IL,1922,34
+Illinois,IL,1923,37.66
+Illinois,IL,1924,35.79
+Illinois,IL,1925,32.1
+Illinois,IL,1926,42.81
+Illinois,IL,1927,49.21
+Illinois,IL,1928,36.98
+Illinois,IL,1929,41.71
+Illinois,IL,1930,27.55
+Illinois,IL,1931,37.39
+Illinois,IL,1932,35.83
+Illinois,IL,1933,34.66
+Illinois,IL,1934,32.77
+Illinois,IL,1935,41.29
+Illinois,IL,1936,30
+Illinois,IL,1937,36.59
+Illinois,IL,1938,40.57
+Illinois,IL,1939,35.78
+Illinois,IL,1940,28.85
+Illinois,IL,1941,39.79
+Illinois,IL,1942,41.01
+Illinois,IL,1943,34.68
+Illinois,IL,1944,33.56
+Illinois,IL,1945,45.89
+Illinois,IL,1946,39.43
+Illinois,IL,1947,37.26
+Illinois,IL,1948,36.73
+Illinois,IL,1949,40.8
+Illinois,IL,1950,41.75
+Illinois,IL,1951,43
+Illinois,IL,1952,33.53
+Illinois,IL,1953,27.43
+Illinois,IL,1954,35.35
+Illinois,IL,1955,34.36
+Illinois,IL,1956,30.21
+Illinois,IL,1957,45.29
+Illinois,IL,1958,35.33
+Illinois,IL,1959,37.81
+Illinois,IL,1960,34.62
+Illinois,IL,1961,43.01
+Illinois,IL,1962,33.41
+Illinois,IL,1963,27.82
+Illinois,IL,1964,32.11
+Illinois,IL,1965,41.81
+Illinois,IL,1966,34.91
+Illinois,IL,1967,40.55
+Illinois,IL,1968,35.7
+Illinois,IL,1969,40.71
+Illinois,IL,1970,41.76
+Illinois,IL,1971,32.2
+Illinois,IL,1972,41.54
+Illinois,IL,1973,47.61
+Illinois,IL,1974,41.66
+Illinois,IL,1975,40.74
+Illinois,IL,1976,28.54
+Illinois,IL,1977,41.8
+Illinois,IL,1978,35.72
+Illinois,IL,1979,38.63
+Illinois,IL,1980,33.65
+Illinois,IL,1981,41.69
+Illinois,IL,1982,46.58
+Illinois,IL,1983,41.29
+Illinois,IL,1984,41.31
+Illinois,IL,1985,45.63
+Illinois,IL,1986,37.45
+Illinois,IL,1987,34.68
+Illinois,IL,1988,29.33
+Illinois,IL,1989,32.39
+Illinois,IL,1990,49.94
+Illinois,IL,1991,36.12
+Illinois,IL,1992,35.81
+Illinois,IL,1993,51.17
+Illinois,IL,1994,35.49
+Illinois,IL,1995,38.91
+Illinois,IL,1996,38.82
+Illinois,IL,1997,35.1
+Illinois,IL,1998,44.48
+Illinois,IL,1999,35.71
+Illinois,IL,2000,39.77
+Illinois,IL,2001,39.65
+Illinois,IL,2002,39.06
+Illinois,IL,2003,37.77
+Illinois,IL,2004,39.97
+Illinois,IL,2005,31.43
+Illinois,IL,2006,40.63
+Illinois,IL,2007,36.68
+Illinois,IL,2008,50.17
+Illinois,IL,2009,50.96
+Illinois,IL,2010,40.68
+Illinois,IL,2011,46.1
+Illinois,IL,2012,30.11
+Illinois,IL,2013,42.49
+Illinois,IL,2014,41.29
+Illinois,IL,2015,48.8
+Illinois,IL,2016,39.74
+Illinois,IL,2017,37.8
+Illinois,IL,2018,45.79
+Illinois,IL,2019,49.86
+Illinois,IL,2020,41.93
+Illinois,IL,2021,41.01
+Illinois,IL,2022,37.25
+Illinois,IL,2023,34.65
+Illinois,IL,2024,40.87
+Illinois,IL,2025,32.95
+Indiana,IN,1895,30.5
+Indiana,IN,1896,40.86
+Indiana,IN,1897,39.3
+Indiana,IN,1898,45.52
+Indiana,IN,1899,34.51
+Indiana,IN,1900,36.62
+Indiana,IN,1901,30.57
+Indiana,IN,1902,40.9
+Indiana,IN,1903,37.11
+Indiana,IN,1904,38
+Indiana,IN,1905,42.03
+Indiana,IN,1906,39.23
+Indiana,IN,1907,44.31
+Indiana,IN,1908,33.36
+Indiana,IN,1909,47.58
+Indiana,IN,1910,37.61
+Indiana,IN,1911,39.71
+Indiana,IN,1912,40.13
+Indiana,IN,1913,43.24
+Indiana,IN,1914,31.23
+Indiana,IN,1915,41.11
+Indiana,IN,1916,40.06
+Indiana,IN,1917,36.58
+Indiana,IN,1918,39.98
+Indiana,IN,1919,38.82
+Indiana,IN,1920,36.11
+Indiana,IN,1921,44.73
+Indiana,IN,1922,38.12
+Indiana,IN,1923,42.38
+Indiana,IN,1924,37.34
+Indiana,IN,1925,34.54
+Indiana,IN,1926,43.23
+Indiana,IN,1927,48.67
+Indiana,IN,1928,35.98
+Indiana,IN,1929,46.39
+Indiana,IN,1930,29.55
+Indiana,IN,1931,37.99
+Indiana,IN,1932,42.11
+Indiana,IN,1933,40.09
+Indiana,IN,1934,29.67
+Indiana,IN,1935,38.73
+Indiana,IN,1936,33.44
+Indiana,IN,1937,45.18
+Indiana,IN,1938,40.7
+Indiana,IN,1939,38.23
+Indiana,IN,1940,32.35
+Indiana,IN,1941,31.99
+Indiana,IN,1942,41.1
+Indiana,IN,1943,37.15
+Indiana,IN,1944,33.22
+Indiana,IN,1945,48.79
+Indiana,IN,1946,35.96
+Indiana,IN,1947,39.62
+Indiana,IN,1948,42.19
+Indiana,IN,1949,45.03
+Indiana,IN,1950,53.84
+Indiana,IN,1951,42.41
+Indiana,IN,1952,38.5
+Indiana,IN,1953,30.84
+Indiana,IN,1954,37.21
+Indiana,IN,1955,40.63
+Indiana,IN,1956,35.21
+Indiana,IN,1957,48.95
+Indiana,IN,1958,40.3
+Indiana,IN,1959,41.29
+Indiana,IN,1960,33.5
+Indiana,IN,1961,42.66
+Indiana,IN,1962,35.52
+Indiana,IN,1963,29.11
+Indiana,IN,1964,36.21
+Indiana,IN,1965,39.92
+Indiana,IN,1966,37.19
+Indiana,IN,1967,38.88
+Indiana,IN,1968,41.66
+Indiana,IN,1969,40.88
+Indiana,IN,1970,38.32
+Indiana,IN,1971,37.11
+Indiana,IN,1972,43.96
+Indiana,IN,1973,44.38
+Indiana,IN,1974,42.1
+Indiana,IN,1975,44.7
+Indiana,IN,1976,32.61
+Indiana,IN,1977,42.36
+Indiana,IN,1978,39.29
+Indiana,IN,1979,46.9
+Indiana,IN,1980,36
+Indiana,IN,1981,41.21
+Indiana,IN,1982,44.88
+Indiana,IN,1983,40.71
+Indiana,IN,1984,40.59
+Indiana,IN,1985,45.45
+Indiana,IN,1986,39.66
+Indiana,IN,1987,34.87
+Indiana,IN,1988,34.25
+Indiana,IN,1989,43.42
+Indiana,IN,1990,53.54
+Indiana,IN,1991,36.31
+Indiana,IN,1992,40.34
+Indiana,IN,1993,48.59
+Indiana,IN,1994,35.56
+Indiana,IN,1995,38.26
+Indiana,IN,1996,47.67
+Indiana,IN,1997,39.8
+Indiana,IN,1998,44.88
+Indiana,IN,1999,35.04
+Indiana,IN,2000,43.4
+Indiana,IN,2001,43.96
+Indiana,IN,2002,42.19
+Indiana,IN,2003,46.4
+Indiana,IN,2004,43.4
+Indiana,IN,2005,40.89
+Indiana,IN,2006,51.02
+Indiana,IN,2007,41.79
+Indiana,IN,2008,49.69
+Indiana,IN,2009,46.06
+Indiana,IN,2010,37.39
+Indiana,IN,2011,55.19
+Indiana,IN,2012,33.82
+Indiana,IN,2013,45.14
+Indiana,IN,2014,43.57
+Indiana,IN,2015,47.51
+Indiana,IN,2016,43.38
+Indiana,IN,2017,45.61
+Indiana,IN,2018,50.03
+Indiana,IN,2019,49.52
+Indiana,IN,2020,42.4
+Indiana,IN,2021,45.45
+Indiana,IN,2022,38.18
+Indiana,IN,2023,37.05
+Indiana,IN,2024,42.86
+Indiana,IN,2025,39.88
+Iowa,IA,1895,26.33
+Iowa,IA,1896,36.78
+Iowa,IA,1897,26.23
+Iowa,IA,1898,30.09
+Iowa,IA,1899,28.45
+Iowa,IA,1900,35.44
+Iowa,IA,1901,24.5
+Iowa,IA,1902,43.78
+Iowa,IA,1903,35.43
+Iowa,IA,1904,27.94
+Iowa,IA,1905,36.11
+Iowa,IA,1906,31.49
+Iowa,IA,1907,31.6
+Iowa,IA,1908,34.74
+Iowa,IA,1909,39.67
+Iowa,IA,1910,20.21
+Iowa,IA,1911,31.63
+Iowa,IA,1912,28.41
+Iowa,IA,1913,30.07
+Iowa,IA,1914,31.65
+Iowa,IA,1915,38.98
+Iowa,IA,1916,28.5
+Iowa,IA,1917,27.62
+Iowa,IA,1918,32.54
+Iowa,IA,1919,36.4
+Iowa,IA,1920,31.06
+Iowa,IA,1921,32
+Iowa,IA,1922,29.57
+Iowa,IA,1923,29.63
+Iowa,IA,1924,31
+Iowa,IA,1925,27.93
+Iowa,IA,1926,32.33
+Iowa,IA,1927,29.29
+Iowa,IA,1928,35.46
+Iowa,IA,1929,29.45
+Iowa,IA,1930,26.09
+Iowa,IA,1931,34.59
+Iowa,IA,1932,31.67
+Iowa,IA,1933,24.5
+Iowa,IA,1934,26.73
+Iowa,IA,1935,32.52
+Iowa,IA,1936,25.54
+Iowa,IA,1937,27.49
+Iowa,IA,1938,36.32
+Iowa,IA,1939,24.5
+Iowa,IA,1940,30.5
+Iowa,IA,1941,36.15
+Iowa,IA,1942,32.57
+Iowa,IA,1943,31.09
+Iowa,IA,1944,36.66
+Iowa,IA,1945,34.21
+Iowa,IA,1946,34.85
+Iowa,IA,1947,34.44
+Iowa,IA,1948,28.52
+Iowa,IA,1949,28.16
+Iowa,IA,1950,29.02
+Iowa,IA,1951,41.97
+Iowa,IA,1952,29.51
+Iowa,IA,1953,25.79
+Iowa,IA,1954,34.18
+Iowa,IA,1955,22.97
+Iowa,IA,1956,24.28
+Iowa,IA,1957,31.52
+Iowa,IA,1958,25.32
+Iowa,IA,1959,38
+Iowa,IA,1960,33.81
+Iowa,IA,1961,37.26
+Iowa,IA,1962,31.05
+Iowa,IA,1963,27.12
+Iowa,IA,1964,31.25
+Iowa,IA,1965,40.25
+Iowa,IA,1966,25.32
+Iowa,IA,1967,30.13
+Iowa,IA,1968,32.8
+Iowa,IA,1969,34.77
+Iowa,IA,1970,33.52
+Iowa,IA,1971,29.51
+Iowa,IA,1972,37.05
+Iowa,IA,1973,42.92
+Iowa,IA,1974,31.98
+Iowa,IA,1975,30.06
+Iowa,IA,1976,23.59
+Iowa,IA,1977,36.59
+Iowa,IA,1978,34.14
+Iowa,IA,1979,34.34
+Iowa,IA,1980,29.09
+Iowa,IA,1981,31.99
+Iowa,IA,1982,41.44
+Iowa,IA,1983,36.51
+Iowa,IA,1984,36.91
+Iowa,IA,1985,31.15
+Iowa,IA,1986,39.9
+Iowa,IA,1987,32.84
+Iowa,IA,1988,21.48
+Iowa,IA,1989,24.69
+Iowa,IA,1990,38.9
+Iowa,IA,1991,37.74
+Iowa,IA,1992,36.21
+Iowa,IA,1993,47.87
+Iowa,IA,1994,29.54
+Iowa,IA,1995,32.25
+Iowa,IA,1996,33.64
+Iowa,IA,1997,29.21
+Iowa,IA,1998,39.57
+Iowa,IA,1999,32.28
+Iowa,IA,2000,29.73
+Iowa,IA,2001,34.59
+Iowa,IA,2002,29.48
+Iowa,IA,2003,28.69
+Iowa,IA,2004,35.41
+Iowa,IA,2005,29.84
+Iowa,IA,2006,32.4
+Iowa,IA,2007,42.4
+Iowa,IA,2008,42.91
+Iowa,IA,2009,39.15
+Iowa,IA,2010,44.05
+Iowa,IA,2011,31.83
+Iowa,IA,2012,25.6
+Iowa,IA,2013,34.44
+Iowa,IA,2014,38.69
+Iowa,IA,2015,42.51
+Iowa,IA,2016,38.1
+Iowa,IA,2017,32.35
+Iowa,IA,2018,45.08
+Iowa,IA,2019,41.63
+Iowa,IA,2020,29.28
+Iowa,IA,2021,30.84
+Iowa,IA,2022,27.32
+Iowa,IA,2023,26.93
+Iowa,IA,2024,37.05
+Iowa,IA,2025,33.56
+Kansas,KS,1895,26.81
+Kansas,KS,1896,27.62
+Kansas,KS,1897,24.83
+Kansas,KS,1898,31.15
+Kansas,KS,1899,25.56
+Kansas,KS,1900,27.03
+Kansas,KS,1901,20.98
+Kansas,KS,1902,33.62
+Kansas,KS,1903,29.82
+Kansas,KS,1904,29.65
+Kansas,KS,1905,29.1
+Kansas,KS,1906,27.27
+Kansas,KS,1907,25.28
+Kansas,KS,1908,30.62
+Kansas,KS,1909,29.84
+Kansas,KS,1910,19.06
+Kansas,KS,1911,23.6
+Kansas,KS,1912,25.75
+Kansas,KS,1913,22.1
+Kansas,KS,1914,22.11
+Kansas,KS,1915,39.06
+Kansas,KS,1916,22.88
+Kansas,KS,1917,18.91
+Kansas,KS,1918,27.24
+Kansas,KS,1919,25.02
+Kansas,KS,1920,26.14
+Kansas,KS,1921,23.44
+Kansas,KS,1922,27.7
+Kansas,KS,1923,31.43
+Kansas,KS,1924,23.56
+Kansas,KS,1925,24.3
+Kansas,KS,1926,24.27
+Kansas,KS,1927,31.39
+Kansas,KS,1928,32.78
+Kansas,KS,1929,27.21
+Kansas,KS,1930,26.24
+Kansas,KS,1931,25.17
+Kansas,KS,1932,22.97
+Kansas,KS,1933,21.32
+Kansas,KS,1934,19.1
+Kansas,KS,1935,26.85
+Kansas,KS,1936,17.84
+Kansas,KS,1937,20.29
+Kansas,KS,1938,26.3
+Kansas,KS,1939,19.16
+Kansas,KS,1940,24.57
+Kansas,KS,1941,35.55
+Kansas,KS,1942,32.09
+Kansas,KS,1943,23.26
+Kansas,KS,1944,36.09
+Kansas,KS,1945,28.82
+Kansas,KS,1946,27.07
+Kansas,KS,1947,26.31
+Kansas,KS,1948,28.82
+Kansas,KS,1949,31.55
+Kansas,KS,1950,26.4
+Kansas,KS,1951,40.58
+Kansas,KS,1952,18.53
+Kansas,KS,1953,20.59
+Kansas,KS,1954,19.52
+Kansas,KS,1955,21.89
+Kansas,KS,1956,15.34
+Kansas,KS,1957,33.82
+Kansas,KS,1958,31.8
+Kansas,KS,1959,28.7
+Kansas,KS,1960,27.2
+Kansas,KS,1961,34.78
+Kansas,KS,1962,27.83
+Kansas,KS,1963,20.95
+Kansas,KS,1964,24.65
+Kansas,KS,1965,32.19
+Kansas,KS,1966,17.59
+Kansas,KS,1967,29.36
+Kansas,KS,1968,26.97
+Kansas,KS,1969,30.6
+Kansas,KS,1970,24.1
+Kansas,KS,1971,28.17
+Kansas,KS,1972,27.9
+Kansas,KS,1973,40.25
+Kansas,KS,1974,24.44
+Kansas,KS,1975,26.17
+Kansas,KS,1976,21
+Kansas,KS,1977,32.51
+Kansas,KS,1978,23.82
+Kansas,KS,1979,29.58
+Kansas,KS,1980,21.58
+Kansas,KS,1981,29.94
+Kansas,KS,1982,28.56
+Kansas,KS,1983,26.42
+Kansas,KS,1984,28.92
+Kansas,KS,1985,32.91
+Kansas,KS,1986,31.4
+Kansas,KS,1987,32.22
+Kansas,KS,1988,19.84
+Kansas,KS,1989,26.44
+Kansas,KS,1990,27.93
+Kansas,KS,1991,23.15
+Kansas,KS,1992,33.79
+Kansas,KS,1993,38.47
+Kansas,KS,1994,25
+Kansas,KS,1995,29.68
+Kansas,KS,1996,30.76
+Kansas,KS,1997,30.29
+Kansas,KS,1998,32.31
+Kansas,KS,1999,30.26
+Kansas,KS,2000,25.48
+Kansas,KS,2001,27.75
+Kansas,KS,2002,22.44
+Kansas,KS,2003,25.11
+Kansas,KS,2004,30.91
+Kansas,KS,2005,29.6
+Kansas,KS,2006,24.73
+Kansas,KS,2007,33.26
+Kansas,KS,2008,33.34
+Kansas,KS,2009,31.8
+Kansas,KS,2010,27.84
+Kansas,KS,2011,24.17
+Kansas,KS,2012,19.29
+Kansas,KS,2013,29.03
+Kansas,KS,2014,25.43
+Kansas,KS,2015,32.77
+Kansas,KS,2016,30.68
+Kansas,KS,2017,29.03
+Kansas,KS,2018,31.85
+Kansas,KS,2019,36.03
+Kansas,KS,2020,25.85
+Kansas,KS,2021,27.25
+Kansas,KS,2022,21.24
+Kansas,KS,2023,25.6
+Kansas,KS,2024,27.42
+Kansas,KS,2025,29.48
+Kentucky,KY,1895,39.26
+Kentucky,KY,1896,43.21
+Kentucky,KY,1897,48.28
+Kentucky,KY,1898,52.67
+Kentucky,KY,1899,46.7
+Kentucky,KY,1900,44.94
+Kentucky,KY,1901,36.92
+Kentucky,KY,1902,45.14
+Kentucky,KY,1903,41.95
+Kentucky,KY,1904,36.06
+Kentucky,KY,1905,47.28
+Kentucky,KY,1906,49.73
+Kentucky,KY,1907,50.77
+Kentucky,KY,1908,42.4
+Kentucky,KY,1909,51.14
+Kentucky,KY,1910,49.83
+Kentucky,KY,1911,47.88
+Kentucky,KY,1912,48.76
+Kentucky,KY,1913,47.46
+Kentucky,KY,1914,42.02
+Kentucky,KY,1915,52.19
+Kentucky,KY,1916,46.16
+Kentucky,KY,1917,46.04
+Kentucky,KY,1918,41.85
+Kentucky,KY,1919,52.8
+Kentucky,KY,1920,49.29
+Kentucky,KY,1921,49.21
+Kentucky,KY,1922,46.49
+Kentucky,KY,1923,53.53
+Kentucky,KY,1924,44.72
+Kentucky,KY,1925,41.76
+Kentucky,KY,1926,50.63
+Kentucky,KY,1927,54.32
+Kentucky,KY,1928,47.83
+Kentucky,KY,1929,49.92
+Kentucky,KY,1930,29
+Kentucky,KY,1931,43.06
+Kentucky,KY,1932,50.77
+Kentucky,KY,1933,51.94
+Kentucky,KY,1934,38.86
+Kentucky,KY,1935,58.38
+Kentucky,KY,1936,39.23
+Kentucky,KY,1937,50.43
+Kentucky,KY,1938,46.98
+Kentucky,KY,1939,48.53
+Kentucky,KY,1940,39.6
+Kentucky,KY,1941,34.49
+Kentucky,KY,1942,49.12
+Kentucky,KY,1943,38.23
+Kentucky,KY,1944,42.25
+Kentucky,KY,1945,51.82
+Kentucky,KY,1946,46.04
+Kentucky,KY,1947,42.01
+Kentucky,KY,1948,50.01
+Kentucky,KY,1949,51.2
+Kentucky,KY,1950,62.63
+Kentucky,KY,1951,55.04
+Kentucky,KY,1952,41.68
+Kentucky,KY,1953,36.51
+Kentucky,KY,1954,41.2
+Kentucky,KY,1955,45.32
+Kentucky,KY,1956,50.51
+Kentucky,KY,1957,55.13
+Kentucky,KY,1958,44.07
+Kentucky,KY,1959,43.82
+Kentucky,KY,1960,40.9
+Kentucky,KY,1961,51.44
+Kentucky,KY,1962,50.2
+Kentucky,KY,1963,34.12
+Kentucky,KY,1964,47.87
+Kentucky,KY,1965,41.49
+Kentucky,KY,1966,46.66
+Kentucky,KY,1967,48.37
+Kentucky,KY,1968,44.21
+Kentucky,KY,1969,42.87
+Kentucky,KY,1970,47.66
+Kentucky,KY,1971,44.37
+Kentucky,KY,1972,57.08
+Kentucky,KY,1973,53.25
+Kentucky,KY,1974,53.06
+Kentucky,KY,1975,56.95
+Kentucky,KY,1976,42.49
+Kentucky,KY,1977,48.52
+Kentucky,KY,1978,52.97
+Kentucky,KY,1979,62.58
+Kentucky,KY,1980,37.26
+Kentucky,KY,1981,43.92
+Kentucky,KY,1982,50.25
+Kentucky,KY,1983,47.83
+Kentucky,KY,1984,52.7
+Kentucky,KY,1985,44.42
+Kentucky,KY,1986,42.58
+Kentucky,KY,1987,38.44
+Kentucky,KY,1988,43.55
+Kentucky,KY,1989,57.74
+Kentucky,KY,1990,55.41
+Kentucky,KY,1991,46.03
+Kentucky,KY,1992,42.79
+Kentucky,KY,1993,46.87
+Kentucky,KY,1994,48.66
+Kentucky,KY,1995,47.95
+Kentucky,KY,1996,56.75
+Kentucky,KY,1997,49.05
+Kentucky,KY,1998,49.32
+Kentucky,KY,1999,38.09
+Kentucky,KY,2000,45.29
+Kentucky,KY,2001,45.43
+Kentucky,KY,2002,53.51
+Kentucky,KY,2003,55.98
+Kentucky,KY,2004,55.94
+Kentucky,KY,2005,39.8
+Kentucky,KY,2006,52.37
+Kentucky,KY,2007,41.86
+Kentucky,KY,2008,46.51
+Kentucky,KY,2009,54.35
+Kentucky,KY,2010,43.54
+Kentucky,KY,2011,64.35
+Kentucky,KY,2012,43.21
+Kentucky,KY,2013,55.78
+Kentucky,KY,2014,47.11
+Kentucky,KY,2015,58.3
+Kentucky,KY,2016,49.19
+Kentucky,KY,2017,50.26
+Kentucky,KY,2018,63.74
+Kentucky,KY,2019,61.31
+Kentucky,KY,2020,58.11
+Kentucky,KY,2021,53.39
+Kentucky,KY,2022,49.31
+Kentucky,KY,2023,44.06
+Kentucky,KY,2024,51.61
+Kentucky,KY,2025,57.49
+Louisiana,LA,1895,52.01
+Louisiana,LA,1896,46.64
+Louisiana,LA,1897,51.93
+Louisiana,LA,1898,64.47
+Louisiana,LA,1899,43.48
+Louisiana,LA,1900,66.35
+Louisiana,LA,1901,47.55
+Louisiana,LA,1902,47.37
+Louisiana,LA,1903,50.28
+Louisiana,LA,1904,42.83
+Louisiana,LA,1905,74.32
+Louisiana,LA,1906,49.17
+Louisiana,LA,1907,56.97
+Louisiana,LA,1908,57.83
+Louisiana,LA,1909,51.37
+Louisiana,LA,1910,48.92
+Louisiana,LA,1911,60.17
+Louisiana,LA,1912,60.78
+Louisiana,LA,1913,64.34
+Louisiana,LA,1914,51.83
+Louisiana,LA,1915,52.52
+Louisiana,LA,1916,49.31
+Louisiana,LA,1917,39.44
+Louisiana,LA,1918,52.81
+Louisiana,LA,1919,70.75
+Louisiana,LA,1920,63.44
+Louisiana,LA,1921,47.32
+Louisiana,LA,1922,65.29
+Louisiana,LA,1923,71.86
+Louisiana,LA,1924,36.6
+Louisiana,LA,1925,51.36
+Louisiana,LA,1926,64.18
+Louisiana,LA,1927,57.37
+Louisiana,LA,1928,52.83
+Louisiana,LA,1929,61.83
+Louisiana,LA,1930,52.24
+Louisiana,LA,1931,52.68
+Louisiana,LA,1932,61.39
+Louisiana,LA,1933,54.94
+Louisiana,LA,1934,58.37
+Louisiana,LA,1935,56.31
+Louisiana,LA,1936,44.06
+Louisiana,LA,1937,57.14
+Louisiana,LA,1938,50.46
+Louisiana,LA,1939,50.19
+Louisiana,LA,1940,72.68
+Louisiana,LA,1941,60.17
+Louisiana,LA,1942,56.31
+Louisiana,LA,1943,49.52
+Louisiana,LA,1944,62.35
+Louisiana,LA,1945,61.63
+Louisiana,LA,1946,73.38
+Louisiana,LA,1947,61.26
+Louisiana,LA,1948,54.09
+Louisiana,LA,1949,61.44
+Louisiana,LA,1950,59.15
+Louisiana,LA,1951,48.28
+Louisiana,LA,1952,48.17
+Louisiana,LA,1953,64.08
+Louisiana,LA,1954,39.71
+Louisiana,LA,1955,57
+Louisiana,LA,1956,48.81
+Louisiana,LA,1957,67
+Louisiana,LA,1958,57.66
+Louisiana,LA,1959,59.15
+Louisiana,LA,1960,49.18
+Louisiana,LA,1961,71.9
+Louisiana,LA,1962,44.43
+Louisiana,LA,1963,42.9
+Louisiana,LA,1964,57.04
+Louisiana,LA,1965,47.45
+Louisiana,LA,1966,60.41
+Louisiana,LA,1967,52.5
+Louisiana,LA,1968,58.03
+Louisiana,LA,1969,49.89
+Louisiana,LA,1970,52
+Louisiana,LA,1971,54
+Louisiana,LA,1972,59.11
+Louisiana,LA,1973,72.88
+Louisiana,LA,1974,66.68
+Louisiana,LA,1975,66.76
+Louisiana,LA,1976,49.51
+Louisiana,LA,1977,59.42
+Louisiana,LA,1978,50.77
+Louisiana,LA,1979,71.35
+Louisiana,LA,1980,58.38
+Louisiana,LA,1981,45.55
+Louisiana,LA,1982,65.42
+Louisiana,LA,1983,68
+Louisiana,LA,1984,58.79
+Louisiana,LA,1985,60.41
+Louisiana,LA,1986,53.02
+Louisiana,LA,1987,60.21
+Louisiana,LA,1988,57.63
+Louisiana,LA,1989,64
+Louisiana,LA,1990,58.77
+Louisiana,LA,1991,79.48
+Louisiana,LA,1992,66.56
+Louisiana,LA,1993,58.94
+Louisiana,LA,1994,59.07
+Louisiana,LA,1995,62.33
+Louisiana,LA,1996,53.08
+Louisiana,LA,1997,64.31
+Louisiana,LA,1998,62.98
+Louisiana,LA,1999,47.84
+Louisiana,LA,2000,47.8
+Louisiana,LA,2001,68.31
+Louisiana,LA,2002,64.27
+Louisiana,LA,2003,51.95
+Louisiana,LA,2004,72.48
+Louisiana,LA,2005,45.57
+Louisiana,LA,2006,55.4
+Louisiana,LA,2007,52.41
+Louisiana,LA,2008,56.13
+Louisiana,LA,2009,64.04
+Louisiana,LA,2010,41.76
+Louisiana,LA,2011,43.01
+Louisiana,LA,2012,62.88
+Louisiana,LA,2013,61.43
+Louisiana,LA,2014,55.94
+Louisiana,LA,2015,67.31
+Louisiana,LA,2016,67.08
+Louisiana,LA,2017,64.06
+Louisiana,LA,2018,66.39
+Louisiana,LA,2019,61.87
+Louisiana,LA,2020,66.96
+Louisiana,LA,2021,66.28
+Louisiana,LA,2022,55.58
+Louisiana,LA,2023,43.66
+Louisiana,LA,2024,71.66
+Louisiana,LA,2025,53.2
+Maine,ME,1895,36.23
+Maine,ME,1896,42
+Maine,ME,1897,43.51
+Maine,ME,1898,46.1
+Maine,ME,1899,35.27
+Maine,ME,1900,49.89
+Maine,ME,1901,44.85
+Maine,ME,1902,46.92
+Maine,ME,1903,37.21
+Maine,ME,1904,41.6
+Maine,ME,1905,33.46
+Maine,ME,1906,41.58
+Maine,ME,1907,45.43
+Maine,ME,1908,36.3
+Maine,ME,1909,46.16
+Maine,ME,1910,35.69
+Maine,ME,1911,35.58
+Maine,ME,1912,46.79
+Maine,ME,1913,40.5
+Maine,ME,1914,34.7
+Maine,ME,1915,38.48
+Maine,ME,1916,42.67
+Maine,ME,1917,46.92
+Maine,ME,1918,44.02
+Maine,ME,1919,38.44
+Maine,ME,1920,48.3
+Maine,ME,1921,34.57
+Maine,ME,1922,39.6
+Maine,ME,1923,39.76
+Maine,ME,1924,35.22
+Maine,ME,1925,43.19
+Maine,ME,1926,39.67
+Maine,ME,1927,45.6
+Maine,ME,1928,41.85
+Maine,ME,1929,37.55
+Maine,ME,1930,37.15
+Maine,ME,1931,41.83
+Maine,ME,1932,41.73
+Maine,ME,1933,42.47
+Maine,ME,1934,40.72
+Maine,ME,1935,39.61
+Maine,ME,1936,50.7
+Maine,ME,1937,43.45
+Maine,ME,1938,44.71
+Maine,ME,1939,37.07
+Maine,ME,1940,41.54
+Maine,ME,1941,32.81
+Maine,ME,1942,41.3
+Maine,ME,1943,43.53
+Maine,ME,1944,38.53
+Maine,ME,1945,46.41
+Maine,ME,1946,37.17
+Maine,ME,1947,38.17
+Maine,ME,1948,37.88
+Maine,ME,1949,35.1
+Maine,ME,1950,44.52
+Maine,ME,1951,49.75
+Maine,ME,1952,38.58
+Maine,ME,1953,46.55
+Maine,ME,1954,58.55
+Maine,ME,1955,36.27
+Maine,ME,1956,39.42
+Maine,ME,1957,35.94
+Maine,ME,1958,45.48
+Maine,ME,1959,45.85
+Maine,ME,1960,43.96
+Maine,ME,1961,42.89
+Maine,ME,1962,42.99
+Maine,ME,1963,42.46
+Maine,ME,1964,35.33
+Maine,ME,1965,31.94
+Maine,ME,1966,38.04
+Maine,ME,1967,41.37
+Maine,ME,1968,37.6
+Maine,ME,1969,49.66
+Maine,ME,1970,40.78
+Maine,ME,1971,37.62
+Maine,ME,1972,48.62
+Maine,ME,1973,53.42
+Maine,ME,1974,42.94
+Maine,ME,1975,41.39
+Maine,ME,1976,51.04
+Maine,ME,1977,48.89
+Maine,ME,1978,35.99
+Maine,ME,1979,50.38
+Maine,ME,1980,37.39
+Maine,ME,1981,48.38
+Maine,ME,1982,37.72
+Maine,ME,1983,55.91
+Maine,ME,1984,43.53
+Maine,ME,1985,35.54
+Maine,ME,1986,42.53
+Maine,ME,1987,38.04
+Maine,ME,1988,38.35
+Maine,ME,1989,41.82
+Maine,ME,1990,51.18
+Maine,ME,1991,44.24
+Maine,ME,1992,37.5
+Maine,ME,1993,43.61
+Maine,ME,1994,41.68
+Maine,ME,1995,42.72
+Maine,ME,1996,51.39
+Maine,ME,1997,39.51
+Maine,ME,1998,45.24
+Maine,ME,1999,46.35
+Maine,ME,2000,43.15
+Maine,ME,2001,29.83
+Maine,ME,2002,40.98
+Maine,ME,2003,46.02
+Maine,ME,2004,38.8
+Maine,ME,2005,61.59
+Maine,ME,2006,51.65
+Maine,ME,2007,47.63
+Maine,ME,2008,56.02
+Maine,ME,2009,49.46
+Maine,ME,2010,49.31
+Maine,ME,2011,50.04
+Maine,ME,2012,47.38
+Maine,ME,2013,45.61
+Maine,ME,2014,49.45
+Maine,ME,2015,43.16
+Maine,ME,2016,41.36
+Maine,ME,2017,45.32
+Maine,ME,2018,46.45
+Maine,ME,2019,49.99
+Maine,ME,2020,40.63
+Maine,ME,2021,39.75
+Maine,ME,2022,49.95
+Maine,ME,2023,54.15
+Maine,ME,2024,42.9
+Maine,ME,2025,38.84
+Maryland,MD,1895,35.52
+Maryland,MD,1896,36.93
+Maryland,MD,1897,44.76
+Maryland,MD,1898,40.93
+Maryland,MD,1899,42.28
+Maryland,MD,1900,38
+Maryland,MD,1901,44.59
+Maryland,MD,1902,48.08
+Maryland,MD,1903,46.39
+Maryland,MD,1904,35.95
+Maryland,MD,1905,44.04
+Maryland,MD,1906,47.75
+Maryland,MD,1907,48.01
+Maryland,MD,1908,40.02
+Maryland,MD,1909,36.76
+Maryland,MD,1910,38.51
+Maryland,MD,1911,42.94
+Maryland,MD,1912,43.57
+Maryland,MD,1913,38.39
+Maryland,MD,1914,35.7
+Maryland,MD,1915,43.55
+Maryland,MD,1916,40.21
+Maryland,MD,1917,41.08
+Maryland,MD,1918,39.58
+Maryland,MD,1919,47.9
+Maryland,MD,1920,46.1
+Maryland,MD,1921,37.04
+Maryland,MD,1922,40.58
+Maryland,MD,1923,40.61
+Maryland,MD,1924,46.63
+Maryland,MD,1925,34.87
+Maryland,MD,1926,43.45
+Maryland,MD,1927,39.69
+Maryland,MD,1928,44.3
+Maryland,MD,1929,42.12
+Maryland,MD,1930,23.28
+Maryland,MD,1931,38.97
+Maryland,MD,1932,47.13
+Maryland,MD,1933,48.58
+Maryland,MD,1934,45.74
+Maryland,MD,1935,48.04
+Maryland,MD,1936,44.56
+Maryland,MD,1937,53.06
+Maryland,MD,1938,42.04
+Maryland,MD,1939,43.7
+Maryland,MD,1940,43.24
+Maryland,MD,1941,33.19
+Maryland,MD,1942,47.98
+Maryland,MD,1943,34.27
+Maryland,MD,1944,43.24
+Maryland,MD,1945,51.45
+Maryland,MD,1946,37.54
+Maryland,MD,1947,38.52
+Maryland,MD,1948,55.18
+Maryland,MD,1949,41.1
+Maryland,MD,1950,42.39
+Maryland,MD,1951,42.82
+Maryland,MD,1952,50.49
+Maryland,MD,1953,43.16
+Maryland,MD,1954,35.18
+Maryland,MD,1955,41.93
+Maryland,MD,1956,44.4
+Maryland,MD,1957,39.12
+Maryland,MD,1958,48.57
+Maryland,MD,1959,40.27
+Maryland,MD,1960,43.7
+Maryland,MD,1961,43.06
+Maryland,MD,1962,39.26
+Maryland,MD,1963,36.27
+Maryland,MD,1964,36.92
+Maryland,MD,1965,31.3
+Maryland,MD,1966,37.54
+Maryland,MD,1967,41.52
+Maryland,MD,1968,36.49
+Maryland,MD,1969,40.83
+Maryland,MD,1970,40.6
+Maryland,MD,1971,49.84
+Maryland,MD,1972,55.91
+Maryland,MD,1973,44.21
+Maryland,MD,1974,40.13
+Maryland,MD,1975,53.76
+Maryland,MD,1976,40.53
+Maryland,MD,1977,39.67
+Maryland,MD,1978,44.74
+Maryland,MD,1979,56.95
+Maryland,MD,1980,36.71
+Maryland,MD,1981,36.54
+Maryland,MD,1982,39.7
+Maryland,MD,1983,51.37
+Maryland,MD,1984,45.5
+Maryland,MD,1985,40.69
+Maryland,MD,1986,36.55
+Maryland,MD,1987,38.51
+Maryland,MD,1988,37.86
+Maryland,MD,1989,51.18
+Maryland,MD,1990,46.27
+Maryland,MD,1991,35.79
+Maryland,MD,1992,42.32
+Maryland,MD,1993,45.72
+Maryland,MD,1994,45.83
+Maryland,MD,1995,39.53
+Maryland,MD,1996,58.97
+Maryland,MD,1997,38.77
+Maryland,MD,1998,42.46
+Maryland,MD,1999,44.27
+Maryland,MD,2000,43.92
+Maryland,MD,2001,36.02
+Maryland,MD,2002,41.47
+Maryland,MD,2003,60.74
+Maryland,MD,2004,46.59
+Maryland,MD,2005,44.03
+Maryland,MD,2006,44.97
+Maryland,MD,2007,36.05
+Maryland,MD,2008,45
+Maryland,MD,2009,51.27
+Maryland,MD,2010,40.89
+Maryland,MD,2011,51.11
+Maryland,MD,2012,40.4
+Maryland,MD,2013,46.04
+Maryland,MD,2014,44.76
+Maryland,MD,2015,46.86
+Maryland,MD,2016,41.66
+Maryland,MD,2017,41.21
+Maryland,MD,2018,64.62
+Maryland,MD,2019,42.7
+Maryland,MD,2020,52.85
+Maryland,MD,2021,41.57
+Maryland,MD,2022,44.1
+Maryland,MD,2023,38.08
+Maryland,MD,2024,39.46
+Maryland,MD,2025,38.32
+Massachusetts,MA,1895,42.85
+Massachusetts,MA,1896,41.92
+Massachusetts,MA,1897,49.72
+Massachusetts,MA,1898,53.89
+Massachusetts,MA,1899,40.5
+Massachusetts,MA,1900,47.73
+Massachusetts,MA,1901,51.37
+Massachusetts,MA,1902,46.15
+Massachusetts,MA,1903,45.2
+Massachusetts,MA,1904,41.71
+Massachusetts,MA,1905,39.68
+Massachusetts,MA,1906,44.58
+Massachusetts,MA,1907,44.69
+Massachusetts,MA,1908,37.13
+Massachusetts,MA,1909,41.84
+Massachusetts,MA,1910,36.69
+Massachusetts,MA,1911,41.96
+Massachusetts,MA,1912,41.38
+Massachusetts,MA,1913,41.22
+Massachusetts,MA,1914,36.36
+Massachusetts,MA,1915,44.69
+Massachusetts,MA,1916,42.68
+Massachusetts,MA,1917,39.77
+Massachusetts,MA,1918,38.98
+Massachusetts,MA,1919,46.37
+Massachusetts,MA,1920,52.52
+Massachusetts,MA,1921,43.21
+Massachusetts,MA,1922,45.74
+Massachusetts,MA,1923,42.84
+Massachusetts,MA,1924,37.01
+Massachusetts,MA,1925,43.29
+Massachusetts,MA,1926,40.2
+Massachusetts,MA,1927,48.88
+Massachusetts,MA,1928,42.68
+Massachusetts,MA,1929,41.1
+Massachusetts,MA,1930,33.88
+Massachusetts,MA,1931,43.43
+Massachusetts,MA,1932,45.65
+Massachusetts,MA,1933,48.97
+Massachusetts,MA,1934,45.17
+Massachusetts,MA,1935,39.11
+Massachusetts,MA,1936,51.18
+Massachusetts,MA,1937,49.15
+Massachusetts,MA,1938,54.79
+Massachusetts,MA,1939,38.04
+Massachusetts,MA,1940,43.64
+Massachusetts,MA,1941,33.03
+Massachusetts,MA,1942,47.37
+Massachusetts,MA,1943,38.87
+Massachusetts,MA,1944,41.43
+Massachusetts,MA,1945,50.86
+Massachusetts,MA,1946,40.65
+Massachusetts,MA,1947,41.42
+Massachusetts,MA,1948,45.61
+Massachusetts,MA,1949,35.81
+Massachusetts,MA,1950,41.54
+Massachusetts,MA,1951,49.19
+Massachusetts,MA,1952,43.3
+Massachusetts,MA,1953,53.64
+Massachusetts,MA,1954,52.45
+Massachusetts,MA,1955,51.72
+Massachusetts,MA,1956,45.11
+Massachusetts,MA,1957,33.94
+Massachusetts,MA,1958,48.82
+Massachusetts,MA,1959,48.79
+Massachusetts,MA,1960,46.94
+Massachusetts,MA,1961,43.65
+Massachusetts,MA,1962,43.52
+Massachusetts,MA,1963,37.7
+Massachusetts,MA,1964,34.66
+Massachusetts,MA,1965,29.37
+Massachusetts,MA,1966,37.65
+Massachusetts,MA,1967,46.49
+Massachusetts,MA,1968,43.94
+Massachusetts,MA,1969,49.32
+Massachusetts,MA,1970,41.54
+Massachusetts,MA,1971,40.56
+Massachusetts,MA,1972,59.49
+Massachusetts,MA,1973,52
+Massachusetts,MA,1974,44.73
+Massachusetts,MA,1975,55.75
+Massachusetts,MA,1976,42.45
+Massachusetts,MA,1977,54.08
+Massachusetts,MA,1978,42.2
+Massachusetts,MA,1979,54.45
+Massachusetts,MA,1980,35.53
+Massachusetts,MA,1981,43.16
+Massachusetts,MA,1982,45.71
+Massachusetts,MA,1983,59.42
+Massachusetts,MA,1984,49.9
+Massachusetts,MA,1985,40.55
+Massachusetts,MA,1986,48.4
+Massachusetts,MA,1987,45.27
+Massachusetts,MA,1988,42.31
+Massachusetts,MA,1989,50.38
+Massachusetts,MA,1990,52.01
+Massachusetts,MA,1991,48.23
+Massachusetts,MA,1992,44.79
+Massachusetts,MA,1993,44.45
+Massachusetts,MA,1994,47.81
+Massachusetts,MA,1995,41.49
+Massachusetts,MA,1996,60.61
+Massachusetts,MA,1997,41.12
+Massachusetts,MA,1998,50.16
+Massachusetts,MA,1999,46.04
+Massachusetts,MA,2000,50.19
+Massachusetts,MA,2001,39.98
+Massachusetts,MA,2002,47.23
+Massachusetts,MA,2003,53.29
+Massachusetts,MA,2004,46.5
+Massachusetts,MA,2005,57.01
+Massachusetts,MA,2006,53.7
+Massachusetts,MA,2007,45.49
+Massachusetts,MA,2008,59.7
+Massachusetts,MA,2009,51.71
+Massachusetts,MA,2010,49.63
+Massachusetts,MA,2011,60.83
+Massachusetts,MA,2012,41.78
+Massachusetts,MA,2013,46.39
+Massachusetts,MA,2014,50.1
+Massachusetts,MA,2015,41.39
+Massachusetts,MA,2016,36.83
+Massachusetts,MA,2017,46.82
+Massachusetts,MA,2018,61.03
+Massachusetts,MA,2019,52.74
+Massachusetts,MA,2020,42.4
+Massachusetts,MA,2021,54.82
+Massachusetts,MA,2022,43.54
+Massachusetts,MA,2023,57.68
+Massachusetts,MA,2024,48.06
+Massachusetts,MA,2025,42.9
+Michigan,MI,1895,24.77
+Michigan,MI,1896,32.28
+Michigan,MI,1897,31.6
+Michigan,MI,1898,31.71
+Michigan,MI,1899,30.56
+Michigan,MI,1900,32.54
+Michigan,MI,1901,27.86
+Michigan,MI,1902,31.86
+Michigan,MI,1903,32.6
+Michigan,MI,1904,29.76
+Michigan,MI,1905,32.35
+Michigan,MI,1906,31.23
+Michigan,MI,1907,29.24
+Michigan,MI,1908,28.77
+Michigan,MI,1909,31.68
+Michigan,MI,1910,24.78
+Michigan,MI,1911,32.88
+Michigan,MI,1912,31.79
+Michigan,MI,1913,27.67
+Michigan,MI,1914,28.95
+Michigan,MI,1915,29.62
+Michigan,MI,1916,32.85
+Michigan,MI,1917,26.34
+Michigan,MI,1918,28.64
+Michigan,MI,1919,29.77
+Michigan,MI,1920,28.83
+Michigan,MI,1921,31.55
+Michigan,MI,1922,31.29
+Michigan,MI,1923,27.95
+Michigan,MI,1924,28.62
+Michigan,MI,1925,25.52
+Michigan,MI,1926,32.71
+Michigan,MI,1927,31.6
+Michigan,MI,1928,33.19
+Michigan,MI,1929,31.67
+Michigan,MI,1930,22.68
+Michigan,MI,1931,29.76
+Michigan,MI,1932,32.79
+Michigan,MI,1933,29.36
+Michigan,MI,1934,26.09
+Michigan,MI,1935,28.42
+Michigan,MI,1936,26.84
+Michigan,MI,1937,30.53
+Michigan,MI,1938,32.44
+Michigan,MI,1939,30.17
+Michigan,MI,1940,32.05
+Michigan,MI,1941,32.01
+Michigan,MI,1942,34.81
+Michigan,MI,1943,31.46
+Michigan,MI,1944,28.4
+Michigan,MI,1945,35.28
+Michigan,MI,1946,27.38
+Michigan,MI,1947,32.52
+Michigan,MI,1948,28.09
+Michigan,MI,1949,32.35
+Michigan,MI,1950,35
+Michigan,MI,1951,37.26
+Michigan,MI,1952,29.95
+Michigan,MI,1953,29.85
+Michigan,MI,1954,35.57
+Michigan,MI,1955,28.14
+Michigan,MI,1956,28.53
+Michigan,MI,1957,31.62
+Michigan,MI,1958,25.82
+Michigan,MI,1959,36.47
+Michigan,MI,1960,31.47
+Michigan,MI,1961,30.88
+Michigan,MI,1962,26.81
+Michigan,MI,1963,24.53
+Michigan,MI,1964,29.29
+Michigan,MI,1965,34.43
+Michigan,MI,1966,29.47
+Michigan,MI,1967,33.77
+Michigan,MI,1968,34.81
+Michigan,MI,1969,30.83
+Michigan,MI,1970,32.68
+Michigan,MI,1971,29.8
+Michigan,MI,1972,34.37
+Michigan,MI,1973,33.18
+Michigan,MI,1974,32.51
+Michigan,MI,1975,36.64
+Michigan,MI,1976,27.92
+Michigan,MI,1977,33.91
+Michigan,MI,1978,30.96
+Michigan,MI,1979,32.42
+Michigan,MI,1980,31.59
+Michigan,MI,1981,32.12
+Michigan,MI,1982,34.47
+Michigan,MI,1983,34.87
+Michigan,MI,1984,31.96
+Michigan,MI,1985,39.22
+Michigan,MI,1986,34.8
+Michigan,MI,1987,30.44
+Michigan,MI,1988,32.35
+Michigan,MI,1989,27.57
+Michigan,MI,1990,36.19
+Michigan,MI,1991,35.5
+Michigan,MI,1992,33.36
+Michigan,MI,1993,32.44
+Michigan,MI,1994,32.39
+Michigan,MI,1995,31.83
+Michigan,MI,1996,34
+Michigan,MI,1997,29.93
+Michigan,MI,1998,29.56
+Michigan,MI,1999,31.4
+Michigan,MI,2000,33.02
+Michigan,MI,2001,35.17
+Michigan,MI,2002,30.9
+Michigan,MI,2003,31.08
+Michigan,MI,2004,35.35
+Michigan,MI,2005,29.89
+Michigan,MI,2006,35.85
+Michigan,MI,2007,30.66
+Michigan,MI,2008,36.85
+Michigan,MI,2009,33.87
+Michigan,MI,2010,31.22
+Michigan,MI,2011,36.82
+Michigan,MI,2012,31
+Michigan,MI,2013,38.23
+Michigan,MI,2014,36.66
+Michigan,MI,2015,31.74
+Michigan,MI,2016,35.86
+Michigan,MI,2017,39.27
+Michigan,MI,2018,36.17
+Michigan,MI,2019,41.83
+Michigan,MI,2020,35.31
+Michigan,MI,2021,32.88
+Michigan,MI,2022,32.62
+Michigan,MI,2023,33.43
+Michigan,MI,2024,34.61
+Michigan,MI,2025,32.11
+Minnesota,MN,1895,22.67
+Minnesota,MN,1896,30.84
+Minnesota,MN,1897,27.3
+Minnesota,MN,1898,23.91
+Minnesota,MN,1899,29.48
+Minnesota,MN,1900,27.65
+Minnesota,MN,1901,24.49
+Minnesota,MN,1902,27.17
+Minnesota,MN,1903,31.14
+Minnesota,MN,1904,24.91
+Minnesota,MN,1905,32.32
+Minnesota,MN,1906,29.53
+Minnesota,MN,1907,22.72
+Minnesota,MN,1908,27.95
+Minnesota,MN,1909,28.67
+Minnesota,MN,1910,15.08
+Minnesota,MN,1911,27.56
+Minnesota,MN,1912,22.25
+Minnesota,MN,1913,25.81
+Minnesota,MN,1914,27.48
+Minnesota,MN,1915,27.98
+Minnesota,MN,1916,28.23
+Minnesota,MN,1917,19.98
+Minnesota,MN,1918,24.1
+Minnesota,MN,1919,27.31
+Minnesota,MN,1920,25.45
+Minnesota,MN,1921,23.01
+Minnesota,MN,1922,23.12
+Minnesota,MN,1923,20.21
+Minnesota,MN,1924,24.54
+Minnesota,MN,1925,23.58
+Minnesota,MN,1926,24.88
+Minnesota,MN,1927,24.36
+Minnesota,MN,1928,25.94
+Minnesota,MN,1929,20.52
+Minnesota,MN,1930,22.32
+Minnesota,MN,1931,22.95
+Minnesota,MN,1932,22.06
+Minnesota,MN,1933,20.94
+Minnesota,MN,1934,20.46
+Minnesota,MN,1935,25.93
+Minnesota,MN,1936,18.63
+Minnesota,MN,1937,26.12
+Minnesota,MN,1938,27.27
+Minnesota,MN,1939,21.75
+Minnesota,MN,1940,25.1
+Minnesota,MN,1941,29.17
+Minnesota,MN,1942,28.2
+Minnesota,MN,1943,26.88
+Minnesota,MN,1944,30.02
+Minnesota,MN,1945,26.95
+Minnesota,MN,1946,28.14
+Minnesota,MN,1947,25.38
+Minnesota,MN,1948,22.85
+Minnesota,MN,1949,26.58
+Minnesota,MN,1950,26.05
+Minnesota,MN,1951,30.52
+Minnesota,MN,1952,22.46
+Minnesota,MN,1953,30.08
+Minnesota,MN,1954,24.72
+Minnesota,MN,1955,24.96
+Minnesota,MN,1956,24.03
+Minnesota,MN,1957,29.31
+Minnesota,MN,1958,20.55
+Minnesota,MN,1959,26.07
+Minnesota,MN,1960,24.1
+Minnesota,MN,1961,23.04
+Minnesota,MN,1962,28.21
+Minnesota,MN,1963,24.08
+Minnesota,MN,1964,26.65
+Minnesota,MN,1965,33.24
+Minnesota,MN,1966,24.67
+Minnesota,MN,1967,21.48
+Minnesota,MN,1968,33.45
+Minnesota,MN,1969,25.69
+Minnesota,MN,1970,27.43
+Minnesota,MN,1971,29.07
+Minnesota,MN,1972,27.71
+Minnesota,MN,1973,28.14
+Minnesota,MN,1974,23.53
+Minnesota,MN,1975,27.98
+Minnesota,MN,1976,15.87
+Minnesota,MN,1977,33.93
+Minnesota,MN,1978,25.93
+Minnesota,MN,1979,28.39
+Minnesota,MN,1980,22.07
+Minnesota,MN,1981,28.05
+Minnesota,MN,1982,29.82
+Minnesota,MN,1983,29.13
+Minnesota,MN,1984,28.01
+Minnesota,MN,1985,30.69
+Minnesota,MN,1986,31.43
+Minnesota,MN,1987,22.09
+Minnesota,MN,1988,22.41
+Minnesota,MN,1989,22.47
+Minnesota,MN,1990,26.36
+Minnesota,MN,1991,32.2
+Minnesota,MN,1992,25.47
+Minnesota,MN,1993,31.44
+Minnesota,MN,1994,28.23
+Minnesota,MN,1995,29.51
+Minnesota,MN,1996,27.77
+Minnesota,MN,1997,25.2
+Minnesota,MN,1998,28.83
+Minnesota,MN,1999,29.67
+Minnesota,MN,2000,27.98
+Minnesota,MN,2001,29.28
+Minnesota,MN,2002,28.59
+Minnesota,MN,2003,22.2
+Minnesota,MN,2004,29.87
+Minnesota,MN,2005,31.6
+Minnesota,MN,2006,22.78
+Minnesota,MN,2007,29.21
+Minnesota,MN,2008,27.34
+Minnesota,MN,2009,26.38
+Minnesota,MN,2010,33.44
+Minnesota,MN,2011,24.35
+Minnesota,MN,2012,26.17
+Minnesota,MN,2013,29.01
+Minnesota,MN,2014,29.12
+Minnesota,MN,2015,29.46
+Minnesota,MN,2016,33.54
+Minnesota,MN,2017,28.3
+Minnesota,MN,2018,30.08
+Minnesota,MN,2019,35.65
+Minnesota,MN,2020,24.39
+Minnesota,MN,2021,23.57
+Minnesota,MN,2022,26.83
+Minnesota,MN,2023,24.16
+Minnesota,MN,2024,29.57
+Minnesota,MN,2025,26.6
+Mississippi,MS,1895,49.4
+Mississippi,MS,1896,46.28
+Mississippi,MS,1897,47.95
+Mississippi,MS,1898,53.89
+Mississippi,MS,1899,43.78
+Mississippi,MS,1900,65.64
+Mississippi,MS,1901,50.24
+Mississippi,MS,1902,49.79
+Mississippi,MS,1903,46.97
+Mississippi,MS,1904,41.55
+Mississippi,MS,1905,61.72
+Mississippi,MS,1906,54.96
+Mississippi,MS,1907,54.35
+Mississippi,MS,1908,55.11
+Mississippi,MS,1909,58.02
+Mississippi,MS,1910,46.34
+Mississippi,MS,1911,59.51
+Mississippi,MS,1912,65.59
+Mississippi,MS,1913,57.56
+Mississippi,MS,1914,46.99
+Mississippi,MS,1915,54.71
+Mississippi,MS,1916,51.53
+Mississippi,MS,1917,45.2
+Mississippi,MS,1918,49.75
+Mississippi,MS,1919,68.6
+Mississippi,MS,1920,61.88
+Mississippi,MS,1921,48.68
+Mississippi,MS,1922,59.46
+Mississippi,MS,1923,70.81
+Mississippi,MS,1924,40.27
+Mississippi,MS,1925,48.15
+Mississippi,MS,1926,56.76
+Mississippi,MS,1927,55.4
+Mississippi,MS,1928,51.95
+Mississippi,MS,1929,61.35
+Mississippi,MS,1930,46.92
+Mississippi,MS,1931,51.46
+Mississippi,MS,1932,66.89
+Mississippi,MS,1933,50.92
+Mississippi,MS,1934,53.87
+Mississippi,MS,1935,52.45
+Mississippi,MS,1936,45.24
+Mississippi,MS,1937,55.06
+Mississippi,MS,1938,48.88
+Mississippi,MS,1939,54.31
+Mississippi,MS,1940,59.35
+Mississippi,MS,1941,45.66
+Mississippi,MS,1942,48.83
+Mississippi,MS,1943,43.04
+Mississippi,MS,1944,60.99
+Mississippi,MS,1945,59.32
+Mississippi,MS,1946,65.86
+Mississippi,MS,1947,60.05
+Mississippi,MS,1948,64.85
+Mississippi,MS,1949,61.79
+Mississippi,MS,1950,60.72
+Mississippi,MS,1951,53.75
+Mississippi,MS,1952,39.99
+Mississippi,MS,1953,56.97
+Mississippi,MS,1954,39.43
+Mississippi,MS,1955,50.95
+Mississippi,MS,1956,50.63
+Mississippi,MS,1957,64.12
+Mississippi,MS,1958,57.32
+Mississippi,MS,1959,55.67
+Mississippi,MS,1960,48.6
+Mississippi,MS,1961,73.48
+Mississippi,MS,1962,47.54
+Mississippi,MS,1963,41.01
+Mississippi,MS,1964,62.91
+Mississippi,MS,1965,44.57
+Mississippi,MS,1966,53.59
+Mississippi,MS,1967,52.07
+Mississippi,MS,1968,54.7
+Mississippi,MS,1969,50.91
+Mississippi,MS,1970,53.59
+Mississippi,MS,1971,58.47
+Mississippi,MS,1972,58.32
+Mississippi,MS,1973,71.92
+Mississippi,MS,1974,69.24
+Mississippi,MS,1975,68.53
+Mississippi,MS,1976,50.2
+Mississippi,MS,1977,59.51
+Mississippi,MS,1978,49.39
+Mississippi,MS,1979,75.58
+Mississippi,MS,1980,61.97
+Mississippi,MS,1981,42.34
+Mississippi,MS,1982,66.54
+Mississippi,MS,1983,74.32
+Mississippi,MS,1984,54.93
+Mississippi,MS,1985,52.77
+Mississippi,MS,1986,48.8
+Mississippi,MS,1987,52.32
+Mississippi,MS,1988,52.4
+Mississippi,MS,1989,65.52
+Mississippi,MS,1990,60.97
+Mississippi,MS,1991,73.9
+Mississippi,MS,1992,56.01
+Mississippi,MS,1993,55.08
+Mississippi,MS,1994,60.49
+Mississippi,MS,1995,57.44
+Mississippi,MS,1996,54.12
+Mississippi,MS,1997,64.85
+Mississippi,MS,1998,57.05
+Mississippi,MS,1999,47.9
+Mississippi,MS,2000,44.64
+Mississippi,MS,2001,66.28
+Mississippi,MS,2002,66.08
+Mississippi,MS,2003,58.98
+Mississippi,MS,2004,65.81
+Mississippi,MS,2005,50.64
+Mississippi,MS,2006,52.47
+Mississippi,MS,2007,41.78
+Mississippi,MS,2008,59.44
+Mississippi,MS,2009,68.42
+Mississippi,MS,2010,43.91
+Mississippi,MS,2011,52.84
+Mississippi,MS,2012,59.17
+Mississippi,MS,2013,62.93
+Mississippi,MS,2014,58.22
+Mississippi,MS,2015,60.57
+Mississippi,MS,2016,53.13
+Mississippi,MS,2017,58.93
+Mississippi,MS,2018,66.81
+Mississippi,MS,2019,68.06
+Mississippi,MS,2020,68.84
+Mississippi,MS,2021,65.5
+Mississippi,MS,2022,59.58
+Mississippi,MS,2023,47.72
+Mississippi,MS,2024,57.9
+Mississippi,MS,2025,52.22
+Missouri,MO,1895,41.35
+Missouri,MO,1896,40.77
+Missouri,MO,1897,41.03
+Missouri,MO,1898,54.57
+Missouri,MO,1899,37.89
+Missouri,MO,1900,39.49
+Missouri,MO,1901,25.6
+Missouri,MO,1902,45.58
+Missouri,MO,1903,41.36
+Missouri,MO,1904,40.95
+Missouri,MO,1905,47.11
+Missouri,MO,1906,40.03
+Missouri,MO,1907,40.4
+Missouri,MO,1908,43.03
+Missouri,MO,1909,45.4
+Missouri,MO,1910,37.25
+Missouri,MO,1911,37.68
+Missouri,MO,1912,39.01
+Missouri,MO,1913,37.5
+Missouri,MO,1914,34.08
+Missouri,MO,1915,49.28
+Missouri,MO,1916,39.54
+Missouri,MO,1917,32.65
+Missouri,MO,1918,37.42
+Missouri,MO,1919,40.58
+Missouri,MO,1920,37.69
+Missouri,MO,1921,44.34
+Missouri,MO,1922,39.28
+Missouri,MO,1923,41.14
+Missouri,MO,1924,40.08
+Missouri,MO,1925,39.18
+Missouri,MO,1926,42.88
+Missouri,MO,1927,55.01
+Missouri,MO,1928,45.04
+Missouri,MO,1929,45.92
+Missouri,MO,1930,31.25
+Missouri,MO,1931,40.59
+Missouri,MO,1932,36.92
+Missouri,MO,1933,36.64
+Missouri,MO,1934,34.45
+Missouri,MO,1935,47.83
+Missouri,MO,1936,28.99
+Missouri,MO,1937,36.2
+Missouri,MO,1938,41.04
+Missouri,MO,1939,37.83
+Missouri,MO,1940,32.6
+Missouri,MO,1941,43.17
+Missouri,MO,1942,46
+Missouri,MO,1943,38.19
+Missouri,MO,1944,39.59
+Missouri,MO,1945,51.73
+Missouri,MO,1946,43.28
+Missouri,MO,1947,40.44
+Missouri,MO,1948,39.61
+Missouri,MO,1949,47.53
+Missouri,MO,1950,39.62
+Missouri,MO,1951,51.23
+Missouri,MO,1952,32.53
+Missouri,MO,1953,25.12
+Missouri,MO,1954,35.3
+Missouri,MO,1955,33.47
+Missouri,MO,1956,31.34
+Missouri,MO,1957,48.07
+Missouri,MO,1958,43.07
+Missouri,MO,1959,38.36
+Missouri,MO,1960,34.92
+Missouri,MO,1961,47.82
+Missouri,MO,1962,34.96
+Missouri,MO,1963,28.99
+Missouri,MO,1964,37.56
+Missouri,MO,1965,43.42
+Missouri,MO,1966,34.65
+Missouri,MO,1967,42.74
+Missouri,MO,1968,41.17
+Missouri,MO,1969,43.62
+Missouri,MO,1970,43.8
+Missouri,MO,1971,33.88
+Missouri,MO,1972,38.5
+Missouri,MO,1973,57.14
+Missouri,MO,1974,42.66
+Missouri,MO,1975,41.83
+Missouri,MO,1976,28.56
+Missouri,MO,1977,44.31
+Missouri,MO,1978,40.35
+Missouri,MO,1979,40.33
+Missouri,MO,1980,28.84
+Missouri,MO,1981,44.21
+Missouri,MO,1982,50.82
+Missouri,MO,1983,41.18
+Missouri,MO,1984,46.3
+Missouri,MO,1985,51.76
+Missouri,MO,1986,42.43
+Missouri,MO,1987,40.29
+Missouri,MO,1988,34.21
+Missouri,MO,1989,33.32
+Missouri,MO,1990,50.45
+Missouri,MO,1991,39.12
+Missouri,MO,1992,41.75
+Missouri,MO,1993,56.61
+Missouri,MO,1994,42.08
+Missouri,MO,1995,42.05
+Missouri,MO,1996,43.68
+Missouri,MO,1997,39.81
+Missouri,MO,1998,49.87
+Missouri,MO,1999,36.85
+Missouri,MO,2000,35.7
+Missouri,MO,2001,43.61
+Missouri,MO,2002,40.21
+Missouri,MO,2003,40.03
+Missouri,MO,2004,44.53
+Missouri,MO,2005,36.4
+Missouri,MO,2006,38.01
+Missouri,MO,2007,39.58
+Missouri,MO,2008,56.1
+Missouri,MO,2009,51.71
+Missouri,MO,2010,44.57
+Missouri,MO,2011,45.7
+Missouri,MO,2012,31.03
+Missouri,MO,2013,45.71
+Missouri,MO,2014,39.31
+Missouri,MO,2015,55.52
+Missouri,MO,2016,39.44
+Missouri,MO,2017,41.45
+Missouri,MO,2018,43
+Missouri,MO,2019,53.82
+Missouri,MO,2020,46.34
+Missouri,MO,2021,44.01
+Missouri,MO,2022,40.26
+Missouri,MO,2023,35.8
+Missouri,MO,2024,43.94
+Missouri,MO,2025,38.1
+Montana,MT,1895,17.47
+Montana,MT,1896,22.05
+Montana,MT,1897,21.47
+Montana,MT,1898,19.99
+Montana,MT,1899,20.92
+Montana,MT,1900,17.59
+Montana,MT,1901,18.87
+Montana,MT,1902,19.25
+Montana,MT,1903,18.72
+Montana,MT,1904,14.45
+Montana,MT,1905,16.79
+Montana,MT,1906,22.38
+Montana,MT,1907,20.07
+Montana,MT,1908,20.76
+Montana,MT,1909,22.26
+Montana,MT,1910,17.1
+Montana,MT,1911,21.2
+Montana,MT,1912,20.16
+Montana,MT,1913,18.43
+Montana,MT,1914,18.29
+Montana,MT,1915,22.15
+Montana,MT,1916,22.44
+Montana,MT,1917,17.57
+Montana,MT,1918,17.3
+Montana,MT,1919,13.61
+Montana,MT,1920,17.47
+Montana,MT,1921,18.03
+Montana,MT,1922,18.63
+Montana,MT,1923,21.31
+Montana,MT,1924,17.34
+Montana,MT,1925,19.62
+Montana,MT,1926,17.08
+Montana,MT,1927,26.15
+Montana,MT,1928,16.37
+Montana,MT,1929,17.62
+Montana,MT,1930,15.75
+Montana,MT,1931,12.62
+Montana,MT,1932,19.8
+Montana,MT,1933,19.5
+Montana,MT,1934,14.24
+Montana,MT,1935,13.63
+Montana,MT,1936,14.3
+Montana,MT,1937,16.19
+Montana,MT,1938,20.04
+Montana,MT,1939,15.43
+Montana,MT,1940,19.07
+Montana,MT,1941,21.32
+Montana,MT,1942,20.32
+Montana,MT,1943,18.81
+Montana,MT,1944,18.59
+Montana,MT,1945,17.88
+Montana,MT,1946,21.18
+Montana,MT,1947,18.81
+Montana,MT,1948,20.86
+Montana,MT,1949,16
+Montana,MT,1950,20.35
+Montana,MT,1951,20.73
+Montana,MT,1952,13.31
+Montana,MT,1953,20.14
+Montana,MT,1954,18.29
+Montana,MT,1955,20.3
+Montana,MT,1956,15.88
+Montana,MT,1957,18.9
+Montana,MT,1958,19.18
+Montana,MT,1959,18.94
+Montana,MT,1960,13.69
+Montana,MT,1961,16.95
+Montana,MT,1962,20.25
+Montana,MT,1963,18.6
+Montana,MT,1964,22.09
+Montana,MT,1965,20.51
+Montana,MT,1966,16.61
+Montana,MT,1967,20.74
+Montana,MT,1968,20.08
+Montana,MT,1969,17.74
+Montana,MT,1970,20.64
+Montana,MT,1971,18.97
+Montana,MT,1972,19.72
+Montana,MT,1973,17.05
+Montana,MT,1974,18.69
+Montana,MT,1975,25.42
+Montana,MT,1976,16.84
+Montana,MT,1977,18.93
+Montana,MT,1978,22.93
+Montana,MT,1979,13.84
+Montana,MT,1980,19.83
+Montana,MT,1981,18.68
+Montana,MT,1982,22.41
+Montana,MT,1983,17.33
+Montana,MT,1984,16.51
+Montana,MT,1985,17.15
+Montana,MT,1986,20.86
+Montana,MT,1987,15.9
+Montana,MT,1988,14.53
+Montana,MT,1989,21.16
+Montana,MT,1990,16.9
+Montana,MT,1991,20.06
+Montana,MT,1992,17.51
+Montana,MT,1993,22.5
+Montana,MT,1994,16.05
+Montana,MT,1995,22.02
+Montana,MT,1996,20.6
+Montana,MT,1997,19.44
+Montana,MT,1998,20.25
+Montana,MT,1999,17.44
+Montana,MT,2000,15.66
+Montana,MT,2001,14.94
+Montana,MT,2002,17.17
+Montana,MT,2003,17.39
+Montana,MT,2004,16.84
+Montana,MT,2005,20.01
+Montana,MT,2006,18.24
+Montana,MT,2007,17.97
+Montana,MT,2008,19.48
+Montana,MT,2009,17.45
+Montana,MT,2010,21.99
+Montana,MT,2011,22.85
+Montana,MT,2012,16.81
+Montana,MT,2013,20.02
+Montana,MT,2014,21.6
+Montana,MT,2015,16.88
+Montana,MT,2016,21.17
+Montana,MT,2017,17.43
+Montana,MT,2018,19.98
+Montana,MT,2019,21.41
+Montana,MT,2020,16.89
+Montana,MT,2021,14.31
+Montana,MT,2022,18.28
+Montana,MT,2023,18.41
+Montana,MT,2024,17.04
+Montana,MT,2025,20.93
+Nebraska,NE,1895,18.95
+Nebraska,NE,1896,25.49
+Nebraska,NE,1897,22.74
+Nebraska,NE,1898,20
+Nebraska,NE,1899,19.23
+Nebraska,NE,1900,22.45
+Nebraska,NE,1901,22.45
+Nebraska,NE,1902,27.77
+Nebraska,NE,1903,25.68
+Nebraska,NE,1904,22.49
+Nebraska,NE,1905,30.57
+Nebraska,NE,1906,26.18
+Nebraska,NE,1907,19.98
+Nebraska,NE,1908,26.05
+Nebraska,NE,1909,25.41
+Nebraska,NE,1910,16.87
+Nebraska,NE,1911,21.28
+Nebraska,NE,1912,21.69
+Nebraska,NE,1913,21.16
+Nebraska,NE,1914,20.13
+Nebraska,NE,1915,35.5
+Nebraska,NE,1916,19.03
+Nebraska,NE,1917,20.63
+Nebraska,NE,1918,22.79
+Nebraska,NE,1919,24.46
+Nebraska,NE,1920,24.9
+Nebraska,NE,1921,20.29
+Nebraska,NE,1922,20.6
+Nebraska,NE,1923,28.09
+Nebraska,NE,1924,20.35
+Nebraska,NE,1925,20.73
+Nebraska,NE,1926,20.57
+Nebraska,NE,1927,23.71
+Nebraska,NE,1928,21.86
+Nebraska,NE,1929,22.6
+Nebraska,NE,1930,25.48
+Nebraska,NE,1931,18.99
+Nebraska,NE,1932,20.57
+Nebraska,NE,1933,20.13
+Nebraska,NE,1934,14.5
+Nebraska,NE,1935,22.46
+Nebraska,NE,1936,14.3
+Nebraska,NE,1937,17.87
+Nebraska,NE,1938,22.3
+Nebraska,NE,1939,16.49
+Nebraska,NE,1940,17.37
+Nebraska,NE,1941,24.67
+Nebraska,NE,1942,25.2
+Nebraska,NE,1943,17.57
+Nebraska,NE,1944,27.42
+Nebraska,NE,1945,23.06
+Nebraska,NE,1946,24.75
+Nebraska,NE,1947,23.05
+Nebraska,NE,1948,21.35
+Nebraska,NE,1949,25.04
+Nebraska,NE,1950,22.38
+Nebraska,NE,1951,30.12
+Nebraska,NE,1952,19.24
+Nebraska,NE,1953,20.25
+Nebraska,NE,1954,19.5
+Nebraska,NE,1955,17.14
+Nebraska,NE,1956,15.84
+Nebraska,NE,1957,26.97
+Nebraska,NE,1958,23
+Nebraska,NE,1959,23.36
+Nebraska,NE,1960,22.85
+Nebraska,NE,1961,22.31
+Nebraska,NE,1962,26.45
+Nebraska,NE,1963,21.21
+Nebraska,NE,1964,19.79
+Nebraska,NE,1965,28.8
+Nebraska,NE,1966,19.15
+Nebraska,NE,1967,22.2
+Nebraska,NE,1968,22.55
+Nebraska,NE,1969,22.11
+Nebraska,NE,1970,19.29
+Nebraska,NE,1971,23.66
+Nebraska,NE,1972,23.39
+Nebraska,NE,1973,29.31
+Nebraska,NE,1974,15.56
+Nebraska,NE,1975,20.47
+Nebraska,NE,1976,17.24
+Nebraska,NE,1977,28.9
+Nebraska,NE,1978,22.33
+Nebraska,NE,1979,25.49
+Nebraska,NE,1980,17.17
+Nebraska,NE,1981,24.16
+Nebraska,NE,1982,27.51
+Nebraska,NE,1983,25.11
+Nebraska,NE,1984,25.84
+Nebraska,NE,1985,22.45
+Nebraska,NE,1986,26.8
+Nebraska,NE,1987,25.37
+Nebraska,NE,1988,20.12
+Nebraska,NE,1989,16.71
+Nebraska,NE,1990,21.5
+Nebraska,NE,1991,22.03
+Nebraska,NE,1992,25.59
+Nebraska,NE,1993,31.87
+Nebraska,NE,1994,21.9
+Nebraska,NE,1995,25.18
+Nebraska,NE,1996,25.48
+Nebraska,NE,1997,22.14
+Nebraska,NE,1998,25.93
+Nebraska,NE,1999,22.84
+Nebraska,NE,2000,20.36
+Nebraska,NE,2001,24.48
+Nebraska,NE,2002,15.65
+Nebraska,NE,2003,19.98
+Nebraska,NE,2004,22.92
+Nebraska,NE,2005,23.57
+Nebraska,NE,2006,21.56
+Nebraska,NE,2007,28.64
+Nebraska,NE,2008,28.09
+Nebraska,NE,2009,25.7
+Nebraska,NE,2010,27.06
+Nebraska,NE,2011,25.81
+Nebraska,NE,2012,13.36
+Nebraska,NE,2013,23.44
+Nebraska,NE,2014,24.98
+Nebraska,NE,2015,28.06
+Nebraska,NE,2016,25.31
+Nebraska,NE,2017,25.34
+Nebraska,NE,2018,29.22
+Nebraska,NE,2019,31.37
+Nebraska,NE,2020,18.24
+Nebraska,NE,2021,22.6
+Nebraska,NE,2022,15.62
+Nebraska,NE,2023,24.81
+Nebraska,NE,2024,22.4
+Nebraska,NE,2025,24.36
+Nevada,NV,1895,9.2
+Nevada,NV,1896,10.92
+Nevada,NV,1897,11.78
+Nevada,NV,1898,8.94
+Nevada,NV,1899,10.72
+Nevada,NV,1900,8.74
+Nevada,NV,1901,11.22
+Nevada,NV,1902,8.46
+Nevada,NV,1903,8.13
+Nevada,NV,1904,11.71
+Nevada,NV,1905,9.59
+Nevada,NV,1906,14.24
+Nevada,NV,1907,14.08
+Nevada,NV,1908,9.42
+Nevada,NV,1909,13.64
+Nevada,NV,1910,7.81
+Nevada,NV,1911,9.52
+Nevada,NV,1912,9.02
+Nevada,NV,1913,12.83
+Nevada,NV,1914,10.67
+Nevada,NV,1915,9.78
+Nevada,NV,1916,11.59
+Nevada,NV,1917,8.93
+Nevada,NV,1918,12.59
+Nevada,NV,1919,7.92
+Nevada,NV,1920,11.19
+Nevada,NV,1921,10.19
+Nevada,NV,1922,11.76
+Nevada,NV,1923,10.3
+Nevada,NV,1924,6.36
+Nevada,NV,1925,12.31
+Nevada,NV,1926,8.52
+Nevada,NV,1927,10.39
+Nevada,NV,1928,6.36
+Nevada,NV,1929,6.41
+Nevada,NV,1930,10.73
+Nevada,NV,1931,9.3
+Nevada,NV,1932,9.66
+Nevada,NV,1933,7.43
+Nevada,NV,1934,8.43
+Nevada,NV,1935,9.55
+Nevada,NV,1936,11.78
+Nevada,NV,1937,9.73
+Nevada,NV,1938,13.17
+Nevada,NV,1939,9.54
+Nevada,NV,1940,11.66
+Nevada,NV,1941,16.33
+Nevada,NV,1942,8.84
+Nevada,NV,1943,11.52
+Nevada,NV,1944,9.6
+Nevada,NV,1945,13.58
+Nevada,NV,1946,11.77
+Nevada,NV,1947,7.22
+Nevada,NV,1948,7.71
+Nevada,NV,1949,9.01
+Nevada,NV,1950,9.03
+Nevada,NV,1951,9.88
+Nevada,NV,1952,11.49
+Nevada,NV,1953,6.36
+Nevada,NV,1954,8.16
+Nevada,NV,1955,9.78
+Nevada,NV,1956,7.77
+Nevada,NV,1957,11.77
+Nevada,NV,1958,9.65
+Nevada,NV,1959,6.67
+Nevada,NV,1960,8.8
+Nevada,NV,1961,8.17
+Nevada,NV,1962,8.89
+Nevada,NV,1963,11.93
+Nevada,NV,1964,9.78
+Nevada,NV,1965,12.22
+Nevada,NV,1966,6.77
+Nevada,NV,1967,11.17
+Nevada,NV,1968,9.92
+Nevada,NV,1969,12.53
+Nevada,NV,1970,10.85
+Nevada,NV,1971,11.07
+Nevada,NV,1972,8.77
+Nevada,NV,1973,10.74
+Nevada,NV,1974,7.97
+Nevada,NV,1975,10.62
+Nevada,NV,1976,9.9
+Nevada,NV,1977,9.89
+Nevada,NV,1978,13.83
+Nevada,NV,1979,9.82
+Nevada,NV,1980,12.98
+Nevada,NV,1981,10.71
+Nevada,NV,1982,13.64
+Nevada,NV,1983,17.8
+Nevada,NV,1984,12.12
+Nevada,NV,1985,8.74
+Nevada,NV,1986,9.1
+Nevada,NV,1987,12.07
+Nevada,NV,1988,9.38
+Nevada,NV,1989,7.55
+Nevada,NV,1990,9.16
+Nevada,NV,1991,10.07
+Nevada,NV,1992,9.72
+Nevada,NV,1993,10.79
+Nevada,NV,1994,9.53
+Nevada,NV,1995,13.75
+Nevada,NV,1996,12.2
+Nevada,NV,1997,10.01
+Nevada,NV,1998,16.91
+Nevada,NV,1999,7.74
+Nevada,NV,2000,10.48
+Nevada,NV,2001,8.93
+Nevada,NV,2002,6.24
+Nevada,NV,2003,9.82
+Nevada,NV,2004,11.35
+Nevada,NV,2005,13.55
+Nevada,NV,2006,9.67
+Nevada,NV,2007,7.59
+Nevada,NV,2008,7.69
+Nevada,NV,2009,9.22
+Nevada,NV,2010,13.06
+Nevada,NV,2011,8.62
+Nevada,NV,2012,8.89
+Nevada,NV,2013,7.46
+Nevada,NV,2014,9.92
+Nevada,NV,2015,11.34
+Nevada,NV,2016,11.15
+Nevada,NV,2017,11.17
+Nevada,NV,2018,9.27
+Nevada,NV,2019,13.81
+Nevada,NV,2020,5.86
+Nevada,NV,2021,9.58
+Nevada,NV,2022,8.48
+Nevada,NV,2023,12.86
+Nevada,NV,2024,9.46
+Nevada,NV,2025,9.08
+New Hampshire,NH,1895,41.56
+New Hampshire,NH,1896,41.12
+New Hampshire,NH,1897,50.93
+New Hampshire,NH,1898,46.64
+New Hampshire,NH,1899,35.71
+New Hampshire,NH,1900,48.16
+New Hampshire,NH,1901,45.92
+New Hampshire,NH,1902,49.98
+New Hampshire,NH,1903,40.46
+New Hampshire,NH,1904,39.11
+New Hampshire,NH,1905,40.44
+New Hampshire,NH,1906,41.42
+New Hampshire,NH,1907,43.4
+New Hampshire,NH,1908,34.54
+New Hampshire,NH,1909,38.82
+New Hampshire,NH,1910,36.26
+New Hampshire,NH,1911,38.09
+New Hampshire,NH,1912,42.25
+New Hampshire,NH,1913,39.64
+New Hampshire,NH,1914,34.58
+New Hampshire,NH,1915,42.75
+New Hampshire,NH,1916,43.82
+New Hampshire,NH,1917,40.14
+New Hampshire,NH,1918,40.3
+New Hampshire,NH,1919,40.67
+New Hampshire,NH,1920,50.13
+New Hampshire,NH,1921,38.24
+New Hampshire,NH,1922,45.32
+New Hampshire,NH,1923,41.1
+New Hampshire,NH,1924,38.99
+New Hampshire,NH,1925,43.61
+New Hampshire,NH,1926,38.77
+New Hampshire,NH,1927,46.81
+New Hampshire,NH,1928,40.86
+New Hampshire,NH,1929,41.17
+New Hampshire,NH,1930,36.38
+New Hampshire,NH,1931,41.56
+New Hampshire,NH,1932,44.03
+New Hampshire,NH,1933,46.48
+New Hampshire,NH,1934,43.73
+New Hampshire,NH,1935,41.95
+New Hampshire,NH,1936,52.21
+New Hampshire,NH,1937,50.21
+New Hampshire,NH,1938,50.88
+New Hampshire,NH,1939,39.21
+New Hampshire,NH,1940,44.54
+New Hampshire,NH,1941,32.65
+New Hampshire,NH,1942,43.76
+New Hampshire,NH,1943,44.45
+New Hampshire,NH,1944,42.02
+New Hampshire,NH,1945,51.61
+New Hampshire,NH,1946,42.65
+New Hampshire,NH,1947,41.52
+New Hampshire,NH,1948,39.55
+New Hampshire,NH,1949,36.69
+New Hampshire,NH,1950,41.84
+New Hampshire,NH,1951,50.36
+New Hampshire,NH,1952,43.53
+New Hampshire,NH,1953,47.38
+New Hampshire,NH,1954,57.4
+New Hampshire,NH,1955,41.31
+New Hampshire,NH,1956,42.74
+New Hampshire,NH,1957,36.97
+New Hampshire,NH,1958,42.6
+New Hampshire,NH,1959,47.28
+New Hampshire,NH,1960,45.69
+New Hampshire,NH,1961,38.35
+New Hampshire,NH,1962,45.16
+New Hampshire,NH,1963,37.16
+New Hampshire,NH,1964,35.89
+New Hampshire,NH,1965,32.86
+New Hampshire,NH,1966,38.56
+New Hampshire,NH,1967,41.59
+New Hampshire,NH,1968,44.69
+New Hampshire,NH,1969,50.36
+New Hampshire,NH,1970,40.85
+New Hampshire,NH,1971,40.18
+New Hampshire,NH,1972,49.79
+New Hampshire,NH,1973,53.38
+New Hampshire,NH,1974,45.01
+New Hampshire,NH,1975,49.41
+New Hampshire,NH,1976,47.06
+New Hampshire,NH,1977,50.32
+New Hampshire,NH,1978,38.71
+New Hampshire,NH,1979,47.63
+New Hampshire,NH,1980,35.92
+New Hampshire,NH,1981,49.44
+New Hampshire,NH,1982,39.68
+New Hampshire,NH,1983,56.45
+New Hampshire,NH,1984,47.7
+New Hampshire,NH,1985,38.64
+New Hampshire,NH,1986,46.9
+New Hampshire,NH,1987,43.16
+New Hampshire,NH,1988,41.17
+New Hampshire,NH,1989,45.87
+New Hampshire,NH,1990,53.75
+New Hampshire,NH,1991,46.41
+New Hampshire,NH,1992,38.99
+New Hampshire,NH,1993,42.13
+New Hampshire,NH,1994,43.76
+New Hampshire,NH,1995,43.66
+New Hampshire,NH,1996,57.33
+New Hampshire,NH,1997,43.12
+New Hampshire,NH,1998,47.57
+New Hampshire,NH,1999,46.18
+New Hampshire,NH,2000,48.77
+New Hampshire,NH,2001,34.87
+New Hampshire,NH,2002,44.89
+New Hampshire,NH,2003,50.38
+New Hampshire,NH,2004,43.24
+New Hampshire,NH,2005,61.09
+New Hampshire,NH,2006,58.25
+New Hampshire,NH,2007,48.33
+New Hampshire,NH,2008,60.78
+New Hampshire,NH,2009,51.67
+New Hampshire,NH,2010,50
+New Hampshire,NH,2011,57.49
+New Hampshire,NH,2012,45.18
+New Hampshire,NH,2013,45.76
+New Hampshire,NH,2014,49.64
+New Hampshire,NH,2015,44.01
+New Hampshire,NH,2016,39.57
+New Hampshire,NH,2017,49.17
+New Hampshire,NH,2018,51.8
+New Hampshire,NH,2019,50.25
+New Hampshire,NH,2020,41.8
+New Hampshire,NH,2021,45.98
+New Hampshire,NH,2022,46.2
+New Hampshire,NH,2023,56.3
+New Hampshire,NH,2024,45.73
+New Hampshire,NH,2025,40.02
+New Jersey,NJ,1895,36.86
+New Jersey,NJ,1896,42.57
+New Jersey,NJ,1897,51.35
+New Jersey,NJ,1898,50.99
+New Jersey,NJ,1899,43.81
+New Jersey,NJ,1900,41.8
+New Jersey,NJ,1901,51.61
+New Jersey,NJ,1902,55.64
+New Jersey,NJ,1903,53.65
+New Jersey,NJ,1904,42.47
+New Jersey,NJ,1905,41.68
+New Jersey,NJ,1906,46.74
+New Jersey,NJ,1907,51.54
+New Jersey,NJ,1908,43.02
+New Jersey,NJ,1909,40.94
+New Jersey,NJ,1910,39.35
+New Jersey,NJ,1911,50.32
+New Jersey,NJ,1912,46.67
+New Jersey,NJ,1913,45.74
+New Jersey,NJ,1914,38.69
+New Jersey,NJ,1915,46.51
+New Jersey,NJ,1916,37.96
+New Jersey,NJ,1917,41.54
+New Jersey,NJ,1918,38.48
+New Jersey,NJ,1919,51.8
+New Jersey,NJ,1920,50.55
+New Jersey,NJ,1921,37.88
+New Jersey,NJ,1922,40.12
+New Jersey,NJ,1923,40.79
+New Jersey,NJ,1924,44.95
+New Jersey,NJ,1925,40.81
+New Jersey,NJ,1926,44.66
+New Jersey,NJ,1927,47.49
+New Jersey,NJ,1928,45.25
+New Jersey,NJ,1929,42.34
+New Jersey,NJ,1930,34.48
+New Jersey,NJ,1931,36.6
+New Jersey,NJ,1932,45.98
+New Jersey,NJ,1933,49.18
+New Jersey,NJ,1934,45.98
+New Jersey,NJ,1935,44.4
+New Jersey,NJ,1936,47.46
+New Jersey,NJ,1937,47.23
+New Jersey,NJ,1938,51.97
+New Jersey,NJ,1939,43.14
+New Jersey,NJ,1940,47.21
+New Jersey,NJ,1941,36.79
+New Jersey,NJ,1942,49.54
+New Jersey,NJ,1943,38.86
+New Jersey,NJ,1944,46.07
+New Jersey,NJ,1945,51.12
+New Jersey,NJ,1946,39.28
+New Jersey,NJ,1947,44.41
+New Jersey,NJ,1948,52.74
+New Jersey,NJ,1949,39.16
+New Jersey,NJ,1950,42.55
+New Jersey,NJ,1951,48.6
+New Jersey,NJ,1952,54.49
+New Jersey,NJ,1953,48.57
+New Jersey,NJ,1954,40.48
+New Jersey,NJ,1955,41.67
+New Jersey,NJ,1956,46.84
+New Jersey,NJ,1957,36.04
+New Jersey,NJ,1958,54.16
+New Jersey,NJ,1959,43.81
+New Jersey,NJ,1960,46.2
+New Jersey,NJ,1961,44.89
+New Jersey,NJ,1962,42.05
+New Jersey,NJ,1963,34.53
+New Jersey,NJ,1964,36.43
+New Jersey,NJ,1965,29.27
+New Jersey,NJ,1966,40.24
+New Jersey,NJ,1967,45.53
+New Jersey,NJ,1968,39.87
+New Jersey,NJ,1969,46.35
+New Jersey,NJ,1970,40.29
+New Jersey,NJ,1971,51.38
+New Jersey,NJ,1972,56.95
+New Jersey,NJ,1973,51.28
+New Jersey,NJ,1974,44
+New Jersey,NJ,1975,57.66
+New Jersey,NJ,1976,38.66
+New Jersey,NJ,1977,48.53
+New Jersey,NJ,1978,47.64
+New Jersey,NJ,1979,56.49
+New Jersey,NJ,1980,38.2
+New Jersey,NJ,1981,38.88
+New Jersey,NJ,1982,39.95
+New Jersey,NJ,1983,58.5
+New Jersey,NJ,1984,49.13
+New Jersey,NJ,1985,39.46
+New Jersey,NJ,1986,45.69
+New Jersey,NJ,1987,44.74
+New Jersey,NJ,1988,40.02
+New Jersey,NJ,1989,54.54
+New Jersey,NJ,1990,48.96
+New Jersey,NJ,1991,42.41
+New Jersey,NJ,1992,41.7
+New Jersey,NJ,1993,44.71
+New Jersey,NJ,1994,47.31
+New Jersey,NJ,1995,39.7
+New Jersey,NJ,1996,59.18
+New Jersey,NJ,1997,42.87
+New Jersey,NJ,1998,41.75
+New Jersey,NJ,1999,47.26
+New Jersey,NJ,2000,45.25
+New Jersey,NJ,2001,35.55
+New Jersey,NJ,2002,45.91
+New Jersey,NJ,2003,56.48
+New Jersey,NJ,2004,48.7
+New Jersey,NJ,2005,48.81
+New Jersey,NJ,2006,51.41
+New Jersey,NJ,2007,46.93
+New Jersey,NJ,2008,47.22
+New Jersey,NJ,2009,53.17
+New Jersey,NJ,2010,44.6
+New Jersey,NJ,2011,63.95
+New Jersey,NJ,2012,41.99
+New Jersey,NJ,2013,46.38
+New Jersey,NJ,2014,48.95
+New Jersey,NJ,2015,43.86
+New Jersey,NJ,2016,39.59
+New Jersey,NJ,2017,44.92
+New Jersey,NJ,2018,64.76
+New Jersey,NJ,2019,51.55
+New Jersey,NJ,2020,49.85
+New Jersey,NJ,2021,47.87
+New Jersey,NJ,2022,44.05
+New Jersey,NJ,2023,50.54
+New Jersey,NJ,2024,42.58
+New Jersey,NJ,2025,38.75
+New Mexico,NM,1895,16.53
+New Mexico,NM,1896,13.13
+New Mexico,NM,1897,17.44
+New Mexico,NM,1898,14.78
+New Mexico,NM,1899,12.02
+New Mexico,NM,1900,14.82
+New Mexico,NM,1901,13.3
+New Mexico,NM,1902,12.27
+New Mexico,NM,1903,10.98
+New Mexico,NM,1904,14.26
+New Mexico,NM,1905,20.73
+New Mexico,NM,1906,16.65
+New Mexico,NM,1907,16.19
+New Mexico,NM,1908,12.71
+New Mexico,NM,1909,11.93
+New Mexico,NM,1910,9
+New Mexico,NM,1911,17.81
+New Mexico,NM,1912,13.2
+New Mexico,NM,1913,14.67
+New Mexico,NM,1914,18.67
+New Mexico,NM,1915,16.41
+New Mexico,NM,1916,15
+New Mexico,NM,1917,8.38
+New Mexico,NM,1918,13.94
+New Mexico,NM,1919,19.41
+New Mexico,NM,1920,13.69
+New Mexico,NM,1921,15.12
+New Mexico,NM,1922,9.51
+New Mexico,NM,1923,17.75
+New Mexico,NM,1924,9.35
+New Mexico,NM,1925,12.75
+New Mexico,NM,1926,17.1
+New Mexico,NM,1927,12.9
+New Mexico,NM,1928,14.17
+New Mexico,NM,1929,15.6
+New Mexico,NM,1930,13.53
+New Mexico,NM,1931,17.77
+New Mexico,NM,1932,15.85
+New Mexico,NM,1933,12.97
+New Mexico,NM,1934,9.64
+New Mexico,NM,1935,14.98
+New Mexico,NM,1936,13.03
+New Mexico,NM,1937,14.12
+New Mexico,NM,1938,13.7
+New Mexico,NM,1939,12.87
+New Mexico,NM,1940,14.5
+New Mexico,NM,1941,26.57
+New Mexico,NM,1942,14.43
+New Mexico,NM,1943,11.69
+New Mexico,NM,1944,13.76
+New Mexico,NM,1945,9.72
+New Mexico,NM,1946,12.93
+New Mexico,NM,1947,10.55
+New Mexico,NM,1948,12.58
+New Mexico,NM,1949,15.62
+New Mexico,NM,1950,10.58
+New Mexico,NM,1951,9.93
+New Mexico,NM,1952,11.58
+New Mexico,NM,1953,9.66
+New Mexico,NM,1954,11.18
+New Mexico,NM,1955,11.14
+New Mexico,NM,1956,6.58
+New Mexico,NM,1957,16.07
+New Mexico,NM,1958,16.64
+New Mexico,NM,1959,13.11
+New Mexico,NM,1960,14.61
+New Mexico,NM,1961,13.7
+New Mexico,NM,1962,12.64
+New Mexico,NM,1963,11.3
+New Mexico,NM,1964,10.16
+New Mexico,NM,1965,15.3
+New Mexico,NM,1966,12.21
+New Mexico,NM,1967,13.05
+New Mexico,NM,1968,12.69
+New Mexico,NM,1969,16.65
+New Mexico,NM,1970,10.38
+New Mexico,NM,1971,13.42
+New Mexico,NM,1972,16.73
+New Mexico,NM,1973,12.02
+New Mexico,NM,1974,14.84
+New Mexico,NM,1975,12.94
+New Mexico,NM,1976,11.38
+New Mexico,NM,1977,13.22
+New Mexico,NM,1978,16.48
+New Mexico,NM,1979,14.45
+New Mexico,NM,1980,12.19
+New Mexico,NM,1981,15.22
+New Mexico,NM,1982,15.01
+New Mexico,NM,1983,14.32
+New Mexico,NM,1984,17.62
+New Mexico,NM,1985,17.46
+New Mexico,NM,1986,20.57
+New Mexico,NM,1987,14.96
+New Mexico,NM,1988,15.93
+New Mexico,NM,1989,11.01
+New Mexico,NM,1990,15.96
+New Mexico,NM,1991,19.02
+New Mexico,NM,1992,15.53
+New Mexico,NM,1993,14.1
+New Mexico,NM,1994,14.43
+New Mexico,NM,1995,11.74
+New Mexico,NM,1996,14.13
+New Mexico,NM,1997,18.64
+New Mexico,NM,1998,14.1
+New Mexico,NM,1999,14.95
+New Mexico,NM,2000,13.36
+New Mexico,NM,2001,11.82
+New Mexico,NM,2002,12.29
+New Mexico,NM,2003,9.07
+New Mexico,NM,2004,17.25
+New Mexico,NM,2005,14.34
+New Mexico,NM,2006,15.97
+New Mexico,NM,2007,14.75
+New Mexico,NM,2008,13.74
+New Mexico,NM,2009,11.94
+New Mexico,NM,2010,14.82
+New Mexico,NM,2011,9.8
+New Mexico,NM,2012,8.41
+New Mexico,NM,2013,13.67
+New Mexico,NM,2014,13.2
+New Mexico,NM,2015,19.33
+New Mexico,NM,2016,12.94
+New Mexico,NM,2017,14.8
+New Mexico,NM,2018,12.72
+New Mexico,NM,2019,13.38
+New Mexico,NM,2020,8.35
+New Mexico,NM,2021,12.34
+New Mexico,NM,2022,14.11
+New Mexico,NM,2023,10.86
+New Mexico,NM,2024,12.78
+New Mexico,NM,2025,12.43
+New York,NY,1895,34.93
+New York,NY,1896,38.79
+New York,NY,1897,41.63
+New York,NY,1898,45.02
+New York,NY,1899,34.88
+New York,NY,1900,40.28
+New York,NY,1901,43.77
+New York,NY,1902,43.37
+New York,NY,1903,43.92
+New York,NY,1904,38.65
+New York,NY,1905,40.73
+New York,NY,1906,38.13
+New York,NY,1907,39.02
+New York,NY,1908,34.57
+New York,NY,1909,37.02
+New York,NY,1910,38.35
+New York,NY,1911,36.56
+New York,NY,1912,39.57
+New York,NY,1913,39.3
+New York,NY,1914,36.67
+New York,NY,1915,41.05
+New York,NY,1916,39.69
+New York,NY,1917,40.42
+New York,NY,1918,40.38
+New York,NY,1919,40.19
+New York,NY,1920,41.33
+New York,NY,1921,36.95
+New York,NY,1922,39.89
+New York,NY,1923,36.31
+New York,NY,1924,38.37
+New York,NY,1925,41.79
+New York,NY,1926,39.86
+New York,NY,1927,44.97
+New York,NY,1928,38.93
+New York,NY,1929,43.22
+New York,NY,1930,32.27
+New York,NY,1931,37.76
+New York,NY,1932,42.51
+New York,NY,1933,37.61
+New York,NY,1934,34.6
+New York,NY,1935,39.15
+New York,NY,1936,40.32
+New York,NY,1937,43.76
+New York,NY,1938,41.39
+New York,NY,1939,34.57
+New York,NY,1940,40.51
+New York,NY,1941,31.95
+New York,NY,1942,44.1
+New York,NY,1943,39.93
+New York,NY,1944,37.8
+New York,NY,1945,50.09
+New York,NY,1946,38.05
+New York,NY,1947,44.29
+New York,NY,1948,41.36
+New York,NY,1949,35.63
+New York,NY,1950,42.72
+New York,NY,1951,44.53
+New York,NY,1952,40.45
+New York,NY,1953,38.77
+New York,NY,1954,44.25
+New York,NY,1955,41.26
+New York,NY,1956,40.01
+New York,NY,1957,34.73
+New York,NY,1958,42.06
+New York,NY,1959,43.03
+New York,NY,1960,36.77
+New York,NY,1961,38.36
+New York,NY,1962,36.14
+New York,NY,1963,32.9
+New York,NY,1964,31.56
+New York,NY,1965,33.57
+New York,NY,1966,35.31
+New York,NY,1967,39.56
+New York,NY,1968,40.55
+New York,NY,1969,39.75
+New York,NY,1970,38.97
+New York,NY,1971,39.29
+New York,NY,1972,50.44
+New York,NY,1973,44.28
+New York,NY,1974,42.27
+New York,NY,1975,45.97
+New York,NY,1976,47.81
+New York,NY,1977,50.06
+New York,NY,1978,38.42
+New York,NY,1979,43.97
+New York,NY,1980,36.27
+New York,NY,1981,40.15
+New York,NY,1982,37.32
+New York,NY,1983,45.6
+New York,NY,1984,42.59
+New York,NY,1985,38.93
+New York,NY,1986,44.68
+New York,NY,1987,39.54
+New York,NY,1988,35.74
+New York,NY,1989,42.8
+New York,NY,1990,50.02
+New York,NY,1991,37.08
+New York,NY,1992,42.69
+New York,NY,1993,41.37
+New York,NY,1994,42.11
+New York,NY,1995,37.1
+New York,NY,1996,50.83
+New York,NY,1997,39.01
+New York,NY,1998,41.41
+New York,NY,1999,38.78
+New York,NY,2000,46.25
+New York,NY,2001,34.14
+New York,NY,2002,43.57
+New York,NY,2003,48.02
+New York,NY,2004,45.17
+New York,NY,2005,46.85
+New York,NY,2006,48.9
+New York,NY,2007,44.47
+New York,NY,2008,47.73
+New York,NY,2009,42.37
+New York,NY,2010,43.93
+New York,NY,2011,55.71
+New York,NY,2012,39.56
+New York,NY,2013,43.99
+New York,NY,2014,43.23
+New York,NY,2015,40.64
+New York,NY,2016,38.17
+New York,NY,2017,47.38
+New York,NY,2018,48.59
+New York,NY,2019,48.22
+New York,NY,2020,39.28
+New York,NY,2021,46.25
+New York,NY,2022,43.13
+New York,NY,2023,46.92
+New York,NY,2024,44.29
+New York,NY,2025,40.21
+North Carolina,NC,1895,49.77
+North Carolina,NC,1896,47.77
+North Carolina,NC,1897,45.24
+North Carolina,NC,1898,49.86
+North Carolina,NC,1899,53.25
+North Carolina,NC,1900,48.45
+North Carolina,NC,1901,62.61
+North Carolina,NC,1902,45.04
+North Carolina,NC,1903,49.95
+North Carolina,NC,1904,45.08
+North Carolina,NC,1905,53.13
+North Carolina,NC,1906,58.01
+North Carolina,NC,1907,48.79
+North Carolina,NC,1908,60.08
+North Carolina,NC,1909,47.82
+North Carolina,NC,1910,49.45
+North Carolina,NC,1911,42.59
+North Carolina,NC,1912,48.36
+North Carolina,NC,1913,52.03
+North Carolina,NC,1914,45.97
+North Carolina,NC,1915,48.47
+North Carolina,NC,1916,47.52
+North Carolina,NC,1917,51.5
+North Carolina,NC,1918,47.95
+North Carolina,NC,1919,46.67
+North Carolina,NC,1920,55.34
+North Carolina,NC,1921,42.14
+North Carolina,NC,1922,57.66
+North Carolina,NC,1923,44.24
+North Carolina,NC,1924,54.53
+North Carolina,NC,1925,38.39
+North Carolina,NC,1926,42.35
+North Carolina,NC,1927,45.47
+North Carolina,NC,1928,56.75
+North Carolina,NC,1929,61.77
+North Carolina,NC,1930,37.9
+North Carolina,NC,1931,43.16
+North Carolina,NC,1932,50.58
+North Carolina,NC,1933,37.76
+North Carolina,NC,1934,52.55
+North Carolina,NC,1935,47.04
+North Carolina,NC,1936,59.88
+North Carolina,NC,1937,51.87
+North Carolina,NC,1938,47.99
+North Carolina,NC,1939,49.94
+North Carolina,NC,1940,43.54
+North Carolina,NC,1941,38.91
+North Carolina,NC,1942,50.7
+North Carolina,NC,1943,43.21
+North Carolina,NC,1944,52.89
+North Carolina,NC,1945,54.34
+North Carolina,NC,1946,49.16
+North Carolina,NC,1947,51.61
+North Carolina,NC,1948,55.7
+North Carolina,NC,1949,52.65
+North Carolina,NC,1950,45.22
+North Carolina,NC,1951,40.69
+North Carolina,NC,1952,48.89
+North Carolina,NC,1953,45.29
+North Carolina,NC,1954,42.39
+North Carolina,NC,1955,49.15
+North Carolina,NC,1956,47.67
+North Carolina,NC,1957,54.06
+North Carolina,NC,1958,50.15
+North Carolina,NC,1959,55.24
+North Carolina,NC,1960,50.26
+North Carolina,NC,1961,51.28
+North Carolina,NC,1962,53.01
+North Carolina,NC,1963,43.59
+North Carolina,NC,1964,57.3
+North Carolina,NC,1965,44.17
+North Carolina,NC,1966,47.99
+North Carolina,NC,1967,47.6
+North Carolina,NC,1968,41.67
+North Carolina,NC,1969,50.43
+North Carolina,NC,1970,43.81
+North Carolina,NC,1971,56.41
+North Carolina,NC,1972,53.39
+North Carolina,NC,1973,52.29
+North Carolina,NC,1974,52.28
+North Carolina,NC,1975,57.54
+North Carolina,NC,1976,45.95
+North Carolina,NC,1977,48.81
+North Carolina,NC,1978,47.84
+North Carolina,NC,1979,58.73
+North Carolina,NC,1980,44.31
+North Carolina,NC,1981,40.76
+North Carolina,NC,1982,52.16
+North Carolina,NC,1983,52.87
+North Carolina,NC,1984,50.95
+North Carolina,NC,1985,47.01
+North Carolina,NC,1986,38.89
+North Carolina,NC,1987,47.99
+North Carolina,NC,1988,39.9
+North Carolina,NC,1989,60.57
+North Carolina,NC,1990,48.6
+North Carolina,NC,1991,47.87
+North Carolina,NC,1992,52.61
+North Carolina,NC,1993,46.14
+North Carolina,NC,1994,50.11
+North Carolina,NC,1995,54.35
+North Carolina,NC,1996,56.79
+North Carolina,NC,1997,46.09
+North Carolina,NC,1998,53.83
+North Carolina,NC,1999,52.47
+North Carolina,NC,2000,44.36
+North Carolina,NC,2001,37.81
+North Carolina,NC,2002,47.53
+North Carolina,NC,2003,63.16
+North Carolina,NC,2004,49.15
+North Carolina,NC,2005,47.58
+North Carolina,NC,2006,51.17
+North Carolina,NC,2007,34.75
+North Carolina,NC,2008,45.81
+North Carolina,NC,2009,53.2
+North Carolina,NC,2010,46.27
+North Carolina,NC,2011,45.99
+North Carolina,NC,2012,46.62
+North Carolina,NC,2013,56.46
+North Carolina,NC,2014,50.08
+North Carolina,NC,2015,58.32
+North Carolina,NC,2016,50.61
+North Carolina,NC,2017,47.96
+North Carolina,NC,2018,68.35
+North Carolina,NC,2019,51.15
+North Carolina,NC,2020,66.55
+North Carolina,NC,2021,47.6
+North Carolina,NC,2022,46.63
+North Carolina,NC,2023,48.83
+North Carolina,NC,2024,53.09
+North Carolina,NC,2025,44.55
+North Dakota,ND,1895,15.64
+North Dakota,ND,1896,22.58
+North Dakota,ND,1897,15.6
+North Dakota,ND,1898,16.37
+North Dakota,ND,1899,16.43
+North Dakota,ND,1900,17.98
+North Dakota,ND,1901,18.37
+North Dakota,ND,1902,18.23
+North Dakota,ND,1903,18.56
+North Dakota,ND,1904,17.64
+North Dakota,ND,1905,18.95
+North Dakota,ND,1906,19.78
+North Dakota,ND,1907,13.87
+North Dakota,ND,1908,18.11
+North Dakota,ND,1909,17.21
+North Dakota,ND,1910,12.67
+North Dakota,ND,1911,18.25
+North Dakota,ND,1912,20.64
+North Dakota,ND,1913,14.57
+North Dakota,ND,1914,19.19
+North Dakota,ND,1915,20.19
+North Dakota,ND,1916,20.25
+North Dakota,ND,1917,11.05
+North Dakota,ND,1918,16.13
+North Dakota,ND,1919,15.37
+North Dakota,ND,1920,15.37
+North Dakota,ND,1921,19.55
+North Dakota,ND,1922,19.66
+North Dakota,ND,1923,17.95
+North Dakota,ND,1924,18.03
+North Dakota,ND,1925,16.14
+North Dakota,ND,1926,15.85
+North Dakota,ND,1927,21.92
+North Dakota,ND,1928,18.35
+North Dakota,ND,1929,14.83
+North Dakota,ND,1930,15.29
+North Dakota,ND,1931,15.62
+North Dakota,ND,1932,17.52
+North Dakota,ND,1933,13.69
+North Dakota,ND,1934,9.67
+North Dakota,ND,1935,18.05
+North Dakota,ND,1936,8.81
+North Dakota,ND,1937,17.22
+North Dakota,ND,1938,15.52
+North Dakota,ND,1939,14.55
+North Dakota,ND,1940,17.76
+North Dakota,ND,1941,23.23
+North Dakota,ND,1942,18.95
+North Dakota,ND,1943,18.53
+North Dakota,ND,1944,21.41
+North Dakota,ND,1945,14.99
+North Dakota,ND,1946,17.27
+North Dakota,ND,1947,18.31
+North Dakota,ND,1948,17.66
+North Dakota,ND,1949,16.43
+North Dakota,ND,1950,18.55
+North Dakota,ND,1951,16.65
+North Dakota,ND,1952,12.11
+North Dakota,ND,1953,19.92
+North Dakota,ND,1954,18.6
+North Dakota,ND,1955,17.22
+North Dakota,ND,1956,17.41
+North Dakota,ND,1957,18.91
+North Dakota,ND,1958,13.77
+North Dakota,ND,1959,15.78
+North Dakota,ND,1960,14.78
+North Dakota,ND,1961,13.09
+North Dakota,ND,1962,21.21
+North Dakota,ND,1963,17.42
+North Dakota,ND,1964,19.49
+North Dakota,ND,1965,20.91
+North Dakota,ND,1966,16.7
+North Dakota,ND,1967,14.43
+North Dakota,ND,1968,18.93
+North Dakota,ND,1969,16.9
+North Dakota,ND,1970,19.06
+North Dakota,ND,1971,19.84
+North Dakota,ND,1972,17.59
+North Dakota,ND,1973,16.8
+North Dakota,ND,1974,15.62
+North Dakota,ND,1975,21.26
+North Dakota,ND,1976,12.29
+North Dakota,ND,1977,21.31
+North Dakota,ND,1978,17.89
+North Dakota,ND,1979,14.42
+North Dakota,ND,1980,16.75
+North Dakota,ND,1981,17.08
+North Dakota,ND,1982,21.42
+North Dakota,ND,1983,15.72
+North Dakota,ND,1984,15.89
+North Dakota,ND,1985,17.33
+North Dakota,ND,1986,21.79
+North Dakota,ND,1987,16.1
+North Dakota,ND,1988,11.43
+North Dakota,ND,1989,14.33
+North Dakota,ND,1990,15.07
+North Dakota,ND,1991,19.72
+North Dakota,ND,1992,14.72
+North Dakota,ND,1993,22.95
+North Dakota,ND,1994,20.4
+North Dakota,ND,1995,19.59
+North Dakota,ND,1996,18.52
+North Dakota,ND,1997,16.53
+North Dakota,ND,1998,21.18
+North Dakota,ND,1999,20.44
+North Dakota,ND,2000,21.31
+North Dakota,ND,2001,16.82
+North Dakota,ND,2002,15.83
+North Dakota,ND,2003,16.24
+North Dakota,ND,2004,18.86
+North Dakota,ND,2005,20.98
+North Dakota,ND,2006,14.02
+North Dakota,ND,2007,19
+North Dakota,ND,2008,19.76
+North Dakota,ND,2009,18.96
+North Dakota,ND,2010,23.48
+North Dakota,ND,2011,21.44
+North Dakota,ND,2012,15.09
+North Dakota,ND,2013,23.28
+North Dakota,ND,2014,18.61
+North Dakota,ND,2015,17.72
+North Dakota,ND,2016,21.85
+North Dakota,ND,2017,12.99
+North Dakota,ND,2018,17.77
+North Dakota,ND,2019,24.39
+North Dakota,ND,2020,12.92
+North Dakota,ND,2021,15.63
+North Dakota,ND,2022,18.85
+North Dakota,ND,2023,17.45
+North Dakota,ND,2024,18.47
+North Dakota,ND,2025,19.87
+Ohio,OH,1895,28.29
+Ohio,OH,1896,40.78
+Ohio,OH,1897,39.58
+Ohio,OH,1898,44.68
+Ohio,OH,1899,34.95
+Ohio,OH,1900,33.97
+Ohio,OH,1901,33.47
+Ohio,OH,1902,37.81
+Ohio,OH,1903,36.29
+Ohio,OH,1904,36.04
+Ohio,OH,1905,40.23
+Ohio,OH,1906,36.73
+Ohio,OH,1907,43.49
+Ohio,OH,1908,34.22
+Ohio,OH,1909,42.86
+Ohio,OH,1910,36.72
+Ohio,OH,1911,42.62
+Ohio,OH,1912,38.15
+Ohio,OH,1913,44.79
+Ohio,OH,1914,35.71
+Ohio,OH,1915,40.75
+Ohio,OH,1916,37.97
+Ohio,OH,1917,37.4
+Ohio,OH,1918,36.72
+Ohio,OH,1919,40.94
+Ohio,OH,1920,38.41
+Ohio,OH,1921,43.7
+Ohio,OH,1922,37.64
+Ohio,OH,1923,40.03
+Ohio,OH,1924,38.08
+Ohio,OH,1925,35.13
+Ohio,OH,1926,44.27
+Ohio,OH,1927,43.86
+Ohio,OH,1928,35.84
+Ohio,OH,1929,46.06
+Ohio,OH,1930,27.2
+Ohio,OH,1931,37.94
+Ohio,OH,1932,37.08
+Ohio,OH,1933,38.43
+Ohio,OH,1934,27.16
+Ohio,OH,1935,40.73
+Ohio,OH,1936,33.94
+Ohio,OH,1937,45.18
+Ohio,OH,1938,39.44
+Ohio,OH,1939,37.78
+Ohio,OH,1940,38.43
+Ohio,OH,1941,31.19
+Ohio,OH,1942,38.93
+Ohio,OH,1943,35.65
+Ohio,OH,1944,33.24
+Ohio,OH,1945,44.59
+Ohio,OH,1946,35.32
+Ohio,OH,1947,40.91
+Ohio,OH,1948,42.37
+Ohio,OH,1949,37.65
+Ohio,OH,1950,48.34
+Ohio,OH,1951,40.82
+Ohio,OH,1952,35.53
+Ohio,OH,1953,29.01
+Ohio,OH,1954,36.75
+Ohio,OH,1955,36.17
+Ohio,OH,1956,40.88
+Ohio,OH,1957,39.77
+Ohio,OH,1958,39.34
+Ohio,OH,1959,40.75
+Ohio,OH,1960,29.92
+Ohio,OH,1961,40.35
+Ohio,OH,1962,33.57
+Ohio,OH,1963,26.79
+Ohio,OH,1964,37.55
+Ohio,OH,1965,36.82
+Ohio,OH,1966,36.32
+Ohio,OH,1967,35.75
+Ohio,OH,1968,38.79
+Ohio,OH,1969,36.74
+Ohio,OH,1970,37.99
+Ohio,OH,1971,33.94
+Ohio,OH,1972,42.98
+Ohio,OH,1973,41.67
+Ohio,OH,1974,40.5
+Ohio,OH,1975,42.92
+Ohio,OH,1976,33.96
+Ohio,OH,1977,38.81
+Ohio,OH,1978,38.35
+Ohio,OH,1979,45.15
+Ohio,OH,1980,39.63
+Ohio,OH,1981,39.04
+Ohio,OH,1982,37.72
+Ohio,OH,1983,40.31
+Ohio,OH,1984,36.9
+Ohio,OH,1985,39.97
+Ohio,OH,1986,38.98
+Ohio,OH,1987,31.41
+Ohio,OH,1988,32.12
+Ohio,OH,1989,42.63
+Ohio,OH,1990,51.07
+Ohio,OH,1991,31.61
+Ohio,OH,1992,39.78
+Ohio,OH,1993,38.63
+Ohio,OH,1994,35.6
+Ohio,OH,1995,38.67
+Ohio,OH,1996,46.85
+Ohio,OH,1997,38.35
+Ohio,OH,1998,39.97
+Ohio,OH,1999,33.06
+Ohio,OH,2000,40.85
+Ohio,OH,2001,37.3
+Ohio,OH,2002,38.58
+Ohio,OH,2003,46.42
+Ohio,OH,2004,45.42
+Ohio,OH,2005,40.1
+Ohio,OH,2006,43.56
+Ohio,OH,2007,41.16
+Ohio,OH,2008,44.1
+Ohio,OH,2009,36.5
+Ohio,OH,2010,36.76
+Ohio,OH,2011,55.95
+Ohio,OH,2012,37.26
+Ohio,OH,2013,41.69
+Ohio,OH,2014,38.56
+Ohio,OH,2015,43.01
+Ohio,OH,2016,37.39
+Ohio,OH,2017,45.5
+Ohio,OH,2018,50.93
+Ohio,OH,2019,46.87
+Ohio,OH,2020,42.31
+Ohio,OH,2021,41.68
+Ohio,OH,2022,40.24
+Ohio,OH,2023,37.75
+Ohio,OH,2024,37.88
+Ohio,OH,2025,39.18
+Oklahoma,OK,1895,30.81
+Oklahoma,OK,1896,23.09
+Oklahoma,OK,1897,29.43
+Oklahoma,OK,1898,38.61
+Oklahoma,OK,1899,32.68
+Oklahoma,OK,1900,32.53
+Oklahoma,OK,1901,22.48
+Oklahoma,OK,1902,39.02
+Oklahoma,OK,1903,30.02
+Oklahoma,OK,1904,29.6
+Oklahoma,OK,1905,40.9
+Oklahoma,OK,1906,37.24
+Oklahoma,OK,1907,33.5
+Oklahoma,OK,1908,47.25
+Oklahoma,OK,1909,27.04
+Oklahoma,OK,1910,20.32
+Oklahoma,OK,1911,30.23
+Oklahoma,OK,1912,29.45
+Oklahoma,OK,1913,33.96
+Oklahoma,OK,1914,27.63
+Oklahoma,OK,1915,46.02
+Oklahoma,OK,1916,29.6
+Oklahoma,OK,1917,23.27
+Oklahoma,OK,1918,33.31
+Oklahoma,OK,1919,34.44
+Oklahoma,OK,1920,36.49
+Oklahoma,OK,1921,30.32
+Oklahoma,OK,1922,33.58
+Oklahoma,OK,1923,44.61
+Oklahoma,OK,1924,27.23
+Oklahoma,OK,1925,28.13
+Oklahoma,OK,1926,39.23
+Oklahoma,OK,1927,39.22
+Oklahoma,OK,1928,36.74
+Oklahoma,OK,1929,35.2
+Oklahoma,OK,1930,30.6
+Oklahoma,OK,1931,31.56
+Oklahoma,OK,1932,33.71
+Oklahoma,OK,1933,30.28
+Oklahoma,OK,1934,27.11
+Oklahoma,OK,1935,37.48
+Oklahoma,OK,1936,22.77
+Oklahoma,OK,1937,28.44
+Oklahoma,OK,1938,33.4
+Oklahoma,OK,1939,26.46
+Oklahoma,OK,1940,33.73
+Oklahoma,OK,1941,45.84
+Oklahoma,OK,1942,39.32
+Oklahoma,OK,1943,28.24
+Oklahoma,OK,1944,36.59
+Oklahoma,OK,1945,41.82
+Oklahoma,OK,1946,35.85
+Oklahoma,OK,1947,31.73
+Oklahoma,OK,1948,31.19
+Oklahoma,OK,1949,38.64
+Oklahoma,OK,1950,34.72
+Oklahoma,OK,1951,34.92
+Oklahoma,OK,1952,23.53
+Oklahoma,OK,1953,31.7
+Oklahoma,OK,1954,22.9
+Oklahoma,OK,1955,29.36
+Oklahoma,OK,1956,20.73
+Oklahoma,OK,1957,47.88
+Oklahoma,OK,1958,32.89
+Oklahoma,OK,1959,40.05
+Oklahoma,OK,1960,36.27
+Oklahoma,OK,1961,37.79
+Oklahoma,OK,1962,32.13
+Oklahoma,OK,1963,21.61
+Oklahoma,OK,1964,32.78
+Oklahoma,OK,1965,29.84
+Oklahoma,OK,1966,24.92
+Oklahoma,OK,1967,32.73
+Oklahoma,OK,1968,39.11
+Oklahoma,OK,1969,33.63
+Oklahoma,OK,1970,29.17
+Oklahoma,OK,1971,34.31
+Oklahoma,OK,1972,29.48
+Oklahoma,OK,1973,46.75
+Oklahoma,OK,1974,39.58
+Oklahoma,OK,1975,35.6
+Oklahoma,OK,1976,26.71
+Oklahoma,OK,1977,31.91
+Oklahoma,OK,1978,28.33
+Oklahoma,OK,1979,34.71
+Oklahoma,OK,1980,26.51
+Oklahoma,OK,1981,35.25
+Oklahoma,OK,1982,35.64
+Oklahoma,OK,1983,33.02
+Oklahoma,OK,1984,34.15
+Oklahoma,OK,1985,42.26
+Oklahoma,OK,1986,40.38
+Oklahoma,OK,1987,41.28
+Oklahoma,OK,1988,29.41
+Oklahoma,OK,1989,35.39
+Oklahoma,OK,1990,43.26
+Oklahoma,OK,1991,38.72
+Oklahoma,OK,1992,41.44
+Oklahoma,OK,1993,39.18
+Oklahoma,OK,1994,36.27
+Oklahoma,OK,1995,37.81
+Oklahoma,OK,1996,37.28
+Oklahoma,OK,1997,39.31
+Oklahoma,OK,1998,36.18
+Oklahoma,OK,1999,37.27
+Oklahoma,OK,2000,36.93
+Oklahoma,OK,2001,31.98
+Oklahoma,OK,2002,35.01
+Oklahoma,OK,2003,27.87
+Oklahoma,OK,2004,40.19
+Oklahoma,OK,2005,27.56
+Oklahoma,OK,2006,29.81
+Oklahoma,OK,2007,43.57
+Oklahoma,OK,2008,38.31
+Oklahoma,OK,2009,38.04
+Oklahoma,OK,2010,32.04
+Oklahoma,OK,2011,26.24
+Oklahoma,OK,2012,25.7
+Oklahoma,OK,2013,36.7
+Oklahoma,OK,2014,28.87
+Oklahoma,OK,2015,53.72
+Oklahoma,OK,2016,31.19
+Oklahoma,OK,2017,38.61
+Oklahoma,OK,2018,41.01
+Oklahoma,OK,2019,44.98
+Oklahoma,OK,2020,39.21
+Oklahoma,OK,2021,33.62
+Oklahoma,OK,2022,29.57
+Oklahoma,OK,2023,36.93
+Oklahoma,OK,2024,36.45
+Oklahoma,OK,2025,39.46
+Oregon,OR,1895,30.05
+Oregon,OR,1896,42.05
+Oregon,OR,1897,34.93
+Oregon,OR,1898,24.52
+Oregon,OR,1899,36.72
+Oregon,OR,1900,30.02
+Oregon,OR,1901,30.6
+Oregon,OR,1902,37.56
+Oregon,OR,1903,30.8
+Oregon,OR,1904,39.24
+Oregon,OR,1905,25.38
+Oregon,OR,1906,34.81
+Oregon,OR,1907,39.17
+Oregon,OR,1908,25.01
+Oregon,OR,1909,38.2
+Oregon,OR,1910,30.95
+Oregon,OR,1911,25.75
+Oregon,OR,1912,37.56
+Oregon,OR,1913,31.35
+Oregon,OR,1914,30.23
+Oregon,OR,1915,31.59
+Oregon,OR,1916,35.69
+Oregon,OR,1917,30.62
+Oregon,OR,1918,26.42
+Oregon,OR,1919,33.4
+Oregon,OR,1920,31.68
+Oregon,OR,1921,33.21
+Oregon,OR,1922,29.98
+Oregon,OR,1923,28.97
+Oregon,OR,1924,25.49
+Oregon,OR,1925,28.89
+Oregon,OR,1926,31.31
+Oregon,OR,1927,35.91
+Oregon,OR,1928,26.16
+Oregon,OR,1929,23.09
+Oregon,OR,1930,22.17
+Oregon,OR,1931,29.13
+Oregon,OR,1932,30.2
+Oregon,OR,1933,30.97
+Oregon,OR,1934,29.68
+Oregon,OR,1935,22.97
+Oregon,OR,1936,26.81
+Oregon,OR,1937,40.42
+Oregon,OR,1938,31.45
+Oregon,OR,1939,24.06
+Oregon,OR,1940,35.83
+Oregon,OR,1941,35.24
+Oregon,OR,1942,37.57
+Oregon,OR,1943,28.77
+Oregon,OR,1944,24.38
+Oregon,OR,1945,38.02
+Oregon,OR,1946,31.73
+Oregon,OR,1947,30.98
+Oregon,OR,1948,39.35
+Oregon,OR,1949,24.76
+Oregon,OR,1950,41.09
+Oregon,OR,1951,35.06
+Oregon,OR,1952,26.71
+Oregon,OR,1953,41.25
+Oregon,OR,1954,29.76
+Oregon,OR,1955,35.93
+Oregon,OR,1956,34.59
+Oregon,OR,1957,34.76
+Oregon,OR,1958,34.91
+Oregon,OR,1959,26.84
+Oregon,OR,1960,34.32
+Oregon,OR,1961,35.43
+Oregon,OR,1962,30.79
+Oregon,OR,1963,32.12
+Oregon,OR,1964,38.99
+Oregon,OR,1965,27.72
+Oregon,OR,1966,30.72
+Oregon,OR,1967,27.84
+Oregon,OR,1968,35.01
+Oregon,OR,1969,31.82
+Oregon,OR,1970,37.19
+Oregon,OR,1971,38.27
+Oregon,OR,1972,33.41
+Oregon,OR,1973,35.09
+Oregon,OR,1974,31.96
+Oregon,OR,1975,36.39
+Oregon,OR,1976,22.66
+Oregon,OR,1977,31.61
+Oregon,OR,1978,29.01
+Oregon,OR,1979,32.68
+Oregon,OR,1980,32.96
+Oregon,OR,1981,38.03
+Oregon,OR,1982,38.28
+Oregon,OR,1983,44.46
+Oregon,OR,1984,38.08
+Oregon,OR,1985,23.11
+Oregon,OR,1986,33
+Oregon,OR,1987,27.33
+Oregon,OR,1988,29.85
+Oregon,OR,1989,26.97
+Oregon,OR,1990,29.91
+Oregon,OR,1991,29.57
+Oregon,OR,1992,27.55
+Oregon,OR,1993,31.15
+Oregon,OR,1994,28.59
+Oregon,OR,1995,41.42
+Oregon,OR,1996,48.87
+Oregon,OR,1997,32.6
+Oregon,OR,1998,42.91
+Oregon,OR,1999,31.64
+Oregon,OR,2000,27.91
+Oregon,OR,2001,26.84
+Oregon,OR,2002,26.21
+Oregon,OR,2003,32.06
+Oregon,OR,2004,29.69
+Oregon,OR,2005,33.22
+Oregon,OR,2006,36.44
+Oregon,OR,2007,28.99
+Oregon,OR,2008,28.63
+Oregon,OR,2009,27.62
+Oregon,OR,2010,37.91
+Oregon,OR,2011,30.68
+Oregon,OR,2012,40.08
+Oregon,OR,2013,22.72
+Oregon,OR,2014,35.29
+Oregon,OR,2015,30.17
+Oregon,OR,2016,34.68
+Oregon,OR,2017,36.22
+Oregon,OR,2018,25.41
+Oregon,OR,2019,30.03
+Oregon,OR,2020,28.76
+Oregon,OR,2021,28.51
+Oregon,OR,2022,29.5
+Oregon,OR,2023,28.84
+Oregon,OR,2024,36.54
+Oregon,OR,2025,29.62
+Pennsylvania,PA,1895,33.09
+Pennsylvania,PA,1896,39.99
+Pennsylvania,PA,1897,41.83
+Pennsylvania,PA,1898,45.38
+Pennsylvania,PA,1899,40.62
+Pennsylvania,PA,1900,37.85
+Pennsylvania,PA,1901,46.66
+Pennsylvania,PA,1902,46.26
+Pennsylvania,PA,1903,46.41
+Pennsylvania,PA,1904,40.3
+Pennsylvania,PA,1905,43.97
+Pennsylvania,PA,1906,41.84
+Pennsylvania,PA,1907,44.84
+Pennsylvania,PA,1908,39.83
+Pennsylvania,PA,1909,37.48
+Pennsylvania,PA,1910,39.33
+Pennsylvania,PA,1911,45.27
+Pennsylvania,PA,1912,44.09
+Pennsylvania,PA,1913,43.55
+Pennsylvania,PA,1914,38.58
+Pennsylvania,PA,1915,44.18
+Pennsylvania,PA,1916,41.88
+Pennsylvania,PA,1917,40.62
+Pennsylvania,PA,1918,41.68
+Pennsylvania,PA,1919,44.73
+Pennsylvania,PA,1920,41.37
+Pennsylvania,PA,1921,42.25
+Pennsylvania,PA,1922,35.26
+Pennsylvania,PA,1923,38.76
+Pennsylvania,PA,1924,42.96
+Pennsylvania,PA,1925,38.31
+Pennsylvania,PA,1926,43.12
+Pennsylvania,PA,1927,47.18
+Pennsylvania,PA,1928,41.98
+Pennsylvania,PA,1929,45.03
+Pennsylvania,PA,1930,28.85
+Pennsylvania,PA,1931,37.8
+Pennsylvania,PA,1932,39.62
+Pennsylvania,PA,1933,45.29
+Pennsylvania,PA,1934,38.52
+Pennsylvania,PA,1935,40.46
+Pennsylvania,PA,1936,43.32
+Pennsylvania,PA,1937,47.48
+Pennsylvania,PA,1938,40.21
+Pennsylvania,PA,1939,37.42
+Pennsylvania,PA,1940,43.84
+Pennsylvania,PA,1941,33.95
+Pennsylvania,PA,1942,48.21
+Pennsylvania,PA,1943,38.22
+Pennsylvania,PA,1944,40.5
+Pennsylvania,PA,1945,49.97
+Pennsylvania,PA,1946,40.1
+Pennsylvania,PA,1947,41.2
+Pennsylvania,PA,1948,46.13
+Pennsylvania,PA,1949,37.65
+Pennsylvania,PA,1950,48.32
+Pennsylvania,PA,1951,44.4
+Pennsylvania,PA,1952,46.02
+Pennsylvania,PA,1953,40.59
+Pennsylvania,PA,1954,41.64
+Pennsylvania,PA,1955,40.59
+Pennsylvania,PA,1956,47.93
+Pennsylvania,PA,1957,36.45
+Pennsylvania,PA,1958,43.24
+Pennsylvania,PA,1959,42.82
+Pennsylvania,PA,1960,39.77
+Pennsylvania,PA,1961,40.86
+Pennsylvania,PA,1962,37.5
+Pennsylvania,PA,1963,31.93
+Pennsylvania,PA,1964,36.7
+Pennsylvania,PA,1965,33.87
+Pennsylvania,PA,1966,35.89
+Pennsylvania,PA,1967,42.12
+Pennsylvania,PA,1968,38.07
+Pennsylvania,PA,1969,37.96
+Pennsylvania,PA,1970,43.89
+Pennsylvania,PA,1971,40.78
+Pennsylvania,PA,1972,52.63
+Pennsylvania,PA,1973,45.66
+Pennsylvania,PA,1974,43.45
+Pennsylvania,PA,1975,50.22
+Pennsylvania,PA,1976,41.68
+Pennsylvania,PA,1977,46.69
+Pennsylvania,PA,1978,43.1
+Pennsylvania,PA,1979,48.31
+Pennsylvania,PA,1980,36.87
+Pennsylvania,PA,1981,40.21
+Pennsylvania,PA,1982,38.33
+Pennsylvania,PA,1983,46.72
+Pennsylvania,PA,1984,46.09
+Pennsylvania,PA,1985,41.54
+Pennsylvania,PA,1986,43.25
+Pennsylvania,PA,1987,40.67
+Pennsylvania,PA,1988,35.9
+Pennsylvania,PA,1989,44.27
+Pennsylvania,PA,1990,49.7
+Pennsylvania,PA,1991,33.35
+Pennsylvania,PA,1992,41.61
+Pennsylvania,PA,1993,45.8
+Pennsylvania,PA,1994,48.19
+Pennsylvania,PA,1995,37.51
+Pennsylvania,PA,1996,56.3
+Pennsylvania,PA,1997,38.8
+Pennsylvania,PA,1998,40.41
+Pennsylvania,PA,1999,41.12
+Pennsylvania,PA,2000,41.38
+Pennsylvania,PA,2001,34.34
+Pennsylvania,PA,2002,43.55
+Pennsylvania,PA,2003,53.57
+Pennsylvania,PA,2004,53.9
+Pennsylvania,PA,2005,42.97
+Pennsylvania,PA,2006,47.56
+Pennsylvania,PA,2007,44.11
+Pennsylvania,PA,2008,45.82
+Pennsylvania,PA,2009,42.77
+Pennsylvania,PA,2010,42.3
+Pennsylvania,PA,2011,60.99
+Pennsylvania,PA,2012,43.49
+Pennsylvania,PA,2013,41.82
+Pennsylvania,PA,2014,42.43
+Pennsylvania,PA,2015,43.09
+Pennsylvania,PA,2016,38.99
+Pennsylvania,PA,2017,46.61
+Pennsylvania,PA,2018,64.04
+Pennsylvania,PA,2019,50.78
+Pennsylvania,PA,2020,43.26
+Pennsylvania,PA,2021,46.11
+Pennsylvania,PA,2022,44.93
+Pennsylvania,PA,2023,42.96
+Pennsylvania,PA,2024,44.86
+Pennsylvania,PA,2025,40.31
+Rhode Island,RI,1895,44.78
+Rhode Island,RI,1896,44.31
+Rhode Island,RI,1897,49.43
+Rhode Island,RI,1898,60.18
+Rhode Island,RI,1899,43.87
+Rhode Island,RI,1900,46.39
+Rhode Island,RI,1901,54.32
+Rhode Island,RI,1902,45.15
+Rhode Island,RI,1903,47.01
+Rhode Island,RI,1904,45.1
+Rhode Island,RI,1905,40.33
+Rhode Island,RI,1906,46.35
+Rhode Island,RI,1907,45.36
+Rhode Island,RI,1908,40.79
+Rhode Island,RI,1909,42.17
+Rhode Island,RI,1910,38.57
+Rhode Island,RI,1911,43.8
+Rhode Island,RI,1912,44.7
+Rhode Island,RI,1913,45.16
+Rhode Island,RI,1914,37.66
+Rhode Island,RI,1915,43.51
+Rhode Island,RI,1916,45.13
+Rhode Island,RI,1917,42.28
+Rhode Island,RI,1918,40.6
+Rhode Island,RI,1919,53.3
+Rhode Island,RI,1920,51.16
+Rhode Island,RI,1921,42.03
+Rhode Island,RI,1922,46.87
+Rhode Island,RI,1923,48.05
+Rhode Island,RI,1924,40.34
+Rhode Island,RI,1925,44
+Rhode Island,RI,1926,42.35
+Rhode Island,RI,1927,51.85
+Rhode Island,RI,1928,39.77
+Rhode Island,RI,1929,45.46
+Rhode Island,RI,1930,32.98
+Rhode Island,RI,1931,41.51
+Rhode Island,RI,1932,49.22
+Rhode Island,RI,1933,46.85
+Rhode Island,RI,1934,43.86
+Rhode Island,RI,1935,38.55
+Rhode Island,RI,1936,54.38
+Rhode Island,RI,1937,45.97
+Rhode Island,RI,1938,52.64
+Rhode Island,RI,1939,41.36
+Rhode Island,RI,1940,43.69
+Rhode Island,RI,1941,32.6
+Rhode Island,RI,1942,47.62
+Rhode Island,RI,1943,34.51
+Rhode Island,RI,1944,40.67
+Rhode Island,RI,1945,44.85
+Rhode Island,RI,1946,39.71
+Rhode Island,RI,1947,42.01
+Rhode Island,RI,1948,45.73
+Rhode Island,RI,1949,34.99
+Rhode Island,RI,1950,39.21
+Rhode Island,RI,1951,45.33
+Rhode Island,RI,1952,41.67
+Rhode Island,RI,1953,56.83
+Rhode Island,RI,1954,54.49
+Rhode Island,RI,1955,50.1
+Rhode Island,RI,1956,44.19
+Rhode Island,RI,1957,32.75
+Rhode Island,RI,1958,52.33
+Rhode Island,RI,1959,47.24
+Rhode Island,RI,1960,45.12
+Rhode Island,RI,1961,46.42
+Rhode Island,RI,1962,45.25
+Rhode Island,RI,1963,38.21
+Rhode Island,RI,1964,37.96
+Rhode Island,RI,1965,28.18
+Rhode Island,RI,1966,37.43
+Rhode Island,RI,1967,48.15
+Rhode Island,RI,1968,43.08
+Rhode Island,RI,1969,48.54
+Rhode Island,RI,1970,43.52
+Rhode Island,RI,1971,39.87
+Rhode Island,RI,1972,63.47
+Rhode Island,RI,1973,51.05
+Rhode Island,RI,1974,42.83
+Rhode Island,RI,1975,53.25
+Rhode Island,RI,1976,41.73
+Rhode Island,RI,1977,52.75
+Rhode Island,RI,1978,46.22
+Rhode Island,RI,1979,55.84
+Rhode Island,RI,1980,37.37
+Rhode Island,RI,1981,40.29
+Rhode Island,RI,1982,48.86
+Rhode Island,RI,1983,63
+Rhode Island,RI,1984,50.66
+Rhode Island,RI,1985,42.32
+Rhode Island,RI,1986,48.59
+Rhode Island,RI,1987,42.89
+Rhode Island,RI,1988,42.97
+Rhode Island,RI,1989,55
+Rhode Island,RI,1990,49.99
+Rhode Island,RI,1991,46.72
+Rhode Island,RI,1992,48.14
+Rhode Island,RI,1993,43.76
+Rhode Island,RI,1994,46
+Rhode Island,RI,1995,40.19
+Rhode Island,RI,1996,56.46
+Rhode Island,RI,1997,40.88
+Rhode Island,RI,1998,56.39
+Rhode Island,RI,1999,45.98
+Rhode Island,RI,2000,48.84
+Rhode Island,RI,2001,43.24
+Rhode Island,RI,2002,47.45
+Rhode Island,RI,2003,52.96
+Rhode Island,RI,2004,47.61
+Rhode Island,RI,2005,57.83
+Rhode Island,RI,2006,56.7
+Rhode Island,RI,2007,44.46
+Rhode Island,RI,2008,56.7
+Rhode Island,RI,2009,54.02
+Rhode Island,RI,2010,53.32
+Rhode Island,RI,2011,57.53
+Rhode Island,RI,2012,41.13
+Rhode Island,RI,2013,43.17
+Rhode Island,RI,2014,47.24
+Rhode Island,RI,2015,40.88
+Rhode Island,RI,2016,41.26
+Rhode Island,RI,2017,49.11
+Rhode Island,RI,2018,63.18
+Rhode Island,RI,2019,57.11
+Rhode Island,RI,2020,44.52
+Rhode Island,RI,2021,49.85
+Rhode Island,RI,2022,47.01
+Rhode Island,RI,2023,57.09
+Rhode Island,RI,2024,56.66
+Rhode Island,RI,2025,44.79
+South Carolina,SC,1895,48.32
+South Carolina,SC,1896,45.85
+South Carolina,SC,1897,46.71
+South Carolina,SC,1898,48.54
+South Carolina,SC,1899,46.77
+South Carolina,SC,1900,50.63
+South Carolina,SC,1901,55.24
+South Carolina,SC,1902,46.69
+South Carolina,SC,1903,50.88
+South Carolina,SC,1904,40.24
+South Carolina,SC,1905,44.96
+South Carolina,SC,1906,54.48
+South Carolina,SC,1907,47.37
+South Carolina,SC,1908,54.48
+South Carolina,SC,1909,45.64
+South Carolina,SC,1910,45.6
+South Carolina,SC,1911,40.03
+South Carolina,SC,1912,54.56
+South Carolina,SC,1913,48.81
+South Carolina,SC,1914,44.75
+South Carolina,SC,1915,49.41
+South Carolina,SC,1916,43.43
+South Carolina,SC,1917,42.93
+South Carolina,SC,1918,45.45
+South Carolina,SC,1919,45.39
+South Carolina,SC,1920,51.77
+South Carolina,SC,1921,42.36
+South Carolina,SC,1922,57.9
+South Carolina,SC,1923,45.51
+South Carolina,SC,1924,56.77
+South Carolina,SC,1925,36.73
+South Carolina,SC,1926,42.38
+South Carolina,SC,1927,41.25
+South Carolina,SC,1928,59.89
+South Carolina,SC,1929,63.14
+South Carolina,SC,1930,40.68
+South Carolina,SC,1931,35.37
+South Carolina,SC,1932,52.35
+South Carolina,SC,1933,36.99
+South Carolina,SC,1934,44.67
+South Carolina,SC,1935,41.97
+South Carolina,SC,1936,55.23
+South Carolina,SC,1937,50.2
+South Carolina,SC,1938,40.35
+South Carolina,SC,1939,45.38
+South Carolina,SC,1940,42.1
+South Carolina,SC,1941,44.81
+South Carolina,SC,1942,46.72
+South Carolina,SC,1943,43.84
+South Carolina,SC,1944,47.73
+South Carolina,SC,1945,54.04
+South Carolina,SC,1946,44.34
+South Carolina,SC,1947,55.56
+South Carolina,SC,1948,59.74
+South Carolina,SC,1949,46.72
+South Carolina,SC,1950,41.29
+South Carolina,SC,1951,38.04
+South Carolina,SC,1952,46.42
+South Carolina,SC,1953,46.58
+South Carolina,SC,1954,31.72
+South Carolina,SC,1955,41.97
+South Carolina,SC,1956,41.49
+South Carolina,SC,1957,48.8
+South Carolina,SC,1958,47.58
+South Carolina,SC,1959,60.86
+South Carolina,SC,1960,48.72
+South Carolina,SC,1961,51.52
+South Carolina,SC,1962,48.88
+South Carolina,SC,1963,45.16
+South Carolina,SC,1964,69.32
+South Carolina,SC,1965,48.52
+South Carolina,SC,1966,48.05
+South Carolina,SC,1967,46.97
+South Carolina,SC,1968,43.78
+South Carolina,SC,1969,49.94
+South Carolina,SC,1970,44.12
+South Carolina,SC,1971,58.82
+South Carolina,SC,1972,49.35
+South Carolina,SC,1973,54.87
+South Carolina,SC,1974,47.93
+South Carolina,SC,1975,58.23
+South Carolina,SC,1976,51.61
+South Carolina,SC,1977,44.19
+South Carolina,SC,1978,41.1
+South Carolina,SC,1979,56.05
+South Carolina,SC,1980,45.05
+South Carolina,SC,1981,40.19
+South Carolina,SC,1982,50.24
+South Carolina,SC,1983,52.24
+South Carolina,SC,1984,47.65
+South Carolina,SC,1985,48.07
+South Carolina,SC,1986,39.88
+South Carolina,SC,1987,47.63
+South Carolina,SC,1988,39.26
+South Carolina,SC,1989,53.95
+South Carolina,SC,1990,46.18
+South Carolina,SC,1991,50.92
+South Carolina,SC,1992,54.79
+South Carolina,SC,1993,44.12
+South Carolina,SC,1994,56.17
+South Carolina,SC,1995,54.41
+South Carolina,SC,1996,46
+South Carolina,SC,1997,53.87
+South Carolina,SC,1998,54.12
+South Carolina,SC,1999,44.14
+South Carolina,SC,2000,41.24
+South Carolina,SC,2001,34.72
+South Carolina,SC,2002,46.54
+South Carolina,SC,2003,55.19
+South Carolina,SC,2004,45.85
+South Carolina,SC,2005,47.51
+South Carolina,SC,2006,43.73
+South Carolina,SC,2007,34.9
+South Carolina,SC,2008,45.77
+South Carolina,SC,2009,50.56
+South Carolina,SC,2010,41.2
+South Carolina,SC,2011,38.21
+South Carolina,SC,2012,43.77
+South Carolina,SC,2013,56.39
+South Carolina,SC,2014,47.03
+South Carolina,SC,2015,60.66
+South Carolina,SC,2016,46.25
+South Carolina,SC,2017,46.57
+South Carolina,SC,2018,57.3
+South Carolina,SC,2019,46.03
+South Carolina,SC,2020,59.87
+South Carolina,SC,2021,47.47
+South Carolina,SC,2022,45.43
+South Carolina,SC,2023,51.6
+South Carolina,SC,2024,52.89
+South Carolina,SC,2025,43.13
+South Dakota,SD,1895,16.43
+South Dakota,SD,1896,21.34
+South Dakota,SD,1897,18.83
+South Dakota,SD,1898,15.1
+South Dakota,SD,1899,19
+South Dakota,SD,1900,19.47
+South Dakota,SD,1901,20.68
+South Dakota,SD,1902,18.82
+South Dakota,SD,1903,20.25
+South Dakota,SD,1904,16.72
+South Dakota,SD,1905,24.58
+South Dakota,SD,1906,24.1
+South Dakota,SD,1907,18.25
+South Dakota,SD,1908,22.83
+South Dakota,SD,1909,20.61
+South Dakota,SD,1910,13.69
+South Dakota,SD,1911,17.11
+South Dakota,SD,1912,17.42
+South Dakota,SD,1913,16.99
+South Dakota,SD,1914,20.97
+South Dakota,SD,1915,27.97
+South Dakota,SD,1916,20.58
+South Dakota,SD,1917,16.34
+South Dakota,SD,1918,20.39
+South Dakota,SD,1919,19.34
+South Dakota,SD,1920,22.6
+South Dakota,SD,1921,18.91
+South Dakota,SD,1922,20.68
+South Dakota,SD,1923,21.45
+South Dakota,SD,1924,18.09
+South Dakota,SD,1925,15.19
+South Dakota,SD,1926,16.95
+South Dakota,SD,1927,22.74
+South Dakota,SD,1928,17.16
+South Dakota,SD,1929,19.87
+South Dakota,SD,1930,17.98
+South Dakota,SD,1931,14.17
+South Dakota,SD,1932,18.38
+South Dakota,SD,1933,14.52
+South Dakota,SD,1934,12.4
+South Dakota,SD,1935,16.8
+South Dakota,SD,1936,10.9
+South Dakota,SD,1937,16.78
+South Dakota,SD,1938,17.23
+South Dakota,SD,1939,15.62
+South Dakota,SD,1940,15.6
+South Dakota,SD,1941,21.16
+South Dakota,SD,1942,23.54
+South Dakota,SD,1943,17.22
+South Dakota,SD,1944,23.89
+South Dakota,SD,1945,17.08
+South Dakota,SD,1946,24.2
+South Dakota,SD,1947,17.95
+South Dakota,SD,1948,19.29
+South Dakota,SD,1949,17.01
+South Dakota,SD,1950,17.42
+South Dakota,SD,1951,21.66
+South Dakota,SD,1952,13.71
+South Dakota,SD,1953,21.68
+South Dakota,SD,1954,16.91
+South Dakota,SD,1955,15.81
+South Dakota,SD,1956,16.98
+South Dakota,SD,1957,22.39
+South Dakota,SD,1958,14.88
+South Dakota,SD,1959,16.71
+South Dakota,SD,1960,18.19
+South Dakota,SD,1961,15.98
+South Dakota,SD,1962,24.58
+South Dakota,SD,1963,19.85
+South Dakota,SD,1964,17.94
+South Dakota,SD,1965,21.54
+South Dakota,SD,1966,18.34
+South Dakota,SD,1967,17.41
+South Dakota,SD,1968,21.04
+South Dakota,SD,1969,17.53
+South Dakota,SD,1970,18.64
+South Dakota,SD,1971,20.95
+South Dakota,SD,1972,20.65
+South Dakota,SD,1973,18.66
+South Dakota,SD,1974,13.05
+South Dakota,SD,1975,18.34
+South Dakota,SD,1976,12.77
+South Dakota,SD,1977,25.04
+South Dakota,SD,1978,18.94
+South Dakota,SD,1979,18.44
+South Dakota,SD,1980,14.71
+South Dakota,SD,1981,17.41
+South Dakota,SD,1982,25
+South Dakota,SD,1983,19.39
+South Dakota,SD,1984,21.34
+South Dakota,SD,1985,18.5
+South Dakota,SD,1986,25.22
+South Dakota,SD,1987,17.38
+South Dakota,SD,1988,15.34
+South Dakota,SD,1989,16.27
+South Dakota,SD,1990,17.31
+South Dakota,SD,1991,21.24
+South Dakota,SD,1992,19.83
+South Dakota,SD,1993,25.43
+South Dakota,SD,1994,18.9
+South Dakota,SD,1995,25.46
+South Dakota,SD,1996,22.91
+South Dakota,SD,1997,21.12
+South Dakota,SD,1998,24.87
+South Dakota,SD,1999,21.61
+South Dakota,SD,2000,19.12
+South Dakota,SD,2001,20.18
+South Dakota,SD,2002,14.3
+South Dakota,SD,2003,17.13
+South Dakota,SD,2004,20.79
+South Dakota,SD,2005,20.7
+South Dakota,SD,2006,15.93
+South Dakota,SD,2007,22.94
+South Dakota,SD,2008,23.67
+South Dakota,SD,2009,22.59
+South Dakota,SD,2010,24.68
+South Dakota,SD,2011,22.13
+South Dakota,SD,2012,14.58
+South Dakota,SD,2013,24.94
+South Dakota,SD,2014,20.19
+South Dakota,SD,2015,22.78
+South Dakota,SD,2016,20.68
+South Dakota,SD,2017,17.63
+South Dakota,SD,2018,23.25
+South Dakota,SD,2019,31.39
+South Dakota,SD,2020,16.17
+South Dakota,SD,2021,18.15
+South Dakota,SD,2022,16.99
+South Dakota,SD,2023,23.33
+South Dakota,SD,2024,19.02
+South Dakota,SD,2025,23.25
+Tennessee,TN,1895,43.54
+Tennessee,TN,1896,48.34
+Tennessee,TN,1897,51.27
+Tennessee,TN,1898,51.29
+Tennessee,TN,1899,49.79
+Tennessee,TN,1900,53.14
+Tennessee,TN,1901,47.89
+Tennessee,TN,1902,49.49
+Tennessee,TN,1903,48.4
+Tennessee,TN,1904,40.51
+Tennessee,TN,1905,51.4
+Tennessee,TN,1906,54.35
+Tennessee,TN,1907,49.35
+Tennessee,TN,1908,46.4
+Tennessee,TN,1909,52.82
+Tennessee,TN,1910,45.61
+Tennessee,TN,1911,53.81
+Tennessee,TN,1912,54.94
+Tennessee,TN,1913,49.2
+Tennessee,TN,1914,44.35
+Tennessee,TN,1915,55.01
+Tennessee,TN,1916,50.14
+Tennessee,TN,1917,51.58
+Tennessee,TN,1918,47.64
+Tennessee,TN,1919,57.59
+Tennessee,TN,1920,57.3
+Tennessee,TN,1921,50.86
+Tennessee,TN,1922,54.39
+Tennessee,TN,1923,58.79
+Tennessee,TN,1924,46
+Tennessee,TN,1925,41.3
+Tennessee,TN,1926,54.45
+Tennessee,TN,1927,55.58
+Tennessee,TN,1928,52.78
+Tennessee,TN,1929,60.1
+Tennessee,TN,1930,39.86
+Tennessee,TN,1931,43.19
+Tennessee,TN,1932,59.63
+Tennessee,TN,1933,50.89
+Tennessee,TN,1934,46.96
+Tennessee,TN,1935,49.75
+Tennessee,TN,1936,46.8
+Tennessee,TN,1937,55.59
+Tennessee,TN,1938,49.65
+Tennessee,TN,1939,50.93
+Tennessee,TN,1940,43.21
+Tennessee,TN,1941,36.44
+Tennessee,TN,1942,49.72
+Tennessee,TN,1943,41.08
+Tennessee,TN,1944,54
+Tennessee,TN,1945,57.53
+Tennessee,TN,1946,54.26
+Tennessee,TN,1947,44.23
+Tennessee,TN,1948,57.73
+Tennessee,TN,1949,57.72
+Tennessee,TN,1950,64.68
+Tennessee,TN,1951,60.15
+Tennessee,TN,1952,42.29
+Tennessee,TN,1953,46.13
+Tennessee,TN,1954,46.44
+Tennessee,TN,1955,49.99
+Tennessee,TN,1956,51.31
+Tennessee,TN,1957,66.32
+Tennessee,TN,1958,43.99
+Tennessee,TN,1959,51.69
+Tennessee,TN,1960,44.44
+Tennessee,TN,1961,55.02
+Tennessee,TN,1962,54.51
+Tennessee,TN,1963,42.35
+Tennessee,TN,1964,57.52
+Tennessee,TN,1965,46.04
+Tennessee,TN,1966,48.79
+Tennessee,TN,1967,53.47
+Tennessee,TN,1968,44.44
+Tennessee,TN,1969,50.05
+Tennessee,TN,1970,49.84
+Tennessee,TN,1971,50.44
+Tennessee,TN,1972,62.26
+Tennessee,TN,1973,65.36
+Tennessee,TN,1974,61.69
+Tennessee,TN,1975,62.4
+Tennessee,TN,1976,47.5
+Tennessee,TN,1977,56.2
+Tennessee,TN,1978,49.89
+Tennessee,TN,1979,66.08
+Tennessee,TN,1980,44.78
+Tennessee,TN,1981,46.51
+Tennessee,TN,1982,57.73
+Tennessee,TN,1983,54.98
+Tennessee,TN,1984,56.07
+Tennessee,TN,1985,43.19
+Tennessee,TN,1986,45.15
+Tennessee,TN,1987,43.03
+Tennessee,TN,1988,46.38
+Tennessee,TN,1989,65.53
+Tennessee,TN,1990,60.64
+Tennessee,TN,1991,60.41
+Tennessee,TN,1992,49.64
+Tennessee,TN,1993,48.25
+Tennessee,TN,1994,61.91
+Tennessee,TN,1995,52.15
+Tennessee,TN,1996,60.07
+Tennessee,TN,1997,56.51
+Tennessee,TN,1998,57.57
+Tennessee,TN,1999,46.05
+Tennessee,TN,2000,45.02
+Tennessee,TN,2001,54
+Tennessee,TN,2002,59.22
+Tennessee,TN,2003,61.76
+Tennessee,TN,2004,61.25
+Tennessee,TN,2005,44.68
+Tennessee,TN,2006,48.87
+Tennessee,TN,2007,37.72
+Tennessee,TN,2008,49.77
+Tennessee,TN,2009,60.28
+Tennessee,TN,2010,49.65
+Tennessee,TN,2011,62.59
+Tennessee,TN,2012,46.89
+Tennessee,TN,2013,63.27
+Tennessee,TN,2014,53.53
+Tennessee,TN,2015,59.16
+Tennessee,TN,2016,47.04
+Tennessee,TN,2017,56.22
+Tennessee,TN,2018,67.14
+Tennessee,TN,2019,66.92
+Tennessee,TN,2020,65.73
+Tennessee,TN,2021,58.78
+Tennessee,TN,2022,54.81
+Tennessee,TN,2023,48.79
+Tennessee,TN,2024,53.15
+Tennessee,TN,2025,53.41
+Texas,TX,1895,28.02
+Texas,TX,1896,22.25
+Texas,TX,1897,23.32
+Texas,TX,1898,24.63
+Texas,TX,1899,25.44
+Texas,TX,1900,35.04
+Texas,TX,1901,18.7
+Texas,TX,1902,26.98
+Texas,TX,1903,26.01
+Texas,TX,1904,25.79
+Texas,TX,1905,34.46
+Texas,TX,1906,28.45
+Texas,TX,1907,27.82
+Texas,TX,1908,28.02
+Texas,TX,1909,20.31
+Texas,TX,1910,18.08
+Texas,TX,1911,26.11
+Texas,TX,1912,22.94
+Texas,TX,1913,31.48
+Texas,TX,1914,33.42
+Texas,TX,1915,28.67
+Texas,TX,1916,21.6
+Texas,TX,1917,14.06
+Texas,TX,1918,24.45
+Texas,TX,1919,39.45
+Texas,TX,1920,29.61
+Texas,TX,1921,23.89
+Texas,TX,1922,27.06
+Texas,TX,1923,35.11
+Texas,TX,1924,20.44
+Texas,TX,1925,23.13
+Texas,TX,1926,32.46
+Texas,TX,1927,24.08
+Texas,TX,1928,26.36
+Texas,TX,1929,27.44
+Texas,TX,1930,26.37
+Texas,TX,1931,27.17
+Texas,TX,1932,31.54
+Texas,TX,1933,22.23
+Texas,TX,1934,22.41
+Texas,TX,1935,33.01
+Texas,TX,1936,27.25
+Texas,TX,1937,23.98
+Texas,TX,1938,24.19
+Texas,TX,1939,22.53
+Texas,TX,1940,30.86
+Texas,TX,1941,40.22
+Texas,TX,1942,29.21
+Texas,TX,1943,21.93
+Texas,TX,1944,31.7
+Texas,TX,1945,28.04
+Texas,TX,1946,31.65
+Texas,TX,1947,23.25
+Texas,TX,1948,20.42
+Texas,TX,1949,33.01
+Texas,TX,1950,24.51
+Texas,TX,1951,20.35
+Texas,TX,1952,21.61
+Texas,TX,1953,22.85
+Texas,TX,1954,17.95
+Texas,TX,1955,22.11
+Texas,TX,1956,14.98
+Texas,TX,1957,35.78
+Texas,TX,1958,30.57
+Texas,TX,1959,29.69
+Texas,TX,1960,31.36
+Texas,TX,1961,28.65
+Texas,TX,1962,24.06
+Texas,TX,1963,19.71
+Texas,TX,1964,23.26
+Texas,TX,1965,26.69
+Texas,TX,1966,26.8
+Texas,TX,1967,25.33
+Texas,TX,1968,32.95
+Texas,TX,1969,29.69
+Texas,TX,1970,23.81
+Texas,TX,1971,28.02
+Texas,TX,1972,26.84
+Texas,TX,1973,35.3
+Texas,TX,1974,31.88
+Texas,TX,1975,27.27
+Texas,TX,1976,30.65
+Texas,TX,1977,22.64
+Texas,TX,1978,25.69
+Texas,TX,1979,30.99
+Texas,TX,1980,24.37
+Texas,TX,1981,32.18
+Texas,TX,1982,26.68
+Texas,TX,1983,25.75
+Texas,TX,1984,26.18
+Texas,TX,1985,29.88
+Texas,TX,1986,33.53
+Texas,TX,1987,30.36
+Texas,TX,1988,20.96
+Texas,TX,1989,25.24
+Texas,TX,1990,31.44
+Texas,TX,1991,37.2
+Texas,TX,1992,33.6
+Texas,TX,1993,27.37
+Texas,TX,1994,29.31
+Texas,TX,1995,27.68
+Texas,TX,1996,24.6
+Texas,TX,1997,34.19
+Texas,TX,1998,27.99
+Texas,TX,1999,22.05
+Texas,TX,2000,27.83
+Texas,TX,2001,29.11
+Texas,TX,2002,30.65
+Texas,TX,2003,24.2
+Texas,TX,2004,39.36
+Texas,TX,2005,22.2
+Texas,TX,2006,25.13
+Texas,TX,2007,36.2
+Texas,TX,2008,23.8
+Texas,TX,2009,28.54
+Texas,TX,2010,27.81
+Texas,TX,2011,14.7
+Texas,TX,2012,24.1
+Texas,TX,2013,26.02
+Texas,TX,2014,24.01
+Texas,TX,2015,41.23
+Texas,TX,2016,32.1
+Texas,TX,2017,30.28
+Texas,TX,2018,33.72
+Texas,TX,2019,26.86
+Texas,TX,2020,26.17
+Texas,TX,2021,28.79
+Texas,TX,2022,21.24
+Texas,TX,2023,24
+Texas,TX,2024,29.42
+Texas,TX,2025,26
+Utah,UT,1895,11.93
+Utah,UT,1896,11.84
+Utah,UT,1897,16.15
+Utah,UT,1898,11.28
+Utah,UT,1899,12.6
+Utah,UT,1900,9.49
+Utah,UT,1901,11.17
+Utah,UT,1902,10.16
+Utah,UT,1903,11.39
+Utah,UT,1904,12.3
+Utah,UT,1905,15.41
+Utah,UT,1906,19.9
+Utah,UT,1907,15.79
+Utah,UT,1908,15.7
+Utah,UT,1909,18.58
+Utah,UT,1910,11.8
+Utah,UT,1911,14.63
+Utah,UT,1912,14.53
+Utah,UT,1913,13.3
+Utah,UT,1914,14.94
+Utah,UT,1915,14.03
+Utah,UT,1916,16.72
+Utah,UT,1917,12.3
+Utah,UT,1918,14.71
+Utah,UT,1919,11.32
+Utah,UT,1920,15.58
+Utah,UT,1921,15.08
+Utah,UT,1922,15.04
+Utah,UT,1923,14.7
+Utah,UT,1924,10.4
+Utah,UT,1925,14.11
+Utah,UT,1926,12.45
+Utah,UT,1927,17.32
+Utah,UT,1928,11.53
+Utah,UT,1929,12.8
+Utah,UT,1930,14.48
+Utah,UT,1931,10.34
+Utah,UT,1932,13.68
+Utah,UT,1933,10.63
+Utah,UT,1934,8.83
+Utah,UT,1935,11.16
+Utah,UT,1936,15.75
+Utah,UT,1937,14.34
+Utah,UT,1938,14.33
+Utah,UT,1939,10.73
+Utah,UT,1940,14.86
+Utah,UT,1941,20.33
+Utah,UT,1942,10.03
+Utah,UT,1943,12.33
+Utah,UT,1944,12.52
+Utah,UT,1945,14.69
+Utah,UT,1946,14.24
+Utah,UT,1947,14.51
+Utah,UT,1948,11.73
+Utah,UT,1949,14.81
+Utah,UT,1950,9.59
+Utah,UT,1951,14.65
+Utah,UT,1952,12.65
+Utah,UT,1953,10.39
+Utah,UT,1954,11.57
+Utah,UT,1955,11.13
+Utah,UT,1956,8.12
+Utah,UT,1957,18.18
+Utah,UT,1958,9.92
+Utah,UT,1959,11.05
+Utah,UT,1960,10.6
+Utah,UT,1961,13.3
+Utah,UT,1962,11.18
+Utah,UT,1963,12.76
+Utah,UT,1964,12.83
+Utah,UT,1965,18.02
+Utah,UT,1966,10.51
+Utah,UT,1967,13.95
+Utah,UT,1968,13.68
+Utah,UT,1969,15.36
+Utah,UT,1970,13.3
+Utah,UT,1971,13.66
+Utah,UT,1972,12.73
+Utah,UT,1973,13.92
+Utah,UT,1974,9.73
+Utah,UT,1975,13.67
+Utah,UT,1976,9.18
+Utah,UT,1977,10.89
+Utah,UT,1978,17.1
+Utah,UT,1979,11.78
+Utah,UT,1980,17.33
+Utah,UT,1981,15.23
+Utah,UT,1982,17.64
+Utah,UT,1983,20.07
+Utah,UT,1984,15.73
+Utah,UT,1985,14.8
+Utah,UT,1986,15.01
+Utah,UT,1987,14.79
+Utah,UT,1988,11.18
+Utah,UT,1989,9.04
+Utah,UT,1990,12.15
+Utah,UT,1991,13.51
+Utah,UT,1992,13
+Utah,UT,1993,15.64
+Utah,UT,1994,13.12
+Utah,UT,1995,15.55
+Utah,UT,1996,14.18
+Utah,UT,1997,16.8
+Utah,UT,1998,17.4
+Utah,UT,1999,12.43
+Utah,UT,2000,13.53
+Utah,UT,2001,11.69
+Utah,UT,2002,9.04
+Utah,UT,2003,11.53
+Utah,UT,2004,15.27
+Utah,UT,2005,16.68
+Utah,UT,2006,14.41
+Utah,UT,2007,11.28
+Utah,UT,2008,11.66
+Utah,UT,2009,11.8
+Utah,UT,2010,17.23
+Utah,UT,2011,14.71
+Utah,UT,2012,10.69
+Utah,UT,2013,13.21
+Utah,UT,2014,13.33
+Utah,UT,2015,15.41
+Utah,UT,2016,14.04
+Utah,UT,2017,12.83
+Utah,UT,2018,11.58
+Utah,UT,2019,16.94
+Utah,UT,2020,7.24
+Utah,UT,2021,13.55
+Utah,UT,2022,11.4
+Utah,UT,2023,15.02
+Utah,UT,2024,12.71
+Utah,UT,2025,10.15
+Vermont,VT,1895,37.72
+Vermont,VT,1896,36.82
+Vermont,VT,1897,50.25
+Vermont,VT,1898,42.75
+Vermont,VT,1899,36.26
+Vermont,VT,1900,43.63
+Vermont,VT,1901,40.74
+Vermont,VT,1902,44.78
+Vermont,VT,1903,37.23
+Vermont,VT,1904,37.35
+Vermont,VT,1905,39
+Vermont,VT,1906,37.11
+Vermont,VT,1907,41.36
+Vermont,VT,1908,32.57
+Vermont,VT,1909,38.19
+Vermont,VT,1910,37.13
+Vermont,VT,1911,35.36
+Vermont,VT,1912,42.69
+Vermont,VT,1913,37.74
+Vermont,VT,1914,33.66
+Vermont,VT,1915,39.19
+Vermont,VT,1916,38.79
+Vermont,VT,1917,38.34
+Vermont,VT,1918,41.66
+Vermont,VT,1919,39.19
+Vermont,VT,1920,46.84
+Vermont,VT,1921,34.97
+Vermont,VT,1922,40.79
+Vermont,VT,1923,38.88
+Vermont,VT,1924,38.57
+Vermont,VT,1925,44.48
+Vermont,VT,1926,38.81
+Vermont,VT,1927,45.69
+Vermont,VT,1928,39.03
+Vermont,VT,1929,40.6
+Vermont,VT,1930,35.66
+Vermont,VT,1931,41.22
+Vermont,VT,1932,41.88
+Vermont,VT,1933,39.37
+Vermont,VT,1934,38.45
+Vermont,VT,1935,40.69
+Vermont,VT,1936,47.93
+Vermont,VT,1937,45.19
+Vermont,VT,1938,45.98
+Vermont,VT,1939,38.68
+Vermont,VT,1940,43.54
+Vermont,VT,1941,32.72
+Vermont,VT,1942,41.47
+Vermont,VT,1943,43.3
+Vermont,VT,1944,37.74
+Vermont,VT,1945,52.72
+Vermont,VT,1946,41.56
+Vermont,VT,1947,43.24
+Vermont,VT,1948,41.93
+Vermont,VT,1949,37.5
+Vermont,VT,1950,41.81
+Vermont,VT,1951,46.59
+Vermont,VT,1952,42.57
+Vermont,VT,1953,41.79
+Vermont,VT,1954,52.3
+Vermont,VT,1955,40.27
+Vermont,VT,1956,38.78
+Vermont,VT,1957,37.25
+Vermont,VT,1958,40.68
+Vermont,VT,1959,44.6
+Vermont,VT,1960,40.06
+Vermont,VT,1961,36.59
+Vermont,VT,1962,40.59
+Vermont,VT,1963,34.58
+Vermont,VT,1964,35.23
+Vermont,VT,1965,35.11
+Vermont,VT,1966,38.26
+Vermont,VT,1967,40.43
+Vermont,VT,1968,41.86
+Vermont,VT,1969,46.39
+Vermont,VT,1970,38.08
+Vermont,VT,1971,41.21
+Vermont,VT,1972,48.22
+Vermont,VT,1973,52.76
+Vermont,VT,1974,46.26
+Vermont,VT,1975,47.67
+Vermont,VT,1976,53
+Vermont,VT,1977,48.42
+Vermont,VT,1978,40.25
+Vermont,VT,1979,43.93
+Vermont,VT,1980,35.77
+Vermont,VT,1981,47.37
+Vermont,VT,1982,37.92
+Vermont,VT,1983,54.1
+Vermont,VT,1984,44.61
+Vermont,VT,1985,39.41
+Vermont,VT,1986,46.47
+Vermont,VT,1987,41.75
+Vermont,VT,1988,37.64
+Vermont,VT,1989,44.92
+Vermont,VT,1990,54.25
+Vermont,VT,1991,41.76
+Vermont,VT,1992,38.56
+Vermont,VT,1993,41.79
+Vermont,VT,1994,43.08
+Vermont,VT,1995,42.19
+Vermont,VT,1996,52.62
+Vermont,VT,1997,42.78
+Vermont,VT,1998,47.53
+Vermont,VT,1999,42.45
+Vermont,VT,2000,48.62
+Vermont,VT,2001,34.36
+Vermont,VT,2002,47.26
+Vermont,VT,2003,49.82
+Vermont,VT,2004,41.85
+Vermont,VT,2005,52.39
+Vermont,VT,2006,54.28
+Vermont,VT,2007,48.83
+Vermont,VT,2008,54.63
+Vermont,VT,2009,47.43
+Vermont,VT,2010,49.21
+Vermont,VT,2011,58.22
+Vermont,VT,2012,42.35
+Vermont,VT,2013,46.56
+Vermont,VT,2014,46.08
+Vermont,VT,2015,42.44
+Vermont,VT,2016,38.62
+Vermont,VT,2017,46.3
+Vermont,VT,2018,47.07
+Vermont,VT,2019,51.4
+Vermont,VT,2020,40.21
+Vermont,VT,2021,41.61
+Vermont,VT,2022,43.92
+Vermont,VT,2023,53.32
+Vermont,VT,2024,46.36
+Vermont,VT,2025,41.99
+Virginia,VA,1895,38.76
+Virginia,VA,1896,42.09
+Virginia,VA,1897,40.71
+Virginia,VA,1898,45.59
+Virginia,VA,1899,43.83
+Virginia,VA,1900,40.14
+Virginia,VA,1901,51.98
+Virginia,VA,1902,42.31
+Virginia,VA,1903,44.54
+Virginia,VA,1904,36.65
+Virginia,VA,1905,44.55
+Virginia,VA,1906,48.79
+Virginia,VA,1907,44.87
+Virginia,VA,1908,47.31
+Virginia,VA,1909,38.37
+Virginia,VA,1910,41.73
+Virginia,VA,1911,42.63
+Virginia,VA,1912,43.14
+Virginia,VA,1913,43.83
+Virginia,VA,1914,37.03
+Virginia,VA,1915,42.09
+Virginia,VA,1916,39.92
+Virginia,VA,1917,42.57
+Virginia,VA,1918,44.72
+Virginia,VA,1919,43.48
+Virginia,VA,1920,46.99
+Virginia,VA,1921,35.65
+Virginia,VA,1922,46.36
+Virginia,VA,1923,40.92
+Virginia,VA,1924,48.03
+Virginia,VA,1925,33.53
+Virginia,VA,1926,42
+Virginia,VA,1927,41.92
+Virginia,VA,1928,43.59
+Virginia,VA,1929,46.99
+Virginia,VA,1930,24.74
+Virginia,VA,1931,38.71
+Virginia,VA,1932,44.65
+Virginia,VA,1933,39.75
+Virginia,VA,1934,45.52
+Virginia,VA,1935,47.35
+Virginia,VA,1936,44.78
+Virginia,VA,1937,53.47
+Virginia,VA,1938,42.98
+Virginia,VA,1939,41.75
+Virginia,VA,1940,44.89
+Virginia,VA,1941,31.14
+Virginia,VA,1942,48.37
+Virginia,VA,1943,36.23
+Virginia,VA,1944,46.08
+Virginia,VA,1945,47.87
+Virginia,VA,1946,39.87
+Virginia,VA,1947,40.97
+Virginia,VA,1948,52.74
+Virginia,VA,1949,44.86
+Virginia,VA,1950,42.08
+Virginia,VA,1951,40.72
+Virginia,VA,1952,45.58
+Virginia,VA,1953,36.93
+Virginia,VA,1954,39.49
+Virginia,VA,1955,41.87
+Virginia,VA,1956,42.59
+Virginia,VA,1957,45.75
+Virginia,VA,1958,45.5
+Virginia,VA,1959,42.23
+Virginia,VA,1960,41.58
+Virginia,VA,1961,47.82
+Virginia,VA,1962,44.93
+Virginia,VA,1963,33.01
+Virginia,VA,1964,40.31
+Virginia,VA,1965,32.71
+Virginia,VA,1966,40.9
+Virginia,VA,1967,39.01
+Virginia,VA,1968,35.61
+Virginia,VA,1969,41.86
+Virginia,VA,1970,36.99
+Virginia,VA,1971,47.44
+Virginia,VA,1972,56.07
+Virginia,VA,1973,45.83
+Virginia,VA,1974,42.31
+Virginia,VA,1975,52.06
+Virginia,VA,1976,41.32
+Virginia,VA,1977,39.75
+Virginia,VA,1978,45.18
+Virginia,VA,1979,55.66
+Virginia,VA,1980,35.92
+Virginia,VA,1981,36.22
+Virginia,VA,1982,45.59
+Virginia,VA,1983,46.25
+Virginia,VA,1984,45.38
+Virginia,VA,1985,44.23
+Virginia,VA,1986,35.16
+Virginia,VA,1987,45.3
+Virginia,VA,1988,34.96
+Virginia,VA,1989,52.51
+Virginia,VA,1990,45.48
+Virginia,VA,1991,38.95
+Virginia,VA,1992,44.03
+Virginia,VA,1993,44.97
+Virginia,VA,1994,45.38
+Virginia,VA,1995,44.31
+Virginia,VA,1996,55.88
+Virginia,VA,1997,38.08
+Virginia,VA,1998,45.94
+Virginia,VA,1999,42.72
+Virginia,VA,2000,40.33
+Virginia,VA,2001,34.88
+Virginia,VA,2002,42.62
+Virginia,VA,2003,61.89
+Virginia,VA,2004,48.94
+Virginia,VA,2005,39.83
+Virginia,VA,2006,46.2
+Virginia,VA,2007,35.19
+Virginia,VA,2008,40.64
+Virginia,VA,2009,51.25
+Virginia,VA,2010,41.74
+Virginia,VA,2011,48.3
+Virginia,VA,2012,40.05
+Virginia,VA,2013,51.37
+Virginia,VA,2014,43.75
+Virginia,VA,2015,49.76
+Virginia,VA,2016,45.41
+Virginia,VA,2017,41.56
+Virginia,VA,2018,63.53
+Virginia,VA,2019,46
+Virginia,VA,2020,61.4
+Virginia,VA,2021,40.86
+Virginia,VA,2022,45.56
+Virginia,VA,2023,41.43
+Virginia,VA,2024,45.48
+Virginia,VA,2025,43.38
+Washington,WA,1895,35.76
+Washington,WA,1896,49.17
+Washington,WA,1897,50.58
+Washington,WA,1898,35.08
+Washington,WA,1899,52.08
+Washington,WA,1900,45.41
+Washington,WA,1901,42.06
+Washington,WA,1902,50.51
+Washington,WA,1903,42.65
+Washington,WA,1904,45.44
+Washington,WA,1905,39.66
+Washington,WA,1906,45.7
+Washington,WA,1907,40.24
+Washington,WA,1908,37.31
+Washington,WA,1909,44.44
+Washington,WA,1910,43.17
+Washington,WA,1911,33.92
+Washington,WA,1912,43.63
+Washington,WA,1913,37.28
+Washington,WA,1914,39.82
+Washington,WA,1915,42.21
+Washington,WA,1916,43.36
+Washington,WA,1917,43.05
+Washington,WA,1918,40.15
+Washington,WA,1919,40.36
+Washington,WA,1920,43.87
+Washington,WA,1921,49.14
+Washington,WA,1922,32.71
+Washington,WA,1923,39.13
+Washington,WA,1924,36.95
+Washington,WA,1925,35.48
+Washington,WA,1926,38.23
+Washington,WA,1927,45.67
+Washington,WA,1928,34.16
+Washington,WA,1929,26
+Washington,WA,1930,28.86
+Washington,WA,1931,43.33
+Washington,WA,1932,47.78
+Washington,WA,1933,53.43
+Washington,WA,1934,43.57
+Washington,WA,1935,32.67
+Washington,WA,1936,36.95
+Washington,WA,1937,49.88
+Washington,WA,1938,33.76
+Washington,WA,1939,35.86
+Washington,WA,1940,42.22
+Washington,WA,1941,40.06
+Washington,WA,1942,38.65
+Washington,WA,1943,32.65
+Washington,WA,1944,30.3
+Washington,WA,1945,46.33
+Washington,WA,1946,43.68
+Washington,WA,1947,41.79
+Washington,WA,1948,53.45
+Washington,WA,1949,38.69
+Washington,WA,1950,54.17
+Washington,WA,1951,45.45
+Washington,WA,1952,27.81
+Washington,WA,1953,50.84
+Washington,WA,1954,45.22
+Washington,WA,1955,48.92
+Washington,WA,1956,42.98
+Washington,WA,1957,39.2
+Washington,WA,1958,46.37
+Washington,WA,1959,46.77
+Washington,WA,1960,42.38
+Washington,WA,1961,48.75
+Washington,WA,1962,40.23
+Washington,WA,1963,39.34
+Washington,WA,1964,45.11
+Washington,WA,1965,36.52
+Washington,WA,1966,41.66
+Washington,WA,1967,42.82
+Washington,WA,1968,49.96
+Washington,WA,1969,37.23
+Washington,WA,1970,42.24
+Washington,WA,1971,48.85
+Washington,WA,1972,49.94
+Washington,WA,1973,41.42
+Washington,WA,1974,47.29
+Washington,WA,1975,50.92
+Washington,WA,1976,33.18
+Washington,WA,1977,41.56
+Washington,WA,1978,35.99
+Washington,WA,1979,38.2
+Washington,WA,1980,44.74
+Washington,WA,1981,43.8
+Washington,WA,1982,47.39
+Washington,WA,1983,51.83
+Washington,WA,1984,46.97
+Washington,WA,1985,29.99
+Washington,WA,1986,41.63
+Washington,WA,1987,34.39
+Washington,WA,1988,39.95
+Washington,WA,1989,36.56
+Washington,WA,1990,50.91
+Washington,WA,1991,40.48
+Washington,WA,1992,37.13
+Washington,WA,1993,33.68
+Washington,WA,1994,42.51
+Washington,WA,1995,51.08
+Washington,WA,1996,54.95
+Washington,WA,1997,51.07
+Washington,WA,1998,48.61
+Washington,WA,1999,49.3
+Washington,WA,2000,34.21
+Washington,WA,2001,39.16
+Washington,WA,2002,36.51
+Washington,WA,2003,43.47
+Washington,WA,2004,37.65
+Washington,WA,2005,38.64
+Washington,WA,2006,50.26
+Washington,WA,2007,40.24
+Washington,WA,2008,37.39
+Washington,WA,2009,39.9
+Washington,WA,2010,47.32
+Washington,WA,2011,43.82
+Washington,WA,2012,52.87
+Washington,WA,2013,35.68
+Washington,WA,2014,48.8
+Washington,WA,2015,43.25
+Washington,WA,2016,49.14
+Washington,WA,2017,48.73
+Washington,WA,2018,41.32
+Washington,WA,2019,33.06
+Washington,WA,2020,45.25
+Washington,WA,2021,43.87
+Washington,WA,2022,42.4
+Washington,WA,2023,35.82
+Washington,WA,2024,42.38
+Washington,WA,2025,39.16
+West Virginia,WV,1895,35.15
+West Virginia,WV,1896,43
+West Virginia,WV,1897,44.17
+West Virginia,WV,1898,48.68
+West Virginia,WV,1899,42.86
+West Virginia,WV,1900,40.22
+West Virginia,WV,1901,49.74
+West Virginia,WV,1902,43.62
+West Virginia,WV,1903,42.76
+West Virginia,WV,1904,34.51
+West Virginia,WV,1905,46.03
+West Virginia,WV,1906,46.84
+West Virginia,WV,1907,53.99
+West Virginia,WV,1908,44.6
+West Virginia,WV,1909,43.68
+West Virginia,WV,1910,43.13
+West Virginia,WV,1911,49.17
+West Virginia,WV,1912,46.2
+West Virginia,WV,1913,49.86
+West Virginia,WV,1914,40.99
+West Virginia,WV,1915,45.85
+West Virginia,WV,1916,47.66
+West Virginia,WV,1917,45.63
+West Virginia,WV,1918,48.42
+West Virginia,WV,1919,50.12
+West Virginia,WV,1920,44.57
+West Virginia,WV,1921,46.18
+West Virginia,WV,1922,43.76
+West Virginia,WV,1923,46.11
+West Virginia,WV,1924,47.15
+West Virginia,WV,1925,40.09
+West Virginia,WV,1926,50.05
+West Virginia,WV,1927,48.91
+West Virginia,WV,1928,44.67
+West Virginia,WV,1929,47.73
+West Virginia,WV,1930,25.3
+West Virginia,WV,1931,42.69
+West Virginia,WV,1932,46.48
+West Virginia,WV,1933,49.44
+West Virginia,WV,1934,39.36
+West Virginia,WV,1935,52.75
+West Virginia,WV,1936,43.13
+West Virginia,WV,1937,50.64
+West Virginia,WV,1938,43.4
+West Virginia,WV,1939,43.13
+West Virginia,WV,1940,44.02
+West Virginia,WV,1941,35.76
+West Virginia,WV,1942,48.51
+West Virginia,WV,1943,40.25
+West Virginia,WV,1944,44.01
+West Virginia,WV,1945,49.29
+West Virginia,WV,1946,36.93
+West Virginia,WV,1947,37.19
+West Virginia,WV,1948,51.51
+West Virginia,WV,1949,45.63
+West Virginia,WV,1950,52.38
+West Virginia,WV,1951,47.26
+West Virginia,WV,1952,42.59
+West Virginia,WV,1953,37.32
+West Virginia,WV,1954,47.67
+West Virginia,WV,1955,40.51
+West Virginia,WV,1956,51.55
+West Virginia,WV,1957,42.33
+West Virginia,WV,1958,46.1
+West Virginia,WV,1959,40.34
+West Virginia,WV,1960,39.05
+West Virginia,WV,1961,49.11
+West Virginia,WV,1962,44.8
+West Virginia,WV,1963,37.11
+West Virginia,WV,1964,40.55
+West Virginia,WV,1965,36
+West Virginia,WV,1966,39.29
+West Virginia,WV,1967,45.25
+West Virginia,WV,1968,39.58
+West Virginia,WV,1969,39.37
+West Virginia,WV,1970,42.56
+West Virginia,WV,1971,43.45
+West Virginia,WV,1972,55.92
+West Virginia,WV,1973,47.51
+West Virginia,WV,1974,47.04
+West Virginia,WV,1975,51.04
+West Virginia,WV,1976,41.98
+West Virginia,WV,1977,41.54
+West Virginia,WV,1978,47.4
+West Virginia,WV,1979,52.73
+West Virginia,WV,1980,43.97
+West Virginia,WV,1981,41.66
+West Virginia,WV,1982,44.48
+West Virginia,WV,1983,44.43
+West Virginia,WV,1984,45.42
+West Virginia,WV,1985,45.27
+West Virginia,WV,1986,43.09
+West Virginia,WV,1987,38.86
+West Virginia,WV,1988,35.34
+West Virginia,WV,1989,54.16
+West Virginia,WV,1990,49.51
+West Virginia,WV,1991,41.77
+West Virginia,WV,1992,41.19
+West Virginia,WV,1993,44.31
+West Virginia,WV,1994,49.45
+West Virginia,WV,1995,44.06
+West Virginia,WV,1996,59.17
+West Virginia,WV,1997,41.23
+West Virginia,WV,1998,46.11
+West Virginia,WV,1999,38.98
+West Virginia,WV,2000,42.59
+West Virginia,WV,2001,39.86
+West Virginia,WV,2002,48.56
+West Virginia,WV,2003,59.42
+West Virginia,WV,2004,53.07
+West Virginia,WV,2005,41.89
+West Virginia,WV,2006,43.63
+West Virginia,WV,2007,42.85
+West Virginia,WV,2008,46.04
+West Virginia,WV,2009,46.8
+West Virginia,WV,2010,42.43
+West Virginia,WV,2011,55.1
+West Virginia,WV,2012,44.62
+West Virginia,WV,2013,47.59
+West Virginia,WV,2014,42.79
+West Virginia,WV,2015,48.62
+West Virginia,WV,2016,45.36
+West Virginia,WV,2017,47.01
+West Virginia,WV,2018,65.1
+West Virginia,WV,2019,48.24
+West Virginia,WV,2020,53.77
+West Virginia,WV,2021,42.58
+West Virginia,WV,2022,49.37
+West Virginia,WV,2023,40.13
+West Virginia,WV,2024,42.09
+West Virginia,WV,2025,45.08
+Wisconsin,WI,1895,23.24
+Wisconsin,WI,1896,32.32
+Wisconsin,WI,1897,28.32
+Wisconsin,WI,1898,27.02
+Wisconsin,WI,1899,31.66
+Wisconsin,WI,1900,36.93
+Wisconsin,WI,1901,26.46
+Wisconsin,WI,1902,32.77
+Wisconsin,WI,1903,36.37
+Wisconsin,WI,1904,31.42
+Wisconsin,WI,1905,33.94
+Wisconsin,WI,1906,33.36
+Wisconsin,WI,1907,28.64
+Wisconsin,WI,1908,29
+Wisconsin,WI,1909,31.41
+Wisconsin,WI,1910,20.53
+Wisconsin,WI,1911,36.57
+Wisconsin,WI,1912,31.67
+Wisconsin,WI,1913,32.86
+Wisconsin,WI,1914,32.48
+Wisconsin,WI,1915,32.98
+Wisconsin,WI,1916,33.88
+Wisconsin,WI,1917,27.52
+Wisconsin,WI,1918,29.9
+Wisconsin,WI,1919,33.86
+Wisconsin,WI,1920,30.06
+Wisconsin,WI,1921,30.96
+Wisconsin,WI,1922,31.7
+Wisconsin,WI,1923,26.49
+Wisconsin,WI,1924,32.81
+Wisconsin,WI,1925,27.75
+Wisconsin,WI,1926,35.46
+Wisconsin,WI,1927,31.28
+Wisconsin,WI,1928,33.48
+Wisconsin,WI,1929,27.69
+Wisconsin,WI,1930,25.89
+Wisconsin,WI,1931,29.55
+Wisconsin,WI,1932,25.81
+Wisconsin,WI,1933,26.5
+Wisconsin,WI,1934,30.36
+Wisconsin,WI,1935,30.92
+Wisconsin,WI,1936,25.36
+Wisconsin,WI,1937,27.34
+Wisconsin,WI,1938,41.28
+Wisconsin,WI,1939,26.32
+Wisconsin,WI,1940,32.34
+Wisconsin,WI,1941,34.34
+Wisconsin,WI,1942,35.38
+Wisconsin,WI,1943,29.9
+Wisconsin,WI,1944,29.23
+Wisconsin,WI,1945,35.23
+Wisconsin,WI,1946,29.84
+Wisconsin,WI,1947,29.47
+Wisconsin,WI,1948,24.16
+Wisconsin,WI,1949,28.23
+Wisconsin,WI,1950,30.63
+Wisconsin,WI,1951,38.31
+Wisconsin,WI,1952,28.76
+Wisconsin,WI,1953,29.58
+Wisconsin,WI,1954,36.2
+Wisconsin,WI,1955,27.83
+Wisconsin,WI,1956,27.15
+Wisconsin,WI,1957,28.23
+Wisconsin,WI,1958,24.45
+Wisconsin,WI,1959,37.01
+Wisconsin,WI,1960,33.91
+Wisconsin,WI,1961,31.7
+Wisconsin,WI,1962,28.76
+Wisconsin,WI,1963,23.98
+Wisconsin,WI,1964,28.33
+Wisconsin,WI,1965,38.17
+Wisconsin,WI,1966,26.97
+Wisconsin,WI,1967,31.27
+Wisconsin,WI,1968,38.26
+Wisconsin,WI,1969,28.47
+Wisconsin,WI,1970,32.4
+Wisconsin,WI,1971,32.55
+Wisconsin,WI,1972,35.97
+Wisconsin,WI,1973,35.48
+Wisconsin,WI,1974,28.98
+Wisconsin,WI,1975,32.48
+Wisconsin,WI,1976,21.06
+Wisconsin,WI,1977,36.24
+Wisconsin,WI,1978,35.3
+Wisconsin,WI,1979,32.34
+Wisconsin,WI,1980,33.43
+Wisconsin,WI,1981,31.02
+Wisconsin,WI,1982,36.59
+Wisconsin,WI,1983,34.79
+Wisconsin,WI,1984,34.98
+Wisconsin,WI,1985,36.86
+Wisconsin,WI,1986,35.21
+Wisconsin,WI,1987,28.58
+Wisconsin,WI,1988,25.59
+Wisconsin,WI,1989,24.48
+Wisconsin,WI,1990,36.01
+Wisconsin,WI,1991,38.47
+Wisconsin,WI,1992,31.01
+Wisconsin,WI,1993,35.65
+Wisconsin,WI,1994,30.89
+Wisconsin,WI,1995,32.88
+Wisconsin,WI,1996,33
+Wisconsin,WI,1997,28.43
+Wisconsin,WI,1998,32.43
+Wisconsin,WI,1999,33.25
+Wisconsin,WI,2000,34.19
+Wisconsin,WI,2001,35.05
+Wisconsin,WI,2002,35.08
+Wisconsin,WI,2003,28.02
+Wisconsin,WI,2004,34.91
+Wisconsin,WI,2005,28.55
+Wisconsin,WI,2006,30.07
+Wisconsin,WI,2007,33.49
+Wisconsin,WI,2008,32.72
+Wisconsin,WI,2009,29.76
+Wisconsin,WI,2010,39.02
+Wisconsin,WI,2011,31.04
+Wisconsin,WI,2012,28.8
+Wisconsin,WI,2013,36.53
+Wisconsin,WI,2014,37.08
+Wisconsin,WI,2015,35.88
+Wisconsin,WI,2016,39.39
+Wisconsin,WI,2017,37.57
+Wisconsin,WI,2018,39.74
+Wisconsin,WI,2019,44.55
+Wisconsin,WI,2020,34.19
+Wisconsin,WI,2021,29.89
+Wisconsin,WI,2022,32.28
+Wisconsin,WI,2023,30.11
+Wisconsin,WI,2024,36.98
+Wisconsin,WI,2025,30.66
+Wyoming,WY,1895,16.47
+Wyoming,WY,1896,17.36
+Wyoming,WY,1897,14.17
+Wyoming,WY,1898,14.26
+Wyoming,WY,1899,18.41
+Wyoming,WY,1900,13.19
+Wyoming,WY,1901,15.35
+Wyoming,WY,1902,11.74
+Wyoming,WY,1903,15.67
+Wyoming,WY,1904,15.8
+Wyoming,WY,1905,17.09
+Wyoming,WY,1906,19.05
+Wyoming,WY,1907,16.3
+Wyoming,WY,1908,18.14
+Wyoming,WY,1909,17.55
+Wyoming,WY,1910,11.66
+Wyoming,WY,1911,13.69
+Wyoming,WY,1912,18.36
+Wyoming,WY,1913,14.63
+Wyoming,WY,1914,13.24
+Wyoming,WY,1915,19.36
+Wyoming,WY,1916,13.55
+Wyoming,WY,1917,14.79
+Wyoming,WY,1918,16.99
+Wyoming,WY,1919,12.19
+Wyoming,WY,1920,15.59
+Wyoming,WY,1921,15.06
+Wyoming,WY,1922,15.71
+Wyoming,WY,1923,19.98
+Wyoming,WY,1924,13.77
+Wyoming,WY,1925,17.21
+Wyoming,WY,1926,16.75
+Wyoming,WY,1927,20.5
+Wyoming,WY,1928,16.12
+Wyoming,WY,1929,17.03
+Wyoming,WY,1930,16.7
+Wyoming,WY,1931,12.67
+Wyoming,WY,1932,15.22
+Wyoming,WY,1933,13.5
+Wyoming,WY,1934,12
+Wyoming,WY,1935,13.78
+Wyoming,WY,1936,15.89
+Wyoming,WY,1937,18.08
+Wyoming,WY,1938,17.11
+Wyoming,WY,1939,11.26
+Wyoming,WY,1940,16.17
+Wyoming,WY,1941,20.23
+Wyoming,WY,1942,17.6
+Wyoming,WY,1943,14.99
+Wyoming,WY,1944,18.02
+Wyoming,WY,1945,19.78
+Wyoming,WY,1946,18.07
+Wyoming,WY,1947,18.72
+Wyoming,WY,1948,15.8
+Wyoming,WY,1949,16.6
+Wyoming,WY,1950,16.35
+Wyoming,WY,1951,16.42
+Wyoming,WY,1952,13.14
+Wyoming,WY,1953,13.95
+Wyoming,WY,1954,12.08
+Wyoming,WY,1955,16.16
+Wyoming,WY,1956,12.55
+Wyoming,WY,1957,18.91
+Wyoming,WY,1958,14.38
+Wyoming,WY,1959,13.85
+Wyoming,WY,1960,12.02
+Wyoming,WY,1961,14.67
+Wyoming,WY,1962,16.14
+Wyoming,WY,1963,16.47
+Wyoming,WY,1964,16.66
+Wyoming,WY,1965,16.73
+Wyoming,WY,1966,12.67
+Wyoming,WY,1967,19.14
+Wyoming,WY,1968,16.69
+Wyoming,WY,1969,14.1
+Wyoming,WY,1970,16.41
+Wyoming,WY,1971,18.56
+Wyoming,WY,1972,16.96
+Wyoming,WY,1973,18.28
+Wyoming,WY,1974,12.92
+Wyoming,WY,1975,17.05
+Wyoming,WY,1976,14.53
+Wyoming,WY,1977,15.35
+Wyoming,WY,1978,18.38
+Wyoming,WY,1979,12.64
+Wyoming,WY,1980,15.93
+Wyoming,WY,1981,15.92
+Wyoming,WY,1982,19.5
+Wyoming,WY,1983,18.77
+Wyoming,WY,1984,15.63
+Wyoming,WY,1985,14.22
+Wyoming,WY,1986,17.91
+Wyoming,WY,1987,14.86
+Wyoming,WY,1988,11.42
+Wyoming,WY,1989,15.02
+Wyoming,WY,1990,15.37
+Wyoming,WY,1991,17.09
+Wyoming,WY,1992,14.98
+Wyoming,WY,1993,18.5
+Wyoming,WY,1994,14.02
+Wyoming,WY,1995,20.28
+Wyoming,WY,1996,17.3
+Wyoming,WY,1997,17.98
+Wyoming,WY,1998,19.57
+Wyoming,WY,1999,15.94
+Wyoming,WY,2000,14.31
+Wyoming,WY,2001,11.91
+Wyoming,WY,2002,11.97
+Wyoming,WY,2003,15.13
+Wyoming,WY,2004,14.56
+Wyoming,WY,2005,16.27
+Wyoming,WY,2006,12.74
+Wyoming,WY,2007,15.05
+Wyoming,WY,2008,16.05
+Wyoming,WY,2009,17
+Wyoming,WY,2010,17.25
+Wyoming,WY,2011,18.55
+Wyoming,WY,2012,10.96
+Wyoming,WY,2013,16.31
+Wyoming,WY,2014,18.09
+Wyoming,WY,2015,16.71
+Wyoming,WY,2016,17.28
+Wyoming,WY,2017,18.66
+Wyoming,WY,2018,16.12
+Wyoming,WY,2019,18.34
+Wyoming,WY,2020,11.72
+Wyoming,WY,2021,14.37
+Wyoming,WY,2022,14.72
+Wyoming,WY,2023,18.88
+Wyoming,WY,2024,13.3
+Wyoming,WY,2025,16.79
+Alaska,AK,1925,40.98
+Alaska,AK,1926,37.59
+Alaska,AK,1927,34.29
+Alaska,AK,1928,43.54
+Alaska,AK,1929,43.47
+Alaska,AK,1930,41.6
+Alaska,AK,1931,38.91
+Alaska,AK,1932,37.91
+Alaska,AK,1933,30.82
+Alaska,AK,1934,34.31
+Alaska,AK,1935,40.76
+Alaska,AK,1936,38.58
+Alaska,AK,1937,35.35
+Alaska,AK,1938,42.04
+Alaska,AK,1939,40.53
+Alaska,AK,1940,35.31
+Alaska,AK,1941,34.22
+Alaska,AK,1942,34.94
+Alaska,AK,1943,42.7
+Alaska,AK,1944,39.62
+Alaska,AK,1945,38.5
+Alaska,AK,1946,36.49
+Alaska,AK,1947,37.76
+Alaska,AK,1948,37.3
+Alaska,AK,1949,38.35
+Alaska,AK,1950,28.62
+Alaska,AK,1951,35.25
+Alaska,AK,1952,37.38
+Alaska,AK,1953,34.09
+Alaska,AK,1954,33.84
+Alaska,AK,1955,38.33
+Alaska,AK,1956,35.59
+Alaska,AK,1957,31.65
+Alaska,AK,1958,36.12
+Alaska,AK,1959,35.29
+Alaska,AK,1960,37.81
+Alaska,AK,1961,41.09
+Alaska,AK,1962,35.39
+Alaska,AK,1963,39.96
+Alaska,AK,1964,35.71
+Alaska,AK,1965,38.04
+Alaska,AK,1966,33.79
+Alaska,AK,1967,39.07
+Alaska,AK,1968,29.43
+Alaska,AK,1969,29.44
+Alaska,AK,1970,36.26
+Alaska,AK,1971,36.28
+Alaska,AK,1972,31.32
+Alaska,AK,1973,31.7
+Alaska,AK,1974,33.22
+Alaska,AK,1975,33.22
+Alaska,AK,1976,36.63
+Alaska,AK,1977,35.14
+Alaska,AK,1978,34.85
+Alaska,AK,1979,37.26
+Alaska,AK,1980,38.48
+Alaska,AK,1981,40.29
+Alaska,AK,1982,35.07
+Alaska,AK,1983,31.95
+Alaska,AK,1984,33.03
+Alaska,AK,1985,39.7
+Alaska,AK,1986,37.7
+Alaska,AK,1987,39.37
+Alaska,AK,1988,38.17
+Alaska,AK,1989,37.52
+Alaska,AK,1990,39.07
+Alaska,AK,1991,38.7
+Alaska,AK,1992,38.54
+Alaska,AK,1993,39.25
+Alaska,AK,1994,39.17
+Alaska,AK,1995,31.29
+Alaska,AK,1996,31.64
+Alaska,AK,1997,35.81
+Alaska,AK,1998,36.54
+Alaska,AK,1999,40.29
+Alaska,AK,2000,40.08
+Alaska,AK,2001,37.5
+Alaska,AK,2002,40.52
+Alaska,AK,2003,39
+Alaska,AK,2004,38.74
+Alaska,AK,2005,40.36
+Alaska,AK,2006,38.71
+Alaska,AK,2007,34.09
+Alaska,AK,2008,37.09
+Alaska,AK,2009,35.21
+Alaska,AK,2010,33.85
+Alaska,AK,2011,38.74
+Alaska,AK,2012,37.28
+Alaska,AK,2013,40.81
+Alaska,AK,2014,36.75
+Alaska,AK,2015,40.1
+Alaska,AK,2016,37.07
+Alaska,AK,2017,38.06
+Alaska,AK,2018,37.9
+Alaska,AK,2019,38
+Alaska,AK,2020,37.94
+Alaska,AK,2021,38.68
+Alaska,AK,2022,42.99
+Alaska,AK,2023,42.34
+Alaska,AK,2024,37.57
+Alaska,AK,2025,39.02
+Hawaii,HI,1991,66.78
+Hawaii,HI,1992,61.88
+Hawaii,HI,1993,52.69
+Hawaii,HI,1994,77.61
+Hawaii,HI,1995,46.57
+Hawaii,HI,1996,68.77
+Hawaii,HI,1997,70.46
+Hawaii,HI,1998,49.53
+Hawaii,HI,1999,56.67
+Hawaii,HI,2000,54.84
+Hawaii,HI,2001,56.89
+Hawaii,HI,2002,64.34
+Hawaii,HI,2003,50.12
+Hawaii,HI,2004,79.79
+Hawaii,HI,2005,61.32
+Hawaii,HI,2006,71.22
+Hawaii,HI,2007,60.15
+Hawaii,HI,2008,53.26
+Hawaii,HI,2009,56.21
+Hawaii,HI,2010,40.54
+Hawaii,HI,2011,55
+Hawaii,HI,2012,44.31
+Hawaii,HI,2013,51.19
+Hawaii,HI,2014,70.01
+Hawaii,HI,2015,79.08
+Hawaii,HI,2016,69.82
+Hawaii,HI,2017,58.39
+Hawaii,HI,2018,97.98
+Hawaii,HI,2019,62.56
+Hawaii,HI,2020,63.98
+Hawaii,HI,2021,67.92
+Hawaii,HI,2022,37.93
+Hawaii,HI,2023,59.03
+Hawaii,HI,2024,53.55
+Hawaii,HI,2025,41.96
