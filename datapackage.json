@@ -172,7 +172,7 @@
   "views": [
     {
       "name": "us-annual",
-      "title": "US precipitation each year since 1895",
+      "title": "The last 30 years have been about 5% wetter in the US than the first 30 on record",
       "description": "Average precipitation over the contiguous US, in inches. The long-run mean is about 30 inches. 1973 was the wettest year on record (35 inches) and 1910 the driest (25). The most recent 30 years average about 31 inches, against 29.6 in the first 30.",
       "resourceName": "us-annual",
       "specType": "plot",
