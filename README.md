@@ -1,4 +1,4 @@
-Rain and melted snow across the contiguous United States, every month since January 1895, plus annual totals for all 50 states. The US averages about 30 inches a year, and the last 30 years have been about 1.3 inches (5%) wetter than the first 30.
+Washington state gets less rain and snow than New Jersey: 43 inches a year against 48. Rain and melted snow across the contiguous United States, every month since January 1895, plus annual totals for all 50 states. The US averages about 30 inches a year, and the last 30 years have been about 1.3 inches (5%) wetter than the first 30.
 
 ## What stands out
 

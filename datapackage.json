@@ -1,7 +1,7 @@
 {
   "name": "us-precipitation",
   "title": "US Precipitation by State and Month",
-  "description": "The last 30 years averaged about 1.3 inches (5%) more rain and snow a year in the contiguous US than the first 30 on record; 1973 was the wettest year, 1910 the driest. Monthly and annual precipitation since 1895, plus annual totals for all 50 states.",
+  "description": "Washington state gets less rain and snow than New Jersey: 43 inches a year against 48. The contiguous US as a whole is about 5% wetter than a century ago. Monthly and annual precipitation since 1895, plus annual totals for all 50 states.",
   "status": "monitored",
   "version": "2026.12.0",
   "keywords": [
