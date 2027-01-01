@@ -1,4 +1,36 @@
-Washington state gets less rain and snow than New Jersey: 43 inches a year against 48. Rain and melted snow across the contiguous United States, every month since January 1895, plus annual totals for all 50 states. The US averages about 30 inches a year, and the last 30 years have been about 1.3 inches (5%) wetter than the first 30.
+Hawaii is the wettest US state, with an average of 62 inches of rain and melted snow a year (1991 to 2020), followed by Louisiana and Mississippi. Nevada is the driest, with 10. Washington state gets less than New Jersey: 43 inches against 48. This dataset has every state's total for each year and the contiguous United States month by month since January 1895. The contiguous US averages about 30 inches a year.
+
+## Average rainfall by state
+
+Rain plus melted snow, average inches a year, 1991 to 2020.
+
+| State | Inches | State | Inches |
+|---|---|---|---|
+| Alabama | 57 | Montana | 19 |
+| Alaska | 38 | Nebraska | 24 |
+| Arizona | 12 | Nevada | 10 |
+| Arkansas | 52 | New Hampshire | 48 |
+| California | 22 | New Jersey | 48 |
+| Colorado | 18 | New Mexico | 14 |
+| Connecticut | 49 | New York | 44 |
+| Delaware | 46 | North Carolina | 51 |
+| Florida | 54 | North Dakota | 19 |
+| Georgia | 50 | Ohio | 41 |
+| Hawaii | 62 | Oklahoma | 36 |
+| Idaho | 24 | Oregon | 32 |
+| Illinois | 41 | Pennsylvania | 45 |
+| Indiana | 44 | Rhode Island | 49 |
+| Iowa | 36 | South Carolina | 48 |
+| Kansas | 29 | South Dakota | 21 |
+| Kentucky | 50 | Tennessee | 55 |
+| Louisiana | 60 | Texas | 29 |
+| Maine | 46 | Utah | 14 |
+| Maryland | 45 | Vermont | 46 |
+| Massachusetts | 49 | Virginia | 46 |
+| Michigan | 34 | Washington | 43 |
+| Minnesota | 29 | West Virginia | 47 |
+| Mississippi | 58 | Wisconsin | 34 |
+| Missouri | 43 | Wyoming | 16 |
 
 ## What stands out
 

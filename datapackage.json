@@ -1,7 +1,7 @@
 {
   "name": "us-precipitation",
-  "title": "US Precipitation by State and Month",
-  "description": "Washington state gets less rain and snow than New Jersey: 43 inches a year against 48. The contiguous US as a whole is about 5% wetter than a century ago. Monthly and annual precipitation since 1895, plus annual totals for all 50 states.",
+  "title": "Average rainfall by state: US precipitation since 1895",
+  "description": "Average rainfall for all 50 US states. Hawaii is the wettest, with 62 inches of rain and melted snow a year, then Louisiana with 60 and Mississippi with 58. Nevada is the driest, with 10. Washington state gets less than New Jersey. Every state by year, and the US by month since 1895.",
   "status": "monitored",
   "version": "2026.12.0",
   "keywords": [
